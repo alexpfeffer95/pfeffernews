@@ -5,6 +5,24 @@ import urllib.parse
 import urllib.error
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
+
+# Deutsche Uhrzeit bestimmen (Berücksichtigt automatisch Sommer-/Winterzeit)
+now_de = datetime.now(ZoneInfo("Europe/Berlin"))
+datum_str = now_de.strftime("%d.%m.%Y")
+is_abend = now_de.hour >= 14
+ausgabe_typ = "Abend-Ausgabe" if is_abend else "Morgen-Ausgabe"
+
+# Vorhandene Morgen-Ausgabe laden, um am Abend Dopplungen zu vermeiden
+existing_titles = []
+if is_abend and os.path.exists("heute.json"):
+    try:
+        with open("heute.json", "r", encoding="utf-8") as f:
+            old_data = json.load(f)
+        if old_data.get("datum") == datum_str:
+            existing_titles = [m.get("titel", "") for m in old_data.get("meldungen", []) if m.get("titel")]
+    except Exception as e:
+        print(f"Hinweis: Konnte alte heute.json nicht lesen: {e}")
 
 # Zuverlässige RSS-Feeds (Überregional + Regional Hunsrück / Trier / RLP)
 FEEDS = [
@@ -64,22 +82,37 @@ all_headlines = []
 for name, url in FEEDS:
     all_headlines.extend(fetch_feed(name, url))
 
-print(f"Gesammelte Schlagzeilen: {len(all_headlines)}")
+print(f"Modus: {ausgabe_typ} | Gesammelte Schlagzeilen: {len(all_headlines)}")
 
-prompt = f"""
-Du bist die ruhige, sachliche Redaktion der Nachrichten-App "PfefferNews".
-Erstelle aus den folgenden aktuellen Schlagzeilen der letzten 24 Stunden EIN kompaktes, ausgewogenes Tages-Briefing ohne Clickbait, ohne Dramatisierung und ohne doppelte Themen.
-
-Wähle insgesamt 24 bis 28 Meldungen aus, idealerweise so verteilt:
+if is_abend:
+    exclude_block = ""
+    if existing_titles:
+        exclude_block = (
+            "\nWICHTIG: Folgende Themen standen bereits in der heutigen Morgen-Ausgabe. "
+            "Nimm diese NICHT nochmal auf (außer es gibt ein völlig neues Update):\n- "
+            + "\n- ".join(existing_titles)
+            + "\n"
+        )
+    mengen_vorgabe = """Wähle insgesamt 8 bis 12 wirklich NEUE, relevante Meldungen aus, die über den Tag hinzugekommen sind (gerne 2-3 aus "Regional" für Hunsrück/Trier/RLP und der Rest gemischt)."""
+else:
+    exclude_block = ""
+    mengen_vorgabe = """Wähle insgesamt 24 bis 28 Meldungen aus, idealerweise so verteilt:
 - 6 bis 8 Meldungen für "Regional" (Hunsrück, Rhein-Hunsrück, Birkenfeld/Idar-Oberstein, Bad Kreuznach, Mosel, Trier, Rheinland-Pfalz)
 - 4 bis 6 Meldungen für "Politik"
 - 4 bis 5 Meldungen für "Wirtschaft"
 - 4 bis 5 Meldungen für "Technik"
-- 4 bis 5 Meldungen für "Wissen & Alltag"
+- 4 bis 5 Meldungen für "Wissen & Alltag" """
 
+prompt = f"""
+Du bist die ruhige, sachliche Redaktion der Nachrichten-App "PfefferNews".
+Erstelle die heutige {ausgabe_typ} aus den folgenden aktuellen Schlagzeilen – ohne Clickbait, ohne Dramatisierung und ohne doppelte Themen.
+
+{mengen_vorgabe}
+{exclude_block}
 Antworte AUSSCHLIESSLICH mit einem validen JSON-Objekt in genau diesem Format:
 {{
-  "datum": "{datetime.now().strftime('%d.%m.%Y')}",
+  "datum": "{datum_str}",
+  "ausgabe": "{ausgabe_typ}",
   "meldungen": [
     {{
       "id": "kurze-eindeutige-id",
@@ -122,9 +155,10 @@ if result is None:
 
 text = result["candidates"][0]["content"]["parts"][0]["text"].strip()
 news_data = json.loads(text)
+news_data["ausgabe"] = ausgabe_typ
 news_data["generiert_am"] = datetime.now(timezone.utc).isoformat()
 
 with open("heute.json", "w", encoding="utf-8") as f:
     json.dump(news_data, f, ensure_ascii=False, indent=2)
 
-print(f"Fertig! {len(news_data.get('meldungen', []))} Meldungen in heute.json gespeichert.")
+print(f"Fertig! {ausgabe_typ} mit {len(news_data.get('meldungen', []))} Meldungen in heute.json gespeichert.")
