@@ -1,222 +1,88 @@
 {
   "datum": "18.12.2026",
+  "ausgabe": "Abend-Ausgabe",
   "meldungen": [
     {
-      "id": "reg-hackerangriff-uni-trier",
-      "titel": "Hackerangriff auf Universität Trier führt zu Systemausfällen",
-      "zusammenfassung": "Ein Cyberangriff hat die IT-Systeme der Universität Trier lahmgelegt. Studierende und Mitarbeitende sind von massiven Einschränkungen im digitalen Studienbetrieb betroffen.",
-      "thema": "Regional",
-      "stimmung": "belastend",
-      "quelle": "SWR Aktuell RLP",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN2FzMGxtM01GRjZQM0lQc2llZDhsTXpkN2JodlF2bFp0a3dmUHBZWmdpRDdzMTEwc1FoNHZuQ2stQWlKdElrdHlRbmI3YWcwTUFmS1VyelF6VjJUZUdHbm9ybmZGYXIzTXFDbDYtVGowZDdzRWd0X2ZTSlpXRDRmN204UDFSbFBvbE5MMUVBSFlnTjRBZVY0RlB6M0pYWmlIRms4ODEya2tBS1Vod2pFbkFYMl9VdGd1?oc=5"
-    },
-    {
-      "id": "reg-felsen-bundesstrasse",
-      "titel": "Felssturz blockiert Bundesstraße in Rheinland-Pfalz",
-      "zusammenfassung": "Nach einem plötzlichen Felssturz auf eine Bundesstraße gab es glücklicherweise keine Verletzten. Die Aufräum- und Sicherungsarbeiten dauern an.",
-      "thema": "Regional",
+      "id": "bundesrat-afd-pruefverfahren",
+      "titel": "Bundesrat spricht sich für Prüfung eines AfD-Verbotsverfahrens aus",
+      "zusammenfassung": "Eine deutliche Mehrheit der Bundesländer hat im Bundesrat für die Einrichtung einer Arbeitsgruppe zur Prüfung eines AfD-Verbots gestimmt. Innenminister Dobrindt steht dem Vorhaben allerdings kritisch gegenüber.",
+      "thema": "Politik",
       "stimmung": "neutral",
-      "quelle": "SWR Aktuell RLP",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSjVyVjBaejkwUjVCQV9Fa0drU2Vub1MyMGhFZUh5NHhqNXVBSlBVeHd2WDhfd1o1TXBNdnB0MUxDdGVEdkJDTVpPTWlNVzBWOWlISktqVW1FVUF0aFRNRzB0RWdBRjhHeVlURjR4VDVHVlNkUUdheTh2YXczcGRxeWxBdGlUTkxnY21TQ1BPc0NZRUU2d2tfOUlfTmZHa2ZnRWNDczNVV2RYV0F2T2ROWlZRUUlOQQ?oc=5"
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/afd-pruefverfahren-100.html"
     },
     {
-      "id": "reg-strassenausbau-beitraege",
-      "titel": "Rheinland-Pfalz schafft Straßenausbau-Beiträge ab",
-      "zusammenfassung": "Das Land Rheinland-Pfalz streicht die umstrittenen Beiträge für den Straßenausbau komplett. Zur Entlastung der Kommunen ist ein Landeszuschuss von 100 Millionen Euro vorgesehen.",
-      "thema": "Regional",
-      "stimmung": "gut",
-      "quelle": "SWR Aktuell RLP",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVnVkMXUtZFIxZDJrZVd1XzJPTjNYUzRfTlBSbnlUeG1NTHlhZmItdUxFdnRmdkRxaU1xc3R5bjNYWVlNQUQtekgzWllnY0h5SlJmVUgzdmdEanpxNkZ4YmExbkRubFRndko5V29xanR1Q2FDOFVtMUxTeVM3aDVNNGNmUUVXdnFFbThUTWc2a0JCS0NNWi1VVFFoUkhURmtGOGR5QzB3c3prbDhBM2xB?oc=5"
-    },
-    {
-      "id": "reg-weihnachtsmarkt-trier",
-      "titel": "Trierer Weihnachtsmarkt schließt nach erfolgreicher Saison",
-      "zusammenfassung": "Der Weihnachtsmarkt in Trier geht für dieses Jahr zu Ende. Veranstalter und Händler ziehen ein positives Fazit der vergangenen Wochen.",
-      "thema": "Regional",
+      "id": "aigner-bundespraesidentin",
+      "titel": "Ilse Aigner als Kandidatin für das Bundespräsidentenamt vorgeschlagen",
+      "zusammenfassung": "Die Spitzen von Union, SPD und Grünen haben Bayerns Landtagspräsidentin Ilse Aigner offiziell als Nachfolgerin von Frank-Walter Steinmeier vorgeschlagen. Ihre Wahl Ende Januar gilt als gesichert.",
+      "thema": "Politik",
       "stimmung": "gut",
       "quelle": "Tagesschau",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hUDVLNmVGZ09iS0pGNlhTQUVjRl9FSU9Uemt3R3ltWWNDMXkxdVRqYlNwMWNBbTRVYTA3TmpORUR1SXJDWjhtTmhSMnhtZVBNMTkySU9kc1AtM3lVaFI0?oc=5"
+      "url": "https://www.tagesschau.de/inland/innenpolitik/aigner-kandidatur-bundespraesidentin-100.html"
     },
     {
-      "id": "reg-polizei-kontrolle-flucht",
-      "titel": "Schwerer Zwischenfall bei Polizeikontrolle in der Region",
-      "zusammenfassung": "Bei einer Verkehrskontrolle sind zwei Polizeibeamte schwer verletzt worden. Der Autofahrer flüchtete, die Fahndung läuft auf Hochtouren.",
-      "thema": "Regional",
-      "stimmung": "belastend",
-      "quelle": "SWR Aktuell RLP",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSFJCaFFJdE1FbXNEUm9lTXo2VnZIQWprYmZKZThHekhHclN3UnZiNFM2YjVDd0N2RC1aRlpfUTdiVlRMNWtYSnlJNE13dGNjZ3BqTjdUWm45NVpIU2puTDdSaWJZVnhFWmc5OGc5WFdhNEdzRWMtVFFkYzBySGlqUW5FaDhiVklNc29makQ4WTdEa1VNeXpVZExtQ2dpTV9tckI2NFNXOXZKLVlvYVp6SXlHSUZvc3c?oc=5"
+      "id": "handball-em-finale",
+      "titel": "Deutsche Handballerinnen erreichen EM-Finale nach Sieg gegen Ungarn",
+      "zusammenfassung": "Mit einem 29:25-Erfolg gegen Ungarn sind die deutschen Handballerinnen ins EM-Finale eingezogen. Damit haben sie die erste Finalteilnahme seit 32 Jahren sicher.",
+      "thema": "Wissen & Alltag",
+      "stimmung": "gut",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/sport/handball-em-frauen-finale-102.html"
     },
     {
-      "id": "reg-idar-oberstein-umfrage",
-      "titel": "Online-Umfrage zur Belebung der Innenstadt von Idar-Oberstein",
-      "zusammenfassung": "Die Stadt Idar-Oberstein startet eine digitale Bürgerbeteiligung. Ziel ist es, neue Ideen für die Attraktivitätssteigerung der Innenstadt zu sammeln.",
-      "thema": "Regional",
+      "id": "knds-einstieg-bund",
+      "titel": "Bund beteiligt sich mit 50 Prozent am Panzerhersteller KNDS",
+      "zusammenfassung": "Der Einstieg des Bundes beim Rüstungsunternehmen KNDS ist abgeschlossen. Deutschland und Frankreich halten künftig gleiche Anteile an dem Hersteller unter anderem des Kampfpanzers Leopard 2.",
+      "thema": "Wirtschaft",
       "stimmung": "neutral",
-      "quelle": "Wochenspiegel",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV3ZJQUJnMEhBdE1pTUJybHpfSHhVZFlvNDRIZ3RUTUJ4WHNSYjB5V1NEaXRNYWhtUGF0NXJoYVhRcTdrMkRRaEE3VkxkOV9vRG1EdVc1S0xhRmtvc0phYlFjT1ZPTUg2d3dzYzNJeWlab21Bc25VWXZGTmNpQjZ3SWpGb1Z0c0xVMVRBbUpFR1JwYVV4YmgtNXBOT05ZZ2dzQ0cwaXpoLXdyR1ZpNkNUNExMX2lvQQ?oc=5"
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html"
     },
     {
-      "id": "reg-sgd-nord-mosel",
-      "titel": "SGD Nord investiert in den Hochwasserschutz an der Mosel",
-      "zusammenfassung": "Die Struktur- und Genehmigungsdirektion Nord stellt zusätzliche Mittel bereit. Damit sollen bestehende Schutzanlagen modernisiert und die Sicherheit erhöht werden.",
-      "thema": "Regional",
-      "stimmung": "neutral",
-      "quelle": "Blick aktuell",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQk11OW5WQnlReTQ1SWZIMjlkZGhVNVFpck5MaFFCSGM3dlFsV0NRY0w0a01hZG9Zb2lmNWtFQ0NCU1lVQmRmZFZDZjRZRjd6NHRoVFFPMl9xYTYyU0Q5M3QxZUNKTWQzU2ZSYmZRTm1ZOHh2TnlYcFljcVVaQloxWmpoVmZzS1FwY1owTy1FT0NENmpaQXlwazFyWFRwT2ZsSFE?oc=5"
-    },
-    {
-      "id": "reg-wohnungsbrand-trier",
-      "titel": "Feuerwehr rettet Person bei Wohnungsbrand in Trier",
-      "zusammenfassung": "Ein angebranntes Essen führte zu einem größeren Feuerwehreinsatz in einer Trierer Wohnung. Eine Person konnte rechtzeitig gerettet werden.",
-      "thema": "Regional",
-      "stimmung": "neutral",
-      "quelle": "Volksfreund",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU3drNDdMSkpRQnpja3V3VjBjLUx1dDlibE1pb1FBQnhCUnpnWUJQb1dvNF9WWXYyVEJWd3hZOGhlZVZKWXY5VG5lX1ViZGMyTTR5NWk4TEYwN21yMlJiR3RrZDJ0YWlNWDBRTE5jX2ZBR2dydEwzbjF1b1VpMHJ2YWE4ME93S09BbjJRdU5Ya2VJY01tOTB0SzhCTWY2M3Qx?oc=5"
-    },
-    {
-      "id": "pol-bundesrat-afd",
-      "titel": "Bundestag und Länder beraten über Umgang mit der AfD",
-      "zusammenfassung": "Zehn Bundesländer fordern die Einrichtung einer Arbeitsgruppe zur Prüfung eines AfD-Verbots. Bundesinnenminister Dobrindt legte stattdessen einen alternativen Vorschlag vor.",
+      "id": "estland-grenzschutz",
+      "titel": "Estland meldet Fertigstellung von Schutzanlagen an Grenze zu Russland",
+      "zusammenfassung": "Estland hat den Bau von Zäunen, Patrouillenwegen und Überwachungstechnik an der Grenze zu Russland abgeschlossen. Zuvor hatte das NATO-Land bereits die Grenzübergänge geschlossen.",
       "thema": "Politik",
       "stimmung": "neutral",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-gegenvorschlag-dobrindt-100.html"
+      "url": "https://www.tagesschau.de/ausland/europa/estland-russland-grenze-104.html"
     },
     {
-      "id": "pol-bundeswehr-reserve",
-      "titel": "Bundestag beschließt Stärkung der militärischen Reserve",
-      "zusammenfassung": "Mit einer Neuregelung sollen Wehrübungen für Reservisten künftig verpflichtend sein. Die Reserve soll in den kommenden Jahren personell deutlich aufgestockt werden.",
+      "id": "ip-adressen-speicherung",
+      "titel": "Bundestag beschließt gesetzliche Speicherpflicht für IP-Adressen",
+      "zusammenfassung": "Der Bundestag hat eine Neuregelung zur Vorratsdatenspeicherung von IP-Adressen verabschiedet. Damit sollen Ermittlungsbehörden mehr Handlungsspielraum bei der Bekämpfung von Kriminalität im Internet erhalten.",
       "thema": "Politik",
       "stimmung": "neutral",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/reservisten-wehruebungen-100.html"
-    },
-    {
-      "id": "pol-scheuer-urteil",
-      "titel": "Ehemaliger Verkehrsminister Scheuer wegen Falschaussage verurteilt",
-      "zusammenfassung": "Wegen einer Falschaussage im Untersuchungsausschuss zur Maut ist der frühere Bundesverkehrsminister Andreas Scheuer gerichtlich verurteilt worden.",
-      "thema": "Politik",
-      "stimmung": "belastend",
       "quelle": "Deutschlandfunk",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQY21EQTZFUnBDTmlacG12UVVGWlJmM0FUaHB4dVpOUTUwZU0zQWJReWJnR1JRbXhxcWRDVVRyOXpMSnVHdmRNcm9vcTU0eTNpbU9fUC0yT1BTRE56aXJzUzJSbTVILUFvX3BKZVBjRFRUdmpwQmhKM05STWtLSGp2b2s4c0FhdGdOZnYwM2JESlBna0pCWFlGb014QW5TWmxnYUFhZ1RhVQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVWJTRTNPeVc3LXU4UEZHSTJkUERyUXhWZG1uT19FUzBTZWIxUmg1cFRibEVGa18zRURoM3VUS2RqcHFoajNjeEhqUlZ0cXU0RHVqUzViRHE3cXNWNzhHT3duSUh5WXVHbE9OdEVoQ2NkUGhzYVhCejJyYjE0R0dlT0duSkFQS1pnVjN2dkhlYURaVlBLUXFZVHpn?oc=5"
     },
     {
-      "id": "pol-rentenausgleich",
-      "titel": "Bundestag schließt Lücke beim Rentenausgleich nach Scheidung",
-      "zusammenfassung": "Künftig werden bei Versorgungsausgleichen nach Scheidungen auch nachträgliche Korrekturen berücksichtigt. Damit soll insbesondere Altersarmut bei Frauen entgegengewirkt werden.",
-      "thema": "Politik",
-      "stimmung": "gut",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/rentenausgleich-scheidung-bundestag-100.html"
-    },
-    {
-      "id": "wirt-marktbericht-dax",
-      "titel": "Börsen im Blick: Hexensabbat und DAX-Entwicklung",
-      "zusammenfassung": "Zum großen Verfallstag an den Terminbörsen blicken Anleger gespannt auf die Entwicklung des DAX. Nach positiven Vorgaben aus den USA steht die Marke von 25.000 Punkten im Fokus.",
-      "thema": "Wirtschaft",
+      "id": "landespflegekammer-rlp",
+      "titel": "Rheinland-Pfalz beschließt Auflösung der Landespflegekammer",
+      "zusammenfassung": "Die umstrittene Landespflegekammer in Rheinland-Pfalz wird aufgelöst. Dies markiert das Ende einer jahrelangen gesundheitspolitischen Debatte im Bundesland.",
+      "thema": "Regional",
       "stimmung": "neutral",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-erholung-wall-street-100.html"
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://www.swr.de/swraktuell/rheinland-pfalz/landespflegekammer-wird-aufgeloest-100.html"
     },
     {
-      "id": "wirt-kapazitätsmarkt",
-      "titel": "Geplanter Kapazitätsmarkt soll Stromlücken abfedern",
-      "zusammenfassung": "Um Netzengpässe und Dunkelflauten in Zukunft auszugleichen, plant die Bundesregierung die Einführung eines Kapazitätsmarktes ab 2032. Dieser soll die Versorgungssicherheit garantieren.",
-      "thema": "Wirtschaft",
-      "stimmung": "neutral",
-      "quelle": "Heise Tech",
-      "url": "https://www.heise.de/news/Dunkelflauten-und-Netzengpaesse-Deutschland-droht-Versorgungsrisiko-11565146.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
-    },
-    {
-      "id": "wirt-tkg-novelle",
-      "titel": "Bundestag beschließt Telekommunikationsgesetz-Novelle",
-      "zusammenfassung": "Die Neufassung des TKG soll den Ausbau von Mobilfunkmasten, Bahn-Kommunikation und Glasfaser beschleunigen. Davon sollen sowohl Mieter als auch Netzbetreiber profitieren.",
-      "thema": "Wirtschaft",
-      "stimmung": "gut",
-      "quelle": "Heise Tech",
-      "url": "https://www.heise.de/news/Bundestag-beschliesst-TKG-Novelle-Vorrang-fuer-Funkmasten-Bahn-und-Glasfaser-11564584.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
-    },
-    {
-      "id": "wirt-boersenskandale",
-      "titel": "Aufarbeitung von Börsenskandalen rückt in den Fokus",
-      "zusammenfassung": "Falschangaben und Finanzskandale in Unternehmen belasten Anleger schwer. Experten analysieren die Lehren daraus und wie Investoren ihre Verluste minimieren können.",
-      "thema": "Wirtschaft",
+      "id": "feuerwehr-trier-braende",
+      "titel": "Einsatzkräfte löschen zwei Gebäudebrände in Trierer Innenstadt",
+      "zusammenfassung": "Die Feuerwehr Trier musste am Freitag zu gleich zwei Bränden in der Innenstadt ausrücken. Unter anderem wurde ein brennender Dachbalken rasch entdeckt und gelöscht.",
+      "thema": "Regional",
       "stimmung": "belastend",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/schwarzbuch-kapitalmarkt-skandale-100.html"
+      "quelle": "Regional Hunsrück & Trier",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdW9sc0JGc3Y4QlNjT29VX2Nackc2Uks3dlFidnFPOFRCaTVhSUpKSjhDS0Y5OXYxdVNLRFd1T3huUVhXSWxGQlVSa2FmN1dyMkJ6cGdPZnhicHhoRTkxai1XUjNBUnUwTXp1bWpsa284SEtSYklFQlVTTkVCa0lyWFVDTXpRNW9kTDV5WlRnZzRZZGlQM0pwWlphYVpzLU1YaEdyOXlsX0M?oc=5"
     },
     {
-      "id": "tech-digitaler-fuehrerschein",
-      "titel": "Führerschein ab sofort digital bei Kontrollen vorzeigbar",
-      "zusammenfassung": "Kraftfahrer können ihren Führerschein in Deutschland ab sofort digital auf dem Smartphone speichern. Die offizielle Anerkennung gilt unter anderem bei Polizeikontrollen.",
-      "thema": "Technik",
-      "stimmung": "gut",
-      "quelle": "Deutschlandfunk",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQajRYc0FQOEYyWG1XcWkxNHF4QkdJbURSUlJQTWVOakZhQ1U2cUlYRHJmd3pBLUlMbkR2cGgtWlM1RWM2Z1hidmZrUUVuNTdwamRsTmxhRHVlOHlHU0hpRUNVQ2FVNDJfMDlPWl8zcDFxNEE4ajE5RkN2UlNWbTR2WWs5MWFocF9LcWNHVmhiZEZfYXBWaWFhUVRYVXhpX1JzZnNXbXhNeDNEOGNUTXlYVTJyWXVUSUdiR1VFQVU2alJaNzhFZjFVYmJxT0VOUQ?oc=5"
-    },
-    {
-      "id": "tech-virtualbox-rettung",
-      "titel": "Ehemalige Entwickler planen Fortführung von VirtualBox",
-      "zusammenfassung": "Nach ungewisser Zukunft formiert sich ein Team aus ehemaligen Entwicklern, um die Virtualisierungssoftware VirtualBox langfristig zu sichern.",
-      "thema": "Technik",
-      "stimmung": "gut",
-      "quelle": "Heise Tech",
-      "url": "https://www.heise.de/news/VirtualBox-vor-dem-Aus-Ehemalige-Entwickler-planen-die-Rettung-11565606.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
-    },
-    {
-      "id": "tech-google-suche-login",
-      "titel": "Google-Suche schränkt Ergebnisse für anonyme Nutzer ein",
-      "zusammenfassung": "Wer die Google-Suche ohne Benutzerkonto verwendet, bekommt ab sofort nur noch maximal 30 Treffer pro Anfrage angezeigt. Für weitere Ergebnisse ist ein Login erforderlich.",
-      "thema": "Technik",
+      "id": "edelsteinboerse-idar-oberstein",
+      "titel": "Ehemalige Edelsteinbörse in Idar-Oberstein geräumt",
+      "zusammenfassung": "Das einstige Wahrzeichen und Zentrum der Edelsteinbranche in Idar-Oberstein wurde vollständig geräumt. Nun wird über zukünftige Nutzungsmöglichkeiten des Gebäudes beraten.",
+      "thema": "Regional",
       "stimmung": "neutral",
-      "quelle": "Heise Tech",
-      "url": "https://www.heise.de/news/Google-zeigt-anonymen-Nutzern-nur-noch-30-Treffer-11565280.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
-    },
-    {
-      "id": "tech-tiktok-strafe-eu",
-      "titel": "EU verhängt empfindliche Auflagen gegen Videoplattform TikTok",
-      "zusammenfassung": "Wegen Verstößen gegen den Digital Services Act muss TikTok seinen Algorithmus und das App-Design grundlegend anpassen, um den Suchtfaktor zu mindern.",
-      "thema": "Technik",
-      "stimmung": "belastend",
-      "quelle": "Heise Tech",
-      "url": "https://www.heise.de/news/Suchtfaktor-Videofeed-EU-verhaengt-Milliardenstrafe-gegen-TikTok-11564348.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
-    },
-    {
-      "id": "tech-fritzbox-update",
-      "titel": "AVM verteilt großes Betriebssystem-Update für Fritzboxen",
-      "zusammenfassung": "Für gleich neun Modelle der beliebten Fritzbox-Router steht ab sofort das neue FritzOS 8.55 mit Sicherheits- und Leistungsverbesserungen bereit.",
-      "thema": "Technik",
-      "stimmung": "gut",
-      "quelle": "Heise Tech",
-      "url": "https://www.heise.de/news/Neun-Fritzboxen-erhalten-FritzOS-8-55-11564926.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
-    },
-    {
-      "id": "wissen-galaxie-sterne",
-      "titel": "Entdeckung einer urtümlichen Galaxie stellt Astronomen vor Rätsel",
-      "zusammenfassung": "Wissenschaftler haben eine ungewöhnlich urtümliche Galaxie entdeckt, die gängige Modelle zur Entstehung der ersten Sterne im Universum infrage stellt.",
-      "thema": "Wissen & Alltag",
-      "stimmung": "neutral",
-      "quelle": "Heise Tech",
-      "url": "https://www.heise.de/news/Urtuemlichste-Galaxie-bringt-Modelle-der-ersten-Sterne-ins-Wanken-11564452.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
-    },
-    {
-      "id": "wissen-peru-erdruetsch",
-      "zusammenfassung": "Nach heftigen Regenfällen kam es in Peru zu einem schweren Erdrutsch, der mehrere Häuser begrub. Mindestens 19 Menschen kamen ums Leben.",
-      "titel": "Schwerer Erdrutsch in Peru fordert zahlreiche Todesopfer",
-      "thema": "Wissen & Alltag",
-      "stimmung": "belastend",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/amerika/peru-erdruetsch-tote-100.html"
-    },
-    {
-      "id": "wissen-silvesterlauf",
-      "titel": "Vorbereitungen für traditionelle Silvesterläufe laufen an",
-      "zusammenfassung": "In mehreren Ortschaften der Region, darunter Bad Kreuznach, bereiten sich Läuferinnen und Läufer auf die traditionellen Silvesterläufe zum Jahresabschluss vor.",
-      "thema": "Wissen & Alltag",
-      "stimmung": "gut",
-      "quelle": "Die Rheinpfalz",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ09xNEZxWWdYTlBUTVFQUVZ5NzBUQ1BBSThuQ2hvS1J6YnZyamh4ZXp1MEpYWGNrYXZDdm40emJTdURma2lfZkV2ckhyRERIMnZ6T1Y3VDlkOHJ3M0FFY0RrNF9iRWJwVUo2ZkZoWDVWajlaNmJrMTd2MzBCblRudlRqMUNyQ01wY1dsN2NHQ0I2TGl3M0VtMzBwZ0hscjN3OTE1eFBET3ItVXFJM1BQbzZFdjE?oc=5"
+      "quelle": "Regional Hunsrück & Trier",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPejg1RlNOOEtiRjJFV3B4dnZlcHdZVjBUdm5ySEJ5OXo5Nk9jSWZYVVdXMXFneXVhYUhfX2J3V0NMUVhQa2VXUUZ1MDJ6N3NrZTNxVVVoaUhPS055Z2dLNW9tNVB1SUlpSm5yemEzT29EeldEUFVRb19WU2RFX0lSc3hEc0hwNjJ2bjIyZVFtVDF6dXNacFNHNWpCTzR1RFdXdDA3aWt4bEExa25tOEVwTDZ5c2trYzZqMkN1Rg?oc=5"
     }
   ],
-  "generiert_am": "2026-12-18T10:06:56.642099+00:00"
+  "generiert_am": "2026-12-18T20:13:42.261412+00:00"
 }
