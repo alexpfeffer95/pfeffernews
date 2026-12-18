@@ -21,7 +21,19 @@ FEEDS = [
     ) + "&hl=de&gl=DE&ceid=DE:de"),
 ]
 
-def fetch_feed(name, url, limit=18):
+# Bewährte, schnelle Modelle in sinnvoller Reihenfolge
+PREFERRED_MODELS = [
+    "models/gemini-3.5-flash-lite",
+    "models/gemini-2.5-flash-lite",
+    "models/gemini-3.5-flash",
+    "models/gemini-2.5-flash",
+    "models/gemini-3.6-flash",
+    "models/gemini-3.1-flash-lite",
+    "models/gemini-3.7-flash",
+    "models/gemini-3.8-flash",
+]
+
+def fetch_feed(name, url, limit=16):
     items = []
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 PfefferNewsBot/1.0"})
@@ -32,7 +44,7 @@ def fetch_feed(name, url, limit=18):
         for item in root.findall(".//item")[:limit]:
             title = (item.findtext("title") or "").strip()
             link = (item.findtext("link") or "").strip()
-            desc = (item.findtext("description") or "").strip()[:300]
+            desc = (item.findtext("description") or "").strip()[:260]
             if title:
                 items.append(f"[{name}] {title} | {desc} | Link: {link}")
 
@@ -47,26 +59,6 @@ def fetch_feed(name, url, limit=18):
     except Exception as e:
         print(f"Warnung bei {name}: {e}")
     return items
-
-def get_flash_models(api_key):
-    """Gibt eine sortierte Liste stabiler Gemini-Flash-Modelle zurück."""
-    url = f"https://generativelanguage.googleapis.com/v1beta/models?key={api_key}"
-    with urllib.request.urlopen(url, timeout=30) as resp:
-        data = json.loads(resp.read().decode("utf-8"))
-    models = data.get("models", [])
-    candidates = [
-        m["name"] for m in models
-        if "generateContent" in m.get("supportedGenerationMethods", [])
-        and "flash" in m["name"].lower()
-        and not any(x in m["name"].lower() for x in ["omni", "image", "audio", "tts", "live", "thinking", "exp"])
-    ]
-    # Stabile Modelle (ohne "preview") zuerst, dann nach Name absteigend
-    candidates.sort(key=lambda n: ("preview" in n.lower(), n), reverse=False)
-    stable = [n for n in candidates if "preview" not in n.lower()]
-    preview = [n for n in candidates if "preview" in n.lower()]
-    stable.sort(reverse=True)
-    preview.sort(reverse=True)
-    return stable + preview
 
 all_headlines = []
 for name, url in FEEDS:
@@ -106,8 +98,6 @@ Schlagzeilen:
 """
 
 api_key = os.environ["GEMINI_API_KEY"]
-models = get_flash_models(api_key)
-print(f"Verfügbare Flash-Modelle: {models}")
 
 payload = json.dumps({
     "contents": [{"parts": [{"text": prompt}]}],
@@ -115,20 +105,20 @@ payload = json.dumps({
 }).encode("utf-8")
 
 result = None
-for model_name in models:
+for model_name in PREFERRED_MODELS:
     try:
         print(f"Versuche Modell: {model_name} ...")
         api_url = f"https://generativelanguage.googleapis.com/v1beta/{model_name}:generateContent?key={api_key}"
         req = urllib.request.Request(api_url, data=payload, headers={"Content-Type": "application/json"})
-        with urllib.request.urlopen(req, timeout=90) as resp:
+        with urllib.request.urlopen(req, timeout=45) as resp:
             result = json.loads(resp.read().decode("utf-8"))
         print(f"Erfolg mit: {model_name}")
         break
-    except urllib.error.HTTPError as e:
-        print(f"Überspringe {model_name} (HTTP {e.code})")
+    except Exception as e:
+        print(f"Überspringe {model_name}: {e}")
 
 if result is None:
-    raise RuntimeError("Kein Modell konnte die Anfrage im Free Tier verarbeiten.")
+    raise RuntimeError("Kein Modell konnte die Anfrage rechtzeitig verarbeiten.")
 
 text = result["candidates"][0]["content"]["parts"][0]["text"].strip()
 news_data = json.loads(text)
