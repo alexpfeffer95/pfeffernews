@@ -6,7 +6,7 @@ import urllib.error
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
-# Zuverlässige RSS-Feeds (Überregional + Regional Hunsrück / RLP)
+# Zuverlässige RSS-Feeds (Überregional + Regional Hunsrück / Trier / RLP)
 FEEDS = [
     ("Tagesschau", "https://www.tagesschau.de/infoservices/alle-meldungen-100~rss2.xml"),
     ("Heise Tech", "https://www.heise.de/rss/heise-top-atom.xml"),
@@ -16,8 +16,8 @@ FEEDS = [
     ("SWR Aktuell RLP", "https://news.google.com/rss/search?q=" + urllib.parse.quote(
         "site:swr.de/swraktuell/rheinland-pfalz"
     ) + "&hl=de&gl=DE&ceid=DE:de"),
-    ("Regional Hunsrück", "https://news.google.com/rss/search?q=" + urllib.parse.quote(
-        'Hunsrück OR "Rhein-Hunsrück" OR Simmern OR Kastellaun OR Kirchberg OR "Idar-Oberstein" OR "Bad Kreuznach" OR Mosel OR Morbach OR Sohren OR Hahn'
+    ("Regional Hunsrück & Trier", "https://news.google.com/rss/search?q=" + urllib.parse.quote(
+        'Hunsrück OR "Rhein-Hunsrück" OR Simmern OR Kastellaun OR Kirchberg OR "Idar-Oberstein" OR "Bad Kreuznach" OR Mosel OR Morbach OR Sohren OR Hahn OR Trier OR "Trier-Saarburg" OR Bernkastel OR Wittlich'
     ) + "&hl=de&gl=DE&ceid=DE:de"),
 ]
 
@@ -71,7 +71,7 @@ Du bist die ruhige, sachliche Redaktion der Nachrichten-App "PfefferNews".
 Erstelle aus den folgenden aktuellen Schlagzeilen der letzten 24 Stunden EIN kompaktes, ausgewogenes Tages-Briefing ohne Clickbait, ohne Dramatisierung und ohne doppelte Themen.
 
 Wähle insgesamt 24 bis 28 Meldungen aus, idealerweise so verteilt:
-- 6 bis 8 Meldungen für "Regional" (Hunsrück, Rhein-Hunsrück, Birkenfeld/Idar-Oberstein, Bad Kreuznach, Mosel, Rheinland-Pfalz)
+- 6 bis 8 Meldungen für "Regional" (Hunsrück, Rhein-Hunsrück, Birkenfeld/Idar-Oberstein, Bad Kreuznach, Mosel, Trier, Rheinland-Pfalz)
 - 4 bis 6 Meldungen für "Politik"
 - 4 bis 5 Meldungen für "Wirtschaft"
 - 4 bis 5 Meldungen für "Technik"
