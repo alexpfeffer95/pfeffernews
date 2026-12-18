@@ -1,0 +1,103 @@
+import json
+import os
+import urllib.request
+import urllib.parse
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
+
+# Kostenlose RSS-Feeds (Überregional + Regional Hunsrück / RLP)
+FEEDS = [
+    ("Tagesschau", "https://www.tagesschau.de/infoservices/alle-meldungen-100~rss2.xml"),
+    ("DLF Nachrichten", "https://www.deutschlandfunk.de/nachrichten-100.xml"),
+    ("SWR Aktuell RLP", "https://www.swr.de/swraktuell/rheinland-pfalz/index.rss"),
+    ("Heise Tech", "https://www.heise.de/rss/heise-top-atom.xml"),
+    # Gezielter Google News RSS-Feed für den Hunsrück & erweiterte Umgebung
+    ("Regional Hunsrück", "https://news.google.com/rss/search?q=" + urllib.parse.quote(
+        'Hunsrück OR "Rhein-Hunsrück" OR Simmern OR Kastellaun OR Kirchberg OR "Idar-Oberstein" OR "Bad Kreuznach" OR Mosel OR Morbach OR Sohren OR Hahn'
+    ) + "&hl=de&gl=DE&ceid=DE:de"),
+]
+
+def fetch_feed(name, url, limit=18):
+    items = []
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 PfefferNewsBot/1.0"})
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            data = resp.read()
+        root = ET.fromstring(data)
+        
+        # RSS 2.0
+        for item in root.findall(".//item")[:limit]:
+            title = (item.findtext("title") or "").strip()
+            link = (item.findtext("link") or "").strip()
+            desc = (item.findtext("description") or "").strip()[:300]
+            if title:
+                items.append(f"[{name}] {title} | {desc} | Link: {link}")
+        
+        # Atom (z. B. Heise)
+        if not items:
+            ns = {"atom": "http://www.w3.org/2005/Atom"}
+            for entry in root.findall("atom:entry", ns)[:limit]:
+                title = (entry.findtext("atom:title", default="", namespaces=ns) or "").strip()
+                link_el = entry.find("atom:link", ns)
+                link = link_el.attrib.get("href", "") if link_el is not None else ""
+                if title:
+                    items.append(f"[{name}] {title} | Link: {link}")
+    except Exception as e:
+        print(f"Fehler bei {name}: {e}")
+    return items
+
+all_headlines = []
+for name, url in FEEDS:
+    all_headlines.extend(fetch_feed(name, url))
+
+prompt = f"""
+Du bist die ruhige, sachliche Redaktion der Nachrichten-App "PfefferNews".
+Erstelle aus den folgenden aktuellen Schlagzeilen der letzten 24 Stunden EIN kompaktes, ausgewogenes Tages-Briefing ohne Clickbait, ohne Dramatisierung und ohne doppelte Themen.
+
+Wähle insgesamt 24 bis 28 Meldungen aus, idealerweise so verteilt:
+- 6 bis 8 Meldungen für "Regional" (Hunsrück, Rhein-Hunsrück, Birkenfeld/Idar-Oberstein, Bad Kreuznach, Mosel, Rheinland-Pfalz)
+- 4 bis 6 Meldungen für "Politik"
+- 4 bis 5 Meldungen für "Wirtschaft"
+- 4 bis 5 Meldungen für "Technik"
+- 4 bis 5 Meldungen für "Wissen & Alltag"
+
+Antworte AUSSCHLIESSLICH mit einem validen JSON-Objekt in genau diesem Format:
+{{
+  "datum": "{datetime.now().strftime('%d.%m.%Y')}",
+  "meldungen": [
+    {{
+      "id": "kurze-eindeutige-id",
+      "titel": "Ruhige, sachliche Überschrift",
+      "zusammenfassung": "Genau 1 bis 2 kurze, neutrale Sätze ohne Wertung.",
+      "thema": "Regional" | "Politik" | "Wirtschaft" | "Technik" | "Wissen & Alltag",
+      "stimmung": "gut" | "neutral" | "belastend",
+      "quelle": "Name der Quelle",
+      "url": "Original-Link"
+    }}
+  ]
+}}
+
+Schlagzeilen:
+{chr(10).join(all_headlines)}
+"""
+
+api_key = os.environ["GEMINI_API_KEY"]
+api_url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={api_key}"
+
+payload = json.dumps({
+    "contents": [{"parts": [{"text": prompt}]}],
+    "generationConfig": {"responseMimeType": "application/json"}
+}).encode("utf-8")
+
+req = urllib.request.Request(api_url, data=payload, headers={"Content-Type": "application/json"})
+with urllib.request.urlopen(req, timeout=90) as resp:
+    result = json.loads(resp.read().decode("utf-8"))
+
+text = result["candidates"][0]["content"]["parts"][0]["text"].strip()
+news_data = json.loads(text)
+news_data["generiert_am"] = datetime.now(timezone.utc).isoformat()
+
+with open("heute.json", "w", encoding="utf-8") as f:
+    json.dump(news_data, f, ensure_ascii=False, indent=2)
+
+print(f"Fertig! {len(news_data.get('meldungen', []))} Meldungen in heute.json gespeichert.")
