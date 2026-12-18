@@ -2,8 +2,9 @@ name: PfefferNews aktualisieren
 
 on:
   schedule:
-    - cron: '0 5 * * *'  # Jeden Morgen 06:00 Uhr MEZ (05:00 UTC)
-  workflow_dispatch:      # Erlaubt manuelles Starten zum Testen
+    - cron: '0 5 * * *'   # Morgen-Ausgabe: 06:00 Uhr MEZ (05:00 UTC)
+    - cron: '0 16 * * *'  # Abend-Ausgabe: 17:00 Uhr MEZ (16:00 UTC)
+  workflow_dispatch:       # Erlaubt manuelles Starten zum Testen
 
 permissions:
   contents: write
