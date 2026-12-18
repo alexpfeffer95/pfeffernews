@@ -2,222 +2,221 @@
   "datum": "18.12.2026",
   "meldungen": [
     {
-      "id": "hunsrueck-hahn-drohnen",
-      "titel": "Flughafen Hahn wappnet sich gegen Sabotage und Drohnen",
-      "zusammenfassung": "Angesichts erhöhter Sicherheitsanforderungen bereitet sich der Flughafen Frankfurt-Hahn im Hunsrück verstärkt auf potenzielle Bedrohungen durch Sabotage und unbemannte Flugobjekte vor. Die Maßnahmen sollen den Schutz der kritischen Infrastruktur in der Region erhöhen.",
-      "thema": "Regional",
-      "stimmung": "neutral",
-      "quelle": "Rhein-Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVlNwMHU0OFlveHBON0kwQ1l1MFNKRDh0U1FCUGFzbFgxaDRGM25DWDBQX3BEa2YybXZ5MFhVSXpnRXcxR2JvOFQ3WTRIM0F5Q0NIT3Vyd3B6XzFSbnBfVnRCWHV0bzhLY0w2TERIcnR6Q1FoelQwMWJxaUxMX1QtcXR6SElWSkVLVGFZNXFIWUlsNlBRZ3VWNk5hT1VCM0hFZHN5Uk9OYTFxMGxmLVQ4RTRfc2ZNUzlP?oc=5"
-    },
-    {
-      "id": "hunsrueck-traktoren-lichtfahrt",
-      "titel": "Festlich geschmückte Traktoren rollen durch den Hunsrück",
-      "zusammenfassung": "Im Rahmen der diesjährigen Lichterfahrt ziehen beleuchtete Landmaschinen durch verschiedene Ortschaften im Hunsrück. Die Aktion sorgt in der dunklen Jahreszeit für viel Zuspruch bei Schaulustigen.",
-      "thema": "Regional",
-      "stimmung": "gut",
-      "quelle": "Wochenspiegel",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOR19VMVlDOUcwRVNMR1ZOQ1Y2R05tYWpza1RLUUpCd19xRFU5V3YtY1dTdlJvdTExWlZJV1Q3WEh0dzJ6cGR3WkJUVnN2eXE1M01qNlhZNVJMaGZlZGlBaThLNU9IWTAyV3pvQlE2XzgxWnhGTDhGM3pTREdYZVhIZnkxbFhKdTR5WG0tUzQ3RDlpdWNJZmI2ZXpHMzZ5cEdnQ1NqVXg2aU1faDA5ZjRiV1IzZ3NfdlNWSVNEeURSc2dyOW9LREFpZndES0U4M29EMTBOSUVn?oc=5"
-    },
-    {
-      "id": "hunsrueck-felssturz-kreuznach",
-      "titel": "Felsbrocken stürzen auf Bundesstraße im Kreis Bad Kreuznach",
-      "zusammenfassung": "Nach Gesteinsabgängen infolge von Witterungseinflüssen musste eine Straße im Kreis Bad Kreuznach vorübergehend gesichert werden. Verletzt wurde bei dem Vorfall nach ersten Angaben niemand.",
+      "id": "reg-hackerangriff-uni-trier",
+      "titel": "Hackerangriff auf Universität Trier führt zu Systemausfällen",
+      "zusammenfassung": "Ein Cyberangriff hat die IT-Systeme der Universität Trier lahmgelegt. Studierende und Mitarbeitende sind von massiven Einschränkungen im digitalen Studienbetrieb betroffen.",
       "thema": "Regional",
       "stimmung": "belastend",
-      "quelle": "tagesschau.de",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbnZKNnYwUzFpMkN5R21iSGg1cWdFbTZYOFF4R1ZzOW05bm14bGZTRlVObWJlNHpaSmllZ0JQekVGWW03cGQ2STVicVlPa0JfRDlMQTluNjBLREVCRk9lT1VBdUp6Snh3TU9LdWhXR1dHV01VVGZQR1N2VkQ4Mzc2Vnptd3Y1dzVJOWRQblVMSjRteEdjQUw5YWYwRD46bE5iQXRGVzF5SWx3YUJPUF93NGxWbkdGc2hSMDFVYkhHTktYdw?oc=5"
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN2FzMGxtM01GRjZQM0lQc2llZDhsTXpkN2JodlF2bFp0a3dmUHBZWmdpRDdzMTEwc1FoNHZuQ2stQWlKdElrdHlRbmI3YWcwTUFmS1VyelF6VjJUZUdHbm9ybmZGYXIzTXFDbDYtVGowZDdzRWd0X2ZTSlpXRDRmN204UDFSbFBvbE5MMUVBSFlnTjRBZVY0RlB6M0pYWmlIRms4ODEya2tBS1Vod2pFbkFYMl9VdGd1?oc=5"
     },
     {
-      "id": "hunsrueck-asylunterkuenfte-land",
-      "titel": "Land will Asylunterkünfte in der Region ausbauen",
-      "zusammenfassung": "Die Landesregierung plant den Ausbau von Aufnahmeeinrichtungen für Asylbewerber unter anderem an den Standorten Trier, Hermeskeil und am Flughafen Hahn. Damit soll auf anhaltende Kapazitätsengpässe reagiert werden.",
+      "id": "reg-felsen-bundesstrasse",
+      "titel": "Felssturz blockiert Bundesstraße in Rheinland-Pfalz",
+      "zusammenfassung": "Nach einem plötzlichen Felssturz auf eine Bundesstraße gab es glücklicherweise keine Verletzten. Die Aufräum- und Sicherungsarbeiten dauern an.",
       "thema": "Regional",
       "stimmung": "neutral",
-      "quelle": "Volksfreund",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRnh6ZG5TSjEtaDBTSGNhTUpyb2dlSnE0bGZxbURvY3BnNGs5YXo0Zm5pX1BfLTY0TUIwMmdQZHpfd0JVRF9MWVN0N0NBT25zV3I3MG5pNU4yOGFEcFdEQmFHNi1IV0hXdUpkQmhfdml3QVRsNDF1amxfZDNWMmVubWpJeFNNNG4yb2U5T0ZOVHlkWmZpYVIxam1GVW1md2FETUNhRm5UelJleldCTld6U0NqcG1rUHdWV0VqcjJ3?oc=5"
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSjVyVjBaejkwUjVCQV9Fa0drU2Vub1MyMGhFZUh5NHhqNXVBSlBVeHd2WDhfd1o1TXBNdnB0MUxDdGVEdkJDTVpPTWlNVzBWOWlISktqVW1FVUF0aFRNRzB0RWdBRjhHeVlURjR4VDVHVlNkUUdheTh2YXczcGRxeWxBdGlUTkxnY21TQ1BPc0NZRUU2d2tfOUlfTmZHa2ZnRWNDczNVV2RYV0F2T2ROWlZRUUlOQQ?oc=5"
     },
     {
-      "id": "hunsrueck-ryanair-hahn",
-      "titel": "Billigairline signalisiert Wachstumspläne für 2027",
-      "zusammenfassung": "Die Fluggesellschaft Ryanair strebt für das Jahr 2027 europaweites Wachstum an und prüft dabei auch Ausweitungen der Angebote an regionalen Standorten wie dem Flughafen Hahn.",
+      "id": "reg-strassenausbau-beitraege",
+      "titel": "Rheinland-Pfalz schafft Straßenausbau-Beiträge ab",
+      "zusammenfassung": "Das Land Rheinland-Pfalz streicht die umstrittenen Beiträge für den Straßenausbau komplett. Zur Entlastung der Kommunen ist ein Landeszuschuss von 100 Millionen Euro vorgesehen.",
       "thema": "Regional",
       "stimmung": "gut",
-      "quelle": "Rhein-Zeitung",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ2FnbHRMVEU3T2sxU0gxMFhYc2REVk9aWG1RbWZVaXJTTnFFeXhFVU5lLTdKaG9UY0dZN2xjTmVkRFhOUGlZa1cwUjR1b3pUT184VHRNa2JMMXNsR2lRckNxWkgtU0VSUGxSV01zdHdmTjl3d19IdmhnMTFWU242ZGhWVW42MFZkdWNRQzBkVE5OVXBhN2NMeS1WX09NRE9RU3VyZmVPM0F4M2tWT1ZPRA?oc=5"
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVnVkMXUtZFIxZDJrZVd1XzJPTjNYUzRfTlBSbnlUeG1NTHlhZmItdUxFdnRmdkRxaU1xc3R5bjNYWVlNQUQtekgzWllnY0h5SlJmVUgzdmdEanpxNkZ4YmExbkRubFRndko5V29xanR1Q2FDOFVtMUxTeVM3aDVNNGNmUUVXdnFFbThUTWc2a0JCS0NNWi1VVFFoUkhURmtGOGR5QzB3c3prbDhBM2xB?oc=5"
     },
     {
-      "id": "hunsrueck-silvesterlauf-kreuznach",
-      "titel": "Vorbereitungen für traditionelle Silvesterläufe laufen",
-      "zusammenfassung": "In Bad Kreuznach und Waldböckelheim laufen die Anmeldungen für die kommenden Silvesterläufe. Die Sportveranstaltungen bilden traditionell den sportlichen Jahresabschluss in der Region.",
+      "id": "reg-weihnachtsmarkt-trier",
+      "titel": "Trierer Weihnachtsmarkt schließt nach erfolgreicher Saison",
+      "zusammenfassung": "Der Weihnachtsmarkt in Trier geht für dieses Jahr zu Ende. Veranstalter und Händler ziehen ein positives Fazit der vergangenen Wochen.",
       "thema": "Regional",
       "stimmung": "gut",
-      "quelle": "Die Rheinpfalz",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ09xNEZxWWdYTlBUTVFQUVZ5NzBUQ1BBSThuQ2hvS1J6YnZyamh4ZXp1MEpYWGNrYXZDdm40emJTdURma2lfZkV2ckhyRERIMnZ6T1Y3VDlkOHJ3M0FFY0RrNF9iRWJwVUo2ZkZoWDVWajlaNmJrMTd2MzBCblRudlRqMUNyQ01wY1dsN2NHQ0I2TGl3M0VtMzBwZ0hscjN3OTE1eFBET3ItVXFJM1BQbzZFdjE?oc=5"
+      "quelle": "Tagesschau",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hUDVLNmVGZ09iS0pGNlhTQUVjRl9FSU9Uemt3R3ltWWNDMXkxdVRqYlNwMWNBbTRVYTA3TmpORUR1SXJDWjhtTmhSMnhtZVBNMTkySU9kc1AtM3lVaFI0?oc=5"
     },
     {
-      "id": "hunsrueck-sgd-mosel-sicherheit",
-      "titel": "SGD Nord investiert in die Sicherheit an der Mosel",
-      "zusammenfassung": "Die Struktur- und Genehmigungsdirektion Nord investiert in Baumaßnahmen zur Verbesserung des Hochwasserschutzes und der Infrastruktursicherheit entlang der Mosel.",
+      "id": "reg-polizei-kontrolle-flucht",
+      "titel": "Schwerer Zwischenfall bei Polizeikontrolle in der Region",
+      "zusammenfassung": "Bei einer Verkehrskontrolle sind zwei Polizeibeamte schwer verletzt worden. Der Autofahrer flüchtete, die Fahndung läuft auf Hochtouren.",
+      "thema": "Regional",
+      "stimmung": "belastend",
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSFJCaFFJdE1FbXNEUm9lTXo2VnZIQWprYmZKZThHekhHclN3UnZiNFM2YjVDd0N2RC1aRlpfUTdiVlRMNWtYSnlJNE13dGNjZ3BqTjdUWm45NVpIU2puTDdSaWJZVnhFWmc5OGc5WFdhNEdzRWMtVFFkYzBySGlqUW5FaDhiVklNc29makQ4WTdEa1VNeXpVZExtQ2dpTV9tckI2NFNXOXZKLVlvYVp6SXlHSUZvc3c?oc=5"
+    },
+    {
+      "id": "reg-idar-oberstein-umfrage",
+      "titel": "Online-Umfrage zur Belebung der Innenstadt von Idar-Oberstein",
+      "zusammenfassung": "Die Stadt Idar-Oberstein startet eine digitale Bürgerbeteiligung. Ziel ist es, neue Ideen für die Attraktivitätssteigerung der Innenstadt zu sammeln.",
+      "thema": "Regional",
+      "stimmung": "neutral",
+      "quelle": "Wochenspiegel",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV3ZJQUJnMEhBdE1pTUJybHpfSHhVZFlvNDRIZ3RUTUJ4WHNSYjB5V1NEaXRNYWhtUGF0NXJoYVhRcTdrMkRRaEE3VkxkOV9vRG1EdVc1S0xhRmtvc0phYlFjT1ZPTUg2d3dzYzNJeWlab21Bc25VWXZGTmNpQjZ3SWpGb1Z0c0xVMVRBbUpFR1JwYVV4YmgtNXBOT05ZZ2dzQ0cwaXpoLXdyR1ZpNkNUNExMX2lvQQ?oc=5"
+    },
+    {
+      "id": "reg-sgd-nord-mosel",
+      "titel": "SGD Nord investiert in den Hochwasserschutz an der Mosel",
+      "zusammenfassung": "Die Struktur- und Genehmigungsdirektion Nord stellt zusätzliche Mittel bereit. Damit sollen bestehende Schutzanlagen modernisiert und die Sicherheit erhöht werden.",
       "thema": "Regional",
       "stimmung": "neutral",
       "quelle": "Blick aktuell",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQk11OW5WQnlReTQ1SWZIMjlkZGhVNVFpck5MaFFCSGM3dlFsV0NRY0w0a01hZG9Zb2lmNWtFQ0NCU1lVQmRmZFZDZjRZRjd6NHRoVFFPMl9xYTYyU0Q5M3QxZUNKTWQzU2ZSYmZRTm1ZOHh2TnlYcFljcVVaQloxWmpoVmZzS1FwY1owTy1FT0NENmpaQXlwazFyWFRwT2ZsSFE?oc=5"
     },
     {
-      "id": "hunsrueck-idar-oberstein-umfrage",
-      "titel": "Online-Umfrage zur Belebung der Idar-Obersteiner Innenstadt",
-      "zusammenfassung": "Die Stadt Idar-Oberstein startet eine digitale Bürgerbefragung, um Ideen und Vorschläge zur Attraktivitätssteigerung und Belebung des Zentrums zu sammeln.",
+      "id": "reg-wohnungsbrand-trier",
+      "titel": "Feuerwehr rettet Person bei Wohnungsbrand in Trier",
+      "zusammenfassung": "Ein angebranntes Essen führte zu einem größeren Feuerwehreinsatz in einer Trierer Wohnung. Eine Person konnte rechtzeitig gerettet werden.",
       "thema": "Regional",
-      "stimmung": "gut",
-      "quelle": "Wochenspiegel",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV3ZJQUJnMEhBdE1pTUJybHpfSHhVZFlvNDRIZ3RUTUJ4WHNSYjB5V1NEaXRNYWhtUGF0NXJoYVhRcTdrMkRRaEE3VkxkOV9vRG1EdVc1S0xhRmtvc0phYlFjT1ZPTUg2d3dzYzNJeWlab21Bc25VWXZGTmNpQjZ3SWpGb1Z0c0xVMVRBbUpFR1JwYVV4YmgtNXBOT05ZZ2dzQ0cwaXpoLXdyR1ZpNkNUNExMX2lvQQ?oc=5"
+      "stimmung": "neutral",
+      "quelle": "Volksfreund",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU3drNDdMSkpRQnpja3V3VjBjLUx1dDlibE1pb1FBQnhCUnpnWUJQb1dvNF9WWXYyVEJWd3hZOGhlZVZKWXY5VG5lX1ViZGMyTTR5NWk4TEYwN21yMlJiR3RrZDJ0YWlNWDBRTE5jX2ZBR2dydEwzbjF1b1VpMHJ2YWE4ME93S09BbjJRdU5Ya2VJY01tOTB0SzhCTWY2M3Qx?oc=5"
     },
     {
-      "id": "politik-epstein-veto-gekippt",
-      "titel": "US-Kongress überstimmt Trumps Veto beim Epstein-Gesetz",
-      "zusammenfassung": "Sowohl das Repräsentantenhaus als auch der Senat haben das Veto von US-Präsident Trump gegen ein Gesetz zur Aufarbeitung des Epstein-Skandals mit großer Mehrheit überwunden. Damit tritt die Regelung zur weiteren Akteneinsicht in Kraft.",
+      "id": "pol-bundesrat-afd",
+      "titel": "Bundestag und Länder beraten über Umgang mit der AfD",
+      "zusammenfassung": "Zehn Bundesländer fordern die Einrichtung einer Arbeitsgruppe zur Prüfung eines AfD-Verbots. Bundesinnenminister Dobrindt legte stattdessen einen alternativen Vorschlag vor.",
       "thema": "Politik",
       "stimmung": "neutral",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/amerika/trump-und-die-epsteinfiles-100.html"
+      "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-gegenvorschlag-dobrindt-100.html"
     },
     {
-      "id": "politik-reservisten-gesetz",
-      "titel": "Bundestag beschließt Stärkung der Reserve",
-      "zusammenfassung": "Mit einem neuen Gesetz sollen Reservisten der Bundeswehr künftig zu bestimmten Wehrübungen verpflichtet werden können. Ziel ist es, die personellen Kapazitäten der Streitkräfte bis zum Jahr 2033 deutlich zu erhöhen.",
+      "id": "pol-bundeswehr-reserve",
+      "titel": "Bundestag beschließt Stärkung der militärischen Reserve",
+      "zusammenfassung": "Mit einer Neuregelung sollen Wehrübungen für Reservisten künftig verpflichtend sein. Die Reserve soll in den kommenden Jahren personell deutlich aufgestockt werden.",
       "thema": "Politik",
       "stimmung": "neutral",
       "quelle": "Tagesschau",
       "url": "https://www.tagesschau.de/inland/innenpolitik/reservisten-wehruebungen-100.html"
     },
     {
-      "id": "politik-afd-pruefung-bundesrat",
-      "titel": "Bundesrat berät über Initiative zu AfD-Prüfverfahren",
-      "zusammenfassung": "Mehrere Bundesländer beraten im Bundesrat über die Einrichtung einer Arbeitsgruppe zur Prüfung eines möglichen Verbotsantrags gegen die AfD. Innenpolitiker diskutieren parallel über unterschiedliche rechtliche Vorgehensweisen.",
+      "id": "pol-scheuer-urteil",
+      "titel": "Ehemaliger Verkehrsminister Scheuer wegen Falschaussage verurteilt",
+      "zusammenfassung": "Wegen einer Falschaussage im Untersuchungsausschuss zur Maut ist der frühere Bundesverkehrsminister Andreas Scheuer gerichtlich verurteilt worden.",
       "thema": "Politik",
-      "stimmung": "neutral",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-100.html"
+      "stimmung": "belastend",
+      "quelle": "Deutschlandfunk",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQY21EQTZFUnBDTmlacG12UVVGWlJmM0FUaHB4dVpOUTUwZU0zQWJReWJnR1JRbXhxcWRDVVRyOXpMSnVHdmRNcm9vcTU0eTNpbU9fUC0yT1BTRE56aXJzUzJSbTVILUFvX3BKZVBjRFRUdmpwQmhKM05STWtLSGp2b2s4c0FhdGdOZnYwM2JESlBna0pCWFlGb014QW5TWmxnYUFhZ1RhVQ?oc=5"
     },
     {
-      "id": "politik-rentenausgleich-scheidung",
-      "titel": "Bundestag schließt Lücke beim Rentenausgleich",
-      "zusammenfassung": "Eine Regelungslücke beim Versorgungsausgleich nach Scheidungen wurde vom Parlament behoben, um künftig auch nachträgliche Korrekturen zu ermöglichen. Die Maßnahme zielt vor allem auf die Verhinderung von Altersarmut bei Frauen ab.",
+      "id": "pol-rentenausgleich",
+      "titel": "Bundestag schließt Lücke beim Rentenausgleich nach Scheidung",
+      "zusammenfassung": "Künftig werden bei Versorgungsausgleichen nach Scheidungen auch nachträgliche Korrekturen berücksichtigt. Damit soll insbesondere Altersarmut bei Frauen entgegengewirkt werden.",
       "thema": "Politik",
       "stimmung": "gut",
       "quelle": "Tagesschau",
       "url": "https://www.tagesschau.de/inland/innenpolitik/rentenausgleich-scheidung-bundestag-100.html"
     },
     {
-      "id": "wirtschaft-hexensabbat-dax",
-      "titel": "Beobachter blicken auf den großen Verfallstag an den Börsen",
-      "zusammenfassung": "Der sogenannte Hexensabbat sorgt an den Finanzmärkten für erhöhte Handelsvolumina. Anleger verfolgen, ob der DAX trotz der Schwankungen wichtige charttechnische Marken verteidigen kann.",
+      "id": "wirt-marktbericht-dax",
+      "titel": "Börsen im Blick: Hexensabbat und DAX-Entwicklung",
+      "zusammenfassung": "Zum großen Verfallstag an den Terminbörsen blicken Anleger gespannt auf die Entwicklung des DAX. Nach positiven Vorgaben aus den USA steht die Marke von 25.000 Punkten im Fokus.",
       "thema": "Wirtschaft",
       "stimmung": "neutral",
       "quelle": "Tagesschau",
       "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-erholung-wall-street-100.html"
     },
     {
-      "id": "wirtschaft-bahn-sanierung",
-      "titel": "Hintergründe zur schleppenden Sanierung des Schienennetzes",
-      "zusammenfassung": "Die Deutsche Bahn investiert massiv in die Modernisierung ihrer Infrastruktur, doch die Generalsanierung kommt nur langsam voran. Experten verweisen auf tiefgreifende strukturelle Probleme hinter den anhaltenden Verzögerungen.",
-      "thema": "Wirtschaft",
-      "belastend": "belastend",
-      "stimmung": "belastend",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/podcast-11km-bahn-generalsanierung-100.html"
-    },
-    {
-      "id": "wirtschaft-kapazitaetsmarkt-strom",
-      "titel": "Geplanter Kapazitätsmarkt soll Stromversorgung sichern",
-      "zusammenfassung": "Um drohenden Engpässen durch Dunkelflauten vorzubeugen, plant die Bundesregierung die Einführung eines Kapazitätsmarktes ab 2032. Damit sollen Investitionen in flexible Kraftwerke abgesichert werden.",
+      "id": "wirt-kapazitätsmarkt",
+      "titel": "Geplanter Kapazitätsmarkt soll Stromlücken abfedern",
+      "zusammenfassung": "Um Netzengpässe und Dunkelflauten in Zukunft auszugleichen, plant die Bundesregierung die Einführung eines Kapazitätsmarktes ab 2032. Dieser soll die Versorgungssicherheit garantieren.",
       "thema": "Wirtschaft",
       "stimmung": "neutral",
       "quelle": "Heise Tech",
       "url": "https://www.heise.de/news/Dunkelflauten-und-Netzengpaesse-Deutschland-droht-Versorgungsrisiko-11565146.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
     },
     {
-      "id": "wirtschaft-eu-sanktionen-russland",
-      "titel": "EU beschließt neues Sanktionspaket mit Fokus auf Krypto",
-      "zusammenfassung": "Die Europäische Union hat weitere Wirtschaftssanktionen gegen Russland beschlossen. Erstmals werden dabei verstärkt auch Kryptowährungsplattformen ins Visier genommen, um Umgehungsversuche zu erschweren.",
+      "id": "wirt-tkg-novelle",
+      "titel": "Bundestag beschließt Telekommunikationsgesetz-Novelle",
+      "zusammenfassung": "Die Neufassung des TKG soll den Ausbau von Mobilfunkmasten, Bahn-Kommunikation und Glasfaser beschleunigen. Davon sollen sowohl Mieter als auch Netzbetreiber profitieren.",
       "thema": "Wirtschaft",
-      "stimmung": "neutral",
-      "quelle": "Heise Tech",
-      "url": "https://www.heise.de/news/Russland-EU-verhaengt-neues-Sanktionspaket-nimmt-Krypto-Plattformen-ins-Visier-11564955.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
-    },
-    {
-      "id": "technik-virtualbox-rettung",
-      "titel": "Ehemalige Entwickler planen Fortführung von VirtualBox",
-      "zusammenfassung": "Nach Berichten über eine mögliche Einstellung der Virtualisierungssoftware arbeiten frühere Entwickler an Konzepten zur Rettung des Projekts. Die Open-Source-Community zeigt großes Interesse an einer Fortführung.",
-      "thema": "Technik",
       "stimmung": "gut",
       "quelle": "Heise Tech",
-      "url": "https://www.heise.de/news/VirtualBox-vor-dem-Aus-Ehemalige-Entwickler-planen-die-Rettung-11565606.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+      "url": "https://www.heise.de/news/Bundestag-beschliesst-TKG-Novelle-Vorrang-fuer-Funkmasten-Bahn-und-Glasfaser-11564584.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
     },
     {
-      "id": "technik-digitaler-fuehrerschein",
-      "titel": "Kfz-Fahrer können Führerschein nun digital vorzeigen",
-      "zusammenfassung": "Kraftfahrer in Deutschland haben ab sofort die Möglichkeit, ihren Führerschein bei Verkehrskontrollen in digitaler Form auf mobilen Endgeräten vorzuzeigen. Die Neuerung ist Teil fortlaufender Verwaltungsdigitalisierungen.",
+      "id": "wirt-boersenskandale",
+      "titel": "Aufarbeitung von Börsenskandalen rückt in den Fokus",
+      "zusammenfassung": "Falschangaben und Finanzskandale in Unternehmen belasten Anleger schwer. Experten analysieren die Lehren daraus und wie Investoren ihre Verluste minimieren können.",
+      "thema": "Wirtschaft",
+      "stimmung": "belastend",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/schwarzbuch-kapitalmarkt-skandale-100.html"
+    },
+    {
+      "id": "tech-digitaler-fuehrerschein",
+      "titel": "Führerschein ab sofort digital bei Kontrollen vorzeigbar",
+      "zusammenfassung": "Kraftfahrer können ihren Führerschein in Deutschland ab sofort digital auf dem Smartphone speichern. Die offizielle Anerkennung gilt unter anderem bei Polizeikontrollen.",
       "thema": "Technik",
       "stimmung": "gut",
       "quelle": "Deutschlandfunk",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQajRYc0FQOEYyWG1XcWkxNHF4QkdJbURSUlJQTWVOakZhQ1U2cUlYRHJmd3pBLUlMbkR2cGgtWlM1RWM2Z1hidmZrUUVuNTdwamRsTmxhRHVlOHlHU0hpRUNVQ2FVNDJfMDlPWl8zcDFxNEE4ajE5RkN2UlNWbTR2WWs5MWFocF9LcWNHVmhiZEZfYXBWaWFhUVRYVXhpX1JzZnNXbXhNeDNEOGNUTXlYVTJyWXVUSUdiR1VFQVU2alJaNzhFZjFVYmJxT0VOUQ?oc=5"
     },
     {
-      "id": "technik-tiktok-milliardenstrafe",
-      "titel": "EU-Kommission verhängt Geldstrafe gegen TikTok",
-      "zusammenfassung": "Wegen mangelnden Schutzes vor süchtig machenden Designelementen hat die EU-Kommission eine empfindliche Geldstrafe gegen die Videoplattform TikTok verhängt. Das Unternehmen muss nun algorithmische Anpassungen vornehmen.",
+      "id": "tech-virtualbox-rettung",
+      "titel": "Ehemalige Entwickler planen Fortführung von VirtualBox",
+      "zusammenfassung": "Nach ungewisser Zukunft formiert sich ein Team aus ehemaligen Entwicklern, um die Virtualisierungssoftware VirtualBox langfristig zu sichern.",
       "thema": "Technik",
-      "stimmung": "belastend",
-      "quelle": "Deutschlandfunk",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdGE2MU9pZ3NZcEswNlcxTkhqYnlwUWozVFNlLXJHVzNBQzFOdl8xWjNQaTZXVWtRWlZlaFp6cnk1aUJscVVyZFotYTNoQ0NOXzNSRHBUYjZOYi1hZ0NXSE5wbV9Za2VpdWpndUIxOHhYOTNFNHRoR2JmSUJIRElUbGdDZF9XZVhxaFg0R1Rhb3F0VG9UREEtZjFUVWtpMHpJSXRHSWdfbDRIdk1BVjlJbw?oc=5"
+      "stimmung": "gut",
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/VirtualBox-vor-dem-Aus-Ehemalige-Entwickler-planen-die-Rettung-11565606.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
     },
     {
-      "id": "technik-google-suche-aenderung",
-      "titel": "Google schränkt Suchergebnisse für anonyme Nutzer ein",
-      "zusammenfassung": "Ohne aktiven Login zeigt die Google-Suche in bestimmten Bereichen künftig nur noch eine begrenzte Anzahl an Treffern pro Anfrage an. Damit reagiert der Betreiber auf veränderte Nutzungsbedingungen und automatisierte Abfragen.",
+      "id": "tech-google-suche-login",
+      "titel": "Google-Suche schränkt Ergebnisse für anonyme Nutzer ein",
+      "zusammenfassung": "Wer die Google-Suche ohne Benutzerkonto verwendet, bekommt ab sofort nur noch maximal 30 Treffer pro Anfrage angezeigt. Für weitere Ergebnisse ist ein Login erforderlich.",
       "thema": "Technik",
       "stimmung": "neutral",
       "quelle": "Heise Tech",
       "url": "https://www.heise.de/news/Google-zeigt-anonymen-Nutzern-nur-noch-30-Treffer-11565280.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
     },
     {
-      "id": "wissen-galaxie-sterne-modelle",
-      "titel": "Frühe Galaxie stellt astronomische Modelle infrage",
-      "zusammenfassung": "Die Entdeckung einer besonders urtümlichen Galaxie durch Astronomen überrascht die Forschung. Die Beobachtungen passen nicht zu den bisher gängigen Modellen über die Entstehung der ersten Sterne im Universum.",
+      "id": "tech-tiktok-strafe-eu",
+      "titel": "EU verhängt empfindliche Auflagen gegen Videoplattform TikTok",
+      "zusammenfassung": "Wegen Verstößen gegen den Digital Services Act muss TikTok seinen Algorithmus und das App-Design grundlegend anpassen, um den Suchtfaktor zu mindern.",
+      "thema": "Technik",
+      "stimmung": "belastend",
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/Suchtfaktor-Videofeed-EU-verhaengt-Milliardenstrafe-gegen-TikTok-11564348.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+    },
+    {
+      "id": "tech-fritzbox-update",
+      "titel": "AVM verteilt großes Betriebssystem-Update für Fritzboxen",
+      "zusammenfassung": "Für gleich neun Modelle der beliebten Fritzbox-Router steht ab sofort das neue FritzOS 8.55 mit Sicherheits- und Leistungsverbesserungen bereit.",
+      "thema": "Technik",
+      "stimmung": "gut",
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/Neun-Fritzboxen-erhalten-FritzOS-8-55-11564926.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+    },
+    {
+      "id": "wissen-galaxie-sterne",
+      "titel": "Entdeckung einer urtümlichen Galaxie stellt Astronomen vor Rätsel",
+      "zusammenfassung": "Wissenschaftler haben eine ungewöhnlich urtümliche Galaxie entdeckt, die gängige Modelle zur Entstehung der ersten Sterne im Universum infrage stellt.",
       "thema": "Wissen & Alltag",
       "stimmung": "neutral",
       "quelle": "Heise Tech",
       "url": "https://www.heise.de/news/Urtuemlichste-Galaxie-bringt-Modelle-der-ersten-Sterne-ins-Wanken-11564452.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
     },
     {
-      "id": "wissen-ki-daten-umgang",
-      "zusammenfassung": "Datenschützer und Experten informieren über den Verbleib von Nutzerdaten, die an KI-Systeme wie ChatGPT übermittelt werden. Die Sensibilisierung für den Umgang mit sensiblen Informationen im Alltag wächst.",
-      "titel": "Transparenzdebatte über den Umgang mit Daten bei KI-Diensten",
+      "id": "wissen-peru-erdruetsch",
+      "zusammenfassung": "Nach heftigen Regenfällen kam es in Peru zu einem schweren Erdrutsch, der mehrere Häuser begrub. Mindestens 19 Menschen kamen ums Leben.",
+      "titel": "Schwerer Erdrutsch in Peru fordert zahlreiche Todesopfer",
       "thema": "Wissen & Alltag",
-      "stimmung": "neutral",
-      "quelle": "Heise Tech",
-      "url": "https://www.heise.de/news/Das-passiert-mit-allen-Informationen-die-man-Muse-dots-und-ChatGPT-gibt-11556128.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+      "stimmung": "belastend",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/amerika/peru-erdruetsch-tote-100.html"
     },
     {
-      "id": "wissen-gesundheitswesen-datenschutz",
-      "titel": "Neues Gesetz zur Digitalisierung im Gesundheitswesen",
-      "zusammenfassung": "Eine geplante Reform soll den Datenaustausch im medizinischen Sektor vereinfachen und zugleich die IT-Sicherheit stärken. Kritiker und Verbände diskutieren über die Balance zwischen medizinischem Nutzen und Patientendatenschutz.",
-      "thema": "Wissen & Alltag",
-      "stimmung": "neutral",
-      "quelle": "Heise Tech",
-      "url": "https://www.heise.de/news/Datenschutzreformen-BMDS-hofft-auf-heilsamen-Schub-fuer-die-Wirtschaft-11561658.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
-    },
-    {
-      "id": "wissen-glasfaserausbau-mieter",
-      "titel": "TKG-Änderung stärkt Rechte beim Glasfaserausbau",
-      "zusammenfassung": "Mit der Novellierung des Telekommunikationsgesetzes werden neue Regelungen für den flächendeckenden Netzausbau und den Mieterschutz eingeführt. Ziel ist es, den Zugang zu schnellen Internetanschlüssen zu beschleunigen.",
+      "id": "wissen-silvesterlauf",
+      "titel": "Vorbereitungen für traditionelle Silvesterläufe laufen an",
+      "zusammenfassung": "In mehreren Ortschaften der Region, darunter Bad Kreuznach, bereiten sich Läuferinnen und Läufer auf die traditionellen Silvesterläufe zum Jahresabschluss vor.",
       "thema": "Wissen & Alltag",
       "stimmung": "gut",
-      "quelle": "Heise Tech",
-      "url": "https://www.heise.de/news/Glasfaserausbau-Ein-Gesetz-das-helfen-koennte-11564829.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+      "quelle": "Die Rheinpfalz",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ09xNEZxWWdYTlBUTVFQUVZ5NzBUQ1BBSThuQ2hvS1J6YnZyamh4ZXp1MEpYWGNrYXZDdm40emJTdURma2lfZkV2ckhyRERIMnZ6T1Y3VDlkOHJ3M0FFY0RrNF9iRWJwVUo2ZkZoWDVWajlaNmJrMTd2MzBCblRudlRqMUNyQ01wY1dsN2NHQ0I2TGl3M0VtMzBwZ0hscjN3OTE1eFBET3ItVXFJM1BQbzZFdjE?oc=5"
     }
   ],
-  "generiert_am": "2026-12-18T09:49:57.565051+00:00"
+  "generiert_am": "2026-12-18T10:06:56.642099+00:00"
 }
