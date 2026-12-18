@@ -7,6 +7,8 @@
   <meta name="theme-color" content="#faf8f5" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#141413" media="(prefers-color-scheme: dark)">
   <meta name="apple-mobile-web-app-capable" content="yes">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%232f5d50'/%3E%3Ctext x='50' y='67' font-family='sans-serif' font-size='54' font-weight='700' text-anchor='middle' fill='%23faf8f5'%3EP%3C/text%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%232f5d50'/%3E%3Ctext x='50' y='67' font-family='sans-serif' font-size='54' font-weight='700' text-anchor='middle' fill='%23faf8f5'%3EP%3C/text%3E%3C/svg%3E">
   <style>
     :root {
       --bg: #faf8f5;
@@ -44,7 +46,7 @@
       background: var(--bg);
       color: var(--text);
       line-height: 1.5;
-      padding: 16px 16px 60px;
+      padding: 16px 16px 64px;
       max-width: 680px;
       margin: 0 auto;
       transition: background 0.2s, color 0.2s;
@@ -52,20 +54,25 @@
     header {
       display: flex;
       justify-content: space-between;
-      align-items: center;
-      margin-bottom: 14px;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 12px;
     }
     .brand h1 { font-size: 1.45rem; font-weight: 700; letter-spacing: -0.02em; }
-    .brand p { font-size: 0.85rem; color: var(--muted); }
+    .brand p { font-size: 0.83rem; color: var(--muted); }
+    .brand .stamp { font-size: 0.76rem; color: var(--muted); margin-top: 2px; }
+    .header-actions { display: flex; gap: 6px; align-items: center; flex-shrink: 0; }
     .icon-btn {
       background: var(--surface);
       border: 1px solid var(--border);
       color: var(--text);
       border-radius: 999px;
-      padding: 7px 12px;
-      font-size: 0.85rem;
+      padding: 6px 11px;
+      font-size: 0.82rem;
       cursor: pointer;
+      white-space: nowrap;
     }
+    .icon-btn:hover { border-color: var(--accent); }
     .progress-wrap {
       background: var(--border);
       height: 6px;
@@ -82,9 +89,33 @@
     .progress-text {
       font-size: 0.8rem;
       color: var(--muted);
-      margin-bottom: 14px;
+      margin-bottom: 12px;
       display: flex;
       justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+    .toggle-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 0.8rem;
+      cursor: pointer;
+    }
+    .toggle-btn.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+      font-weight: 500;
     }
     .filters { display: flex; flex-direction: column; gap: 8px; margin-bottom: 18px; }
     .chip-row {
@@ -118,9 +149,10 @@
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 15px 16px;
-      transition: opacity 0.2s, transform 0.2s;
+      transition: opacity 0.2s, border-color 0.2s;
     }
     .card.read { opacity: 0.5; }
+    .card.speaking { border-color: var(--accent); }
     .card-top {
       display: flex;
       justify-content: space-between;
@@ -145,16 +177,19 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 8px;
       font-size: 0.8rem;
+      flex-wrap: wrap;
     }
+    .card-buttons { display: flex; gap: 6px; align-items: center; }
     .source-link { color: var(--accent); text-decoration: none; font-weight: 500; }
-    .check-btn {
+    .action-btn {
       background: transparent;
       border: 1px solid var(--border);
       color: var(--text);
       border-radius: 8px;
-      padding: 5px 10px;
-      font-size: 0.8rem;
+      padding: 5px 9px;
+      font-size: 0.79rem;
       cursor: pointer;
     }
     .card.read .check-btn {
@@ -180,14 +215,23 @@
     <div class="brand">
       <h1>PfefferNews</h1>
       <p id="date-label">Lade heutiges Briefing …</p>
+      <p class="stamp" id="stamp-label"></p>
     </div>
-    <button class="icon-btn" id="theme-toggle">🌙 Dunkel</button>
+    <div class="header-actions">
+      <button class="icon-btn" id="refresh-btn" title="Neu laden">↻</button>
+      <button class="icon-btn" id="theme-toggle">🌙 Dunkel</button>
+    </div>
   </header>
 
   <div class="progress-wrap"><div class="progress-bar" id="progress-bar"></div></div>
   <div class="progress-text">
     <span id="progress-label">0 von 0 gelesen</span>
     <span id="reset-btn" style="cursor:pointer; text-decoration:underline;">Zurücksetzen</span>
+  </div>
+
+  <div class="toolbar">
+    <button class="toggle-btn" id="hide-read-btn">👁 Gelesene ausblenden</button>
+    <button class="toggle-btn" id="read-all-btn">🔊 Alle ungelesenen vorlesen</button>
   </div>
 
   <div class="filters">
@@ -198,7 +242,7 @@
     </div>
     <div class="chip-row" id="topic-filters">
       <button class="chip active" data-topic="Alle">Alle Themen</button>
-      <button class="chip" data-topic="Regional">Regional (Hunsrück)</button>
+      <button class="chip" data-topic="Regional">Regional (Hunsrück & Trier)</button>
       <button class="chip" data-topic="Politik">Politik</button>
       <button class="chip" data-topic="Wirtschaft">Wirtschaft</button>
       <button class="chip" data-topic="Technik">Technik</button>
@@ -216,11 +260,16 @@
   <script>
     const STORAGE_READ = 'pfeffernews_read_v1';
     const STORAGE_THEME = 'pfeffernews_theme_v1';
+    const STORAGE_HIDE_READ = 'pfeffernews_hide_read_v1';
+
     let allItems = [];
     let currentMood = 'alle';
     let currentTopic = 'Alle';
     let todayKey = '';
     let readIds = new Set();
+    let hideRead = localStorage.getItem(STORAGE_HIDE_READ) === '1';
+    let speakingId = null;
+    let isReadingAll = false;
 
     // Theme
     const themeBtn = document.getElementById('theme-toggle');
@@ -232,6 +281,90 @@
     applyTheme(localStorage.getItem(STORAGE_THEME) || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
     themeBtn.addEventListener('click', () => {
       applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+    });
+
+    // Gelesene ausblenden
+    const hideReadBtn = document.getElementById('hide-read-btn');
+    function updateHideReadBtn() {
+      hideReadBtn.classList.toggle('active', hideRead);
+      hideReadBtn.textContent = hideRead ? '✓ Gelesene ausgeblendet' : '👁 Gelesene ausblenden';
+    }
+    updateHideReadBtn();
+    hideReadBtn.addEventListener('click', () => {
+      hideRead = !hideRead;
+      localStorage.setItem(STORAGE_HIDE_READ, hideRead ? '1' : '0');
+      updateHideReadBtn();
+      render();
+    });
+
+    // Vorlesen (Web Speech API)
+    const readAllBtn = document.getElementById('read-all-btn');
+    function stopSpeech() {
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+      speakingId = null;
+      isReadingAll = false;
+      readAllBtn.classList.remove('active');
+      readAllBtn.textContent = '🔊 Alle ungelesenen vorlesen';
+      render();
+    }
+
+    function speakText(text, onEnd) {
+      if (!('speechSynthesis' in window)) {
+        alert('Dein Browser unterstützt keine Vorlesefunktion.');
+        return;
+      }
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = 'de-DE';
+      utter.rate = 1.0;
+      utter.onend = onEnd;
+      utter.onerror = onEnd;
+      window.speechSynthesis.speak(utter);
+    }
+
+    window.toggleSpeakOne = function(id) {
+      if (speakingId === id) {
+        stopSpeech();
+        return;
+      }
+      const item = allItems.find(i => i.id === id);
+      if (!item) return;
+      isReadingAll = false;
+      readAllBtn.classList.remove('active');
+      readAllBtn.textContent = '🔊 Alle ungelesenen vorlesen';
+      speakingId = id;
+      render();
+      speakText(`${item.titel}. ${item.zusammenfassung}`, () => {
+        if (speakingId === id) {
+          speakingId = null;
+          render();
+        }
+      });
+    };
+
+    readAllBtn.addEventListener('click', () => {
+      if (isReadingAll) {
+        stopSpeech();
+        return;
+      }
+      const queue = getFilteredItems().filter(i => !readIds.has(i.id));
+      if (!queue.length) return;
+      isReadingAll = true;
+      readAllBtn.classList.add('active');
+      readAllBtn.textContent = '⏹ Vorlesen stoppen';
+
+      let idx = 0;
+      function next() {
+        if (!isReadingAll || idx >= queue.length) {
+          stopSpeech();
+          return;
+        }
+        const item = queue[idx++];
+        speakingId = item.id;
+        render();
+        speakText(`${item.thema}: ${item.titel}. ${item.zusammenfassung}`, next);
+      }
+      next();
     });
 
     function loadReadState(dateStr) {
@@ -250,14 +383,19 @@
       localStorage.setItem(STORAGE_READ, JSON.stringify({ date: todayKey, ids: [...readIds] }));
     }
 
-    function render() {
-      const list = document.getElementById('news-list');
-      const filtered = allItems.filter(item => {
+    function getFilteredItems() {
+      return allItems.filter(item => {
         if (currentTopic !== 'Alle' && item.thema !== currentTopic) return false;
         if (currentMood === 'gut' && item.stimmung !== 'gut') return false;
         if (currentMood === 'ohne-belastend' && item.stimmung === 'belastend') return false;
         return true;
       });
+    }
+
+    function render() {
+      const list = document.getElementById('news-list');
+      let filtered = getFilteredItems();
+      if (hideRead) filtered = filtered.filter(i => !readIds.has(i.id));
 
       const readCount = allItems.filter(i => readIds.has(i.id)).length;
       const total = allItems.length;
@@ -268,15 +406,20 @@
       doneBox.style.display = total > 0 && readCount === total ? 'block' : 'none';
 
       if (!filtered.length) {
-        list.innerHTML = '<div class="empty">Für diese Filterkombination gibt es heute keine Meldungen.</div>';
+        if (total > 0 && readCount === total) {
+          list.innerHTML = '';
+        } else {
+          list.innerHTML = '<div class="empty">Für diese Auswahl gibt es gerade keine ungelesenen Meldungen.</div>';
+        }
         return;
       }
 
       list.innerHTML = filtered.map(item => {
         const isRead = readIds.has(item.id);
+        const isSpeaking = speakingId === item.id;
         const moodLabel = item.stimmung === 'gut' ? 'Gut' : item.stimmung === 'belastend' ? 'Belastend' : 'Neutral';
         return `
-          <article class="card ${isRead ? 'read' : ''}">
+          <article class="card ${isRead ? 'read' : ''} ${isSpeaking ? 'speaking' : ''}">
             <div class="card-top">
               <div class="tags">
                 <span class="tag tag-topic">${item.thema}</span>
@@ -288,7 +431,10 @@
             <p>${isRead ? 'Gelesen und abgehakt.' : item.zusammenfassung}</p>
             <div class="card-actions">
               <a class="source-link" href="${item.url}" target="_blank" rel="noopener">Zum Artikel →</a>
-              <button class="check-btn" onclick="toggleRead('${item.id}')">${isRead ? '✓ Gelesen' : 'Abhaken'}</button>
+              <div class="card-buttons">
+                <button class="action-btn" onclick="toggleSpeakOne('${item.id}')">${isSpeaking ? '⏹ Stopp' : '🔊 Hören'}</button>
+                <button class="action-btn check-btn" onclick="toggleRead('${item.id}')">${isRead ? '✓ Gelesen' : 'Abhaken'}</button>
+              </div>
             </div>
           </article>
         `;
@@ -306,6 +452,11 @@
       readIds.clear();
       saveReadState();
       render();
+    });
+
+    document.getElementById('refresh-btn').addEventListener('click', () => {
+      stopSpeech();
+      init();
     });
 
     document.querySelectorAll('#mood-filters .chip').forEach(btn => {
@@ -333,10 +484,16 @@
         const data = await resp.json();
         allItems = data.meldungen || [];
         document.getElementById('date-label').textContent = `Ausgabe vom ${data.datum || 'heute'} · ${allItems.length} ruhige Meldungen`;
+        if (data.generiert_am) {
+          const d = new Date(data.generiert_am);
+          const uhr = d.toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' });
+          document.getElementById('stamp-label').textContent = `Stand: ${uhr} Uhr`;
+        }
         loadReadState(data.datum || 'heute');
         render();
       } catch (err) {
         document.getElementById('date-label').textContent = 'Warte auf erstes Briefing';
+        document.getElementById('stamp-label').textContent = '';
         document.getElementById('news-list').innerHTML =
           '<div class="empty">Noch keine <strong>heute.json</strong> gefunden. Starte in GitHub einmal den Workflow unter <em>Actions → PfefferNews aktualisieren → Run workflow</em>.</div>';
       }
