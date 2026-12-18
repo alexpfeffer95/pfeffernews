@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>PfefferNews – Dein Tages-Briefing</title>
+  <meta name="theme-color" content="#faf8f5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141413" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <style>
+    :root {
+      --bg: #faf8f5;
+      --surface: #ffffff;
+      --text: #1c1b18;
+      --muted: #6e6b62;
+      --border: #e6e2d8;
+      --accent: #2f5d50;
+      --accent-soft: #e6efe9;
+      --gut: #2e7d4f;
+      --gut-bg: #e7f4ec;
+      --neutral: #5a6270;
+      --neutral-bg: #edf0f5;
+      --belastend: #9e4738;
+      --belastend-bg: #f9ebe8;
+    }
+    [data-theme="dark"] {
+      --bg: #141413;
+      --surface: #1e1e1c;
+      --text: #eceae4;
+      --muted: #9a968c;
+      --border: #2e2d2a;
+      --accent: #68a691;
+      --accent-soft: #1d2d28;
+      --gut: #6ec28e;
+      --gut-bg: #1a2d22;
+      --neutral: #a6b0c0;
+      --neutral-bg: #252830;
+      --belastend: #e08272;
+      --belastend-bg: #33201d;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 16px 16px 60px;
+      max-width: 680px;
+      margin: 0 auto;
+      transition: background 0.2s, color 0.2s;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+    .brand h1 { font-size: 1.45rem; font-weight: 700; letter-spacing: -0.02em; }
+    .brand p { font-size: 0.85rem; color: var(--muted); }
+    .icon-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 7px 12px;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+    .progress-wrap {
+      background: var(--border);
+      height: 6px;
+      border-radius: 999px;
+      overflow: hidden;
+      margin: 8px 0 6px;
+    }
+    .progress-bar {
+      background: var(--accent);
+      height: 100%;
+      width: 0%;
+      transition: width 0.25s ease;
+    }
+    .progress-text {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 14px;
+      display: flex;
+      justify-content: space-between;
+    }
+    .filters { display: flex; flex-direction: column; gap: 8px; margin-bottom: 18px; }
+    .chip-row {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 2px;
+      scrollbar-width: none;
+    }
+    .chip-row::-webkit-scrollbar { display: none; }
+    .chip {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 0.82rem;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .chip.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+      font-weight: 500;
+    }
+    .list { display: flex; flex-direction: column; gap: 12px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 15px 16px;
+      transition: opacity 0.2s, transform 0.2s;
+    }
+    .card.read { opacity: 0.5; }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .tags { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+    .tag {
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+    .tag-topic { background: var(--border); color: var(--text); }
+    .tag-gut { background: var(--gut-bg); color: var(--gut); }
+    .tag-neutral { background: var(--neutral-bg); color: var(--neutral); }
+    .tag-belastend { background: var(--belastend-bg); color: var(--belastend); }
+    .card h2 { font-size: 1.02rem; line-height: 1.35; margin-bottom: 6px; }
+    .card p { font-size: 0.9rem; color: var(--muted); margin-bottom: 10px; }
+    .card-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.8rem;
+    }
+    .source-link { color: var(--accent); text-decoration: none; font-weight: 500; }
+    .check-btn {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 8px;
+      padding: 5px 10px;
+      font-size: 0.8rem;
+      cursor: pointer;
+    }
+    .card.read .check-btn {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .done-box {
+      margin-top: 26px;
+      padding: 24px 18px;
+      text-align: center;
+      border-radius: 16px;
+      background: var(--accent-soft);
+      border: 1px solid var(--border);
+    }
+    .done-box h3 { font-size: 1.15rem; margin-bottom: 4px; color: var(--accent); }
+    .done-box p { font-size: 0.88rem; color: var(--muted); }
+    .empty { text-align: center; color: var(--muted); padding: 30px 10px; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <h1>PfefferNews</h1>
+      <p id="date-label">Lade heutiges Briefing …</p>
+    </div>
+    <button class="icon-btn" id="theme-toggle">🌙 Dunkel</button>
+  </header>
+
+  <div class="progress-wrap"><div class="progress-bar" id="progress-bar"></div></div>
+  <div class="progress-text">
+    <span id="progress-label">0 von 0 gelesen</span>
+    <span id="reset-btn" style="cursor:pointer; text-decoration:underline;">Zurücksetzen</span>
+  </div>
+
+  <div class="filters">
+    <div class="chip-row" id="mood-filters">
+      <button class="chip active" data-mood="alle">Alle</button>
+      <button class="chip" data-mood="ohne-belastend">Ohne Belastendes</button>
+      <button class="chip" data-mood="gut">Nur gute</button>
+    </div>
+    <div class="chip-row" id="topic-filters">
+      <button class="chip active" data-topic="Alle">Alle Themen</button>
+      <button class="chip" data-topic="Regional">Regional (Hunsrück)</button>
+      <button class="chip" data-topic="Politik">Politik</button>
+      <button class="chip" data-topic="Wirtschaft">Wirtschaft</button>
+      <button class="chip" data-topic="Technik">Technik</button>
+      <button class="chip" data-topic="Wissen & Alltag">Wissen & Alltag</button>
+    </div>
+  </div>
+
+  <main class="list" id="news-list"></main>
+
+  <section class="done-box" id="done-box" style="display:none;">
+    <h3>Du bist für heute auf dem neuesten Stand.</h3>
+    <p>Kein endloses Scrollen mehr – die nächste Ausgabe erscheint morgen früh um 06:00 Uhr.</p>
+  </section>
+
+  <script>
+    const STORAGE_READ = 'pfeffernews_read_v1';
+    const STORAGE_THEME = 'pfeffernews_theme_v1';
+    let allItems = [];
+    let currentMood = 'alle';
+    let currentTopic = 'Alle';
+    let todayKey = '';
+    let readIds = new Set();
+
+    // Theme
+    const themeBtn = document.getElementById('theme-toggle');
+    function applyTheme(t) {
+      document.documentElement.setAttribute('data-theme', t);
+      themeBtn.textContent = t === 'dark' ? '☀️ Hell' : '🌙 Dunkel';
+      localStorage.setItem(STORAGE_THEME, t);
+    }
+    applyTheme(localStorage.getItem(STORAGE_THEME) || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+    themeBtn.addEventListener('click', () => {
+      applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+    });
+
+    function loadReadState(dateStr) {
+      todayKey = dateStr;
+      try {
+        const saved = JSON.parse(localStorage.getItem(STORAGE_READ) || '{}');
+        if (saved.date === dateStr && Array.isArray(saved.ids)) {
+          readIds = new Set(saved.ids);
+        } else {
+          readIds = new Set();
+        }
+      } catch { readIds = new Set(); }
+    }
+
+    function saveReadState() {
+      localStorage.setItem(STORAGE_READ, JSON.stringify({ date: todayKey, ids: [...readIds] }));
+    }
+
+    function render() {
+      const list = document.getElementById('news-list');
+      const filtered = allItems.filter(item => {
+        if (currentTopic !== 'Alle' && item.thema !== currentTopic) return false;
+        if (currentMood === 'gut' && item.stimmung !== 'gut') return false;
+        if (currentMood === 'ohne-belastend' && item.stimmung === 'belastend') return false;
+        return true;
+      });
+
+      const readCount = allItems.filter(i => readIds.has(i.id)).length;
+      const total = allItems.length;
+      document.getElementById('progress-bar').style.width = total ? `${(readCount / total) * 100}%` : '0%';
+      document.getElementById('progress-label').textContent = `${readCount} von ${total} gelesen`;
+
+      const doneBox = document.getElementById('done-box');
+      doneBox.style.display = total > 0 && readCount === total ? 'block' : 'none';
+
+      if (!filtered.length) {
+        list.innerHTML = '<div class="empty">Für diese Filterkombination gibt es heute keine Meldungen.</div>';
+        return;
+      }
+
+      list.innerHTML = filtered.map(item => {
+        const isRead = readIds.has(item.id);
+        const moodLabel = item.stimmung === 'gut' ? 'Gut' : item.stimmung === 'belastend' ? 'Belastend' : 'Neutral';
+        return `
+          <article class="card ${isRead ? 'read' : ''}">
+            <div class="card-top">
+              <div class="tags">
+                <span class="tag tag-topic">${item.thema}</span>
+                <span class="tag tag-${item.stimmung}">${moodLabel}</span>
+              </div>
+              <span style="font-size:0.75rem; color:var(--muted);">${item.quelle}</span>
+            </div>
+            <h2>${item.titel}</h2>
+            <p>${isRead ? 'Gelesen und abgehakt.' : item.zusammenfassung}</p>
+            <div class="card-actions">
+              <a class="source-link" href="${item.url}" target="_blank" rel="noopener">Zum Artikel →</a>
+              <button class="check-btn" onclick="toggleRead('${item.id}')">${isRead ? '✓ Gelesen' : 'Abhaken'}</button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    window.toggleRead = function(id) {
+      if (readIds.has(id)) readIds.delete(id);
+      else readIds.add(id);
+      saveReadState();
+      render();
+    };
+
+    document.getElementById('reset-btn').addEventListener('click', () => {
+      readIds.clear();
+      saveReadState();
+      render();
+    });
+
+    document.querySelectorAll('#mood-filters .chip').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#mood-filters .chip').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentMood = btn.dataset.mood;
+        render();
+      });
+    });
+
+    document.querySelectorAll('#topic-filters .chip').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#topic-filters .chip').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentTopic = btn.dataset.topic;
+        render();
+      });
+    });
+
+    async function init() {
+      try {
+        const resp = await fetch('heute.json?t=' + Date.now());
+        if (!resp.ok) throw new Error('Noch keine heute.json vorhanden');
+        const data = await resp.json();
+        allItems = data.meldungen || [];
+        document.getElementById('date-label').textContent = `Ausgabe vom ${data.datum || 'heute'} · ${allItems.length} ruhige Meldungen`;
+        loadReadState(data.datum || 'heute');
+        render();
+      } catch (err) {
+        document.getElementById('date-label').textContent = 'Warte auf erstes Briefing';
+        document.getElementById('news-list').innerHTML =
+          '<div class="empty">Noch keine <strong>heute.json</strong> gefunden. Starte in GitHub einmal den Workflow unter <em>Actions → PfefferNews aktualisieren → Run workflow</em>.</div>';
+      }
+    }
+    init();
+  </script>
+</body>
+</html>
