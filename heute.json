@@ -1,88 +1,223 @@
 {
-  "datum": "18.12.2026",
-  "ausgabe": "Abend-Ausgabe",
+  "datum": "19.12.2026",
+  "ausgabe": "Morgen-Ausgabe",
   "meldungen": [
     {
-      "id": "bundesrat-afd-pruefverfahren",
-      "titel": "Bundesrat spricht sich für Prüfung eines AfD-Verbotsverfahrens aus",
-      "zusammenfassung": "Eine deutliche Mehrheit der Bundesländer hat im Bundesrat für die Einrichtung einer Arbeitsgruppe zur Prüfung eines AfD-Verbots gestimmt. Innenminister Dobrindt steht dem Vorhaben allerdings kritisch gegenüber.",
-      "thema": "Politik",
+      "id": "trier-weihnachtsmarkt-letztes-mal",
+      "titel": "Trier: Ein letztes Mal Weihnachtsmarkt",
+      "zusammenfassung": "Der traditionelle Weihnachtsmarkt in Trier schließt heute seine Pforten für diese Saison. Besucher haben letztmalig die Gelegenheit, die Stände zu besuchen.",
+      "thema": "Regional",
       "stimmung": "neutral",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/afd-pruefverfahren-100.html"
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hUDVLNmVGZ09iS0pGNlhTQUVjRl9FSU9Uemt3R3ltWWNDMXkxdVRqYlNwMWNBbTRVYTA3TmpORUR1SXJDWjhtTmhSMnhtZVBNMTkySU9kc1AtM3lVaFI0?oc=5"
+    },
+    {
+      "id": "boryszew-idar-oberstein-ende",
+      "titel": "Wirtschaft im Wandel: Boryszew-Standort in Idar-Oberstein ist Geschichte",
+      "zusammenfassung": "Der Industriebetrieb Boryszew in Idar-Oberstein hat seinen Standort endgültig geschlossen. Damit geht für die Region ein weiteres Kapitel industrieller Veränderung zu Ende.",
+      "thema": "Regional",
+      "stimmung": "belastend",
+      "quelle": "Rhein-Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZmJEQUtTbk9YNmhSVW1DZzRLUVdkUUVvb0ZnaDJlTlh5WW9ZZ0E2b3l1VEZ0XzhxN2F3OHBGaTF2RE1DeDItQzM5MVZ4NXlwb1FpTm1HZ2RGVWZ2LVRWRF8wd29YQTc3SURYRmliQ1k3LUZWXzJxbVN4MTBXdXMza2dYVzRVVGQ0ZktlTWl3RWdsUVktbFpVQ0VwYn"
+    },
+    {
+      "id": "hackerangriff-uni-trier",
+      "titel": "Hackerangriff auf Uni Trier: Studierende leiden unter Systemausfall",
+      "zusammenfassung": "Ein Cyberangriff auf die Universität Trier legt derzeit wesentliche IT-Systeme lahm. Studierende und Mitarbeitende sind von massiven Einschränkungen im digitalen Alltag betroffen.",
+      "thema": "Regional",
+      "stimmung": "belastend",
+      "quelle": "SWR",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN2FzMGxtM01GRjZQM0lQc2llZDhsTXpkN2JodlF2bFp0a3dmUHBZWmdpRDdzMTEwc1FoNHZuQ2stQWlKdElrdHlRbmI3YWcwTUFmS1VyelF6VjJUZUdHbm9ybmZGYXIzTXFDbDYtVGowZDdzRWd0X2ZTSlpXRDRmN204UDFSbFBvbE5MMUVBSFlnTjRBZVY0RlB6M0"
+    },
+    {
+      "id": "aerztehaus-systemversagen-rlp",
+      "titel": "Ärztehaus vor dem Aus: Gesundheitsmanagerin spricht von Systemversagen",
+      "zusammenfassung": "Die drohende Schließung eines regionalen Ärztehauses sorgt in Rheinland-Pfalz für Kritik an den gesundheitspolitischen Rahmenbedingungen. Expertinnen und Experten fordern strukturelle Reformen.",
+      "thema": "Regional",
+      "stimmung": "belastend",
+      "quelle": "SWR",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMzA1OFB3VkQ1dmxqcE9IM1lTaEFjcnVvNUJoSVdRZVVwSnl1VjdkdjNReWNlUGV2djVSdVIxTDVRZ19URDFwVmlidko2WDhrTGZsSVBzb2QxMm9UVWkzbGJuUkN0ZlFFNU55blpGWF9ERjBGNU53bXdHaUduVmV2ZEd6X0h1RURhNlh5Mjlvb1ZaOWZ5QW4xdHh5U3"
+    },
+    {
+      "id": "feuerwehr-einsatz-trier",
+      "titel": "Einsatz am Freitag: Feuerwehr löscht zwei Brände in der Trierer Innenstadt",
+      "zusammenfassung": "Die Trierer Feuerwehr musste am Freitag zu gleich zwei Bränden in der Innenstadt ausrücken. Die Ermittlungen zu den Brandursachen wurden aufgenommen.",
+      "thema": "Regional",
+      "stimmung": "neutral",
+      "quelle": "Volksfreund",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdW9sc0JGc3Y4QlNjT29VX2Nackc2Uks3dlFidnFPOFRCaTVhSUpKSjhDS0Y5OXYxdVNLRFd1T3huUVhXSWxGQlVSa2FmN1dyMkJ6cGdPZnhicHhoRTkxai1XUjNBUnUwTXp1bWpsa284SEtSYklFQlVTTkVCa0lyWFVDTXpRNW9kTDV5WlRnZzRZZGlQM0pwWlphYV"
+    },
+    {
+      "id": "landespflegekammer-aufloesung",
+      "titel": "Ende einer umstrittenen Einrichtung: Landespflegekammer wird aufgelöst",
+      "zusammenfassung": "Die Landespflegekammer in Rheinland-Pfalz wird nach jahrelanger Diskussion aufgelöst. Damit zieht die Politik die Konsequenzen aus anhaltender Kritik und geringer Akzeptanz.",
+      "thema": "Regional",
+      "stimmung": "neutral",
+      "quelle": "SWR",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNckVPOEQ3Y19SQndLclVoSlRsT1NBaENQbVYtMUhQLW5CaEVRb0JBSDlnTlVVUHBuT1QyVDhIWjk3Y3YzYjZPWDVYa0F5d1I2aTFkcEpqOEthM1dyOE9XaXF4YW5NOWRyRFFZUC1ZZVFVQzlGZVpkX3JhdVV1Zkx1ajFsSWZZZGxpZFJNcXR1SWVnYlV0M21GLVJ3RE"
+    },
+    {
+      "id": "brandenburg-ice-unfall",
+      "titel": "Brandenburg: ICE rammt Auto an Bahnübergang - zwei Tote",
+      "zusammenfassung": "Bei einem Zusammenstoß zwischen einem ICE und einem Auto an einem Bahnübergang in Brandenburg sind zwei Menschen gestorben. Im Zug wurde nach Angaben der Polizei niemand verletzt.",
+      "thema": "Regional",
+      "stimmung": "belastend",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/regional/bahn-ice-unfall-100.html"
+    },
+    {
+      "id": "bundesrat-afd-pruefung",
+      "titel": "Antrag von zehn Ländern: Bundesrat beschließt Prüfung eines AfD-Verbots",
+      "zusammenfassung": "Der Bundesrat hat sich mit großer Mehrheit für die Einsetzung einer Arbeitsgruppe zur Prüfung eines AfD-Verbots ausgesprochen. Innenminister Dobrindt steht dem Vorhaben allerdings skeptisch gegenüber.",
+      "thema": "Politik",
+      "stimmung": "neutral",
+      "quelle": "Deutschlandfunk",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNY0pNejN4QWlZejMwMjRpanpIRmJpdzZYa3owc3dCczM1d3RySDlSZ2w0OGNUQ2FNVmlVQ3hVR21laTRnNi1wdF8yNzZfaVhfejhsUFRaMGJJZkd0YVIxOTlzTzhNQ3R4MmJ1Q0d6RG5EeEdKR1F5QlFIRkN1OHJzOWJjbktiRk1fNF9HamhvdWd3Rk5ETklxVktrMz"
     },
     {
       "id": "aigner-bundespraesidentin",
-      "titel": "Ilse Aigner als Kandidatin für das Bundespräsidentenamt vorgeschlagen",
-      "zusammenfassung": "Die Spitzen von Union, SPD und Grünen haben Bayerns Landtagspräsidentin Ilse Aigner offiziell als Nachfolgerin von Frank-Walter Steinmeier vorgeschlagen. Ihre Wahl Ende Januar gilt als gesichert.",
+      "titel": "Aigner offiziell für Amt der Bundespräsidentin vorgeschlagen",
+      "zusammenfassung": "Die Spitzen von Union, SPD und Grünen haben Ilse Aigner als Nachfolge für Frank-Walter Steinmeier nominiert. Ihre Wahl Ende Januar gilt als sicher.",
       "thema": "Politik",
       "stimmung": "gut",
       "quelle": "Tagesschau",
       "url": "https://www.tagesschau.de/inland/innenpolitik/aigner-kandidatur-bundespraesidentin-100.html"
     },
     {
-      "id": "handball-em-finale",
-      "titel": "Deutsche Handballerinnen erreichen EM-Finale nach Sieg gegen Ungarn",
-      "zusammenfassung": "Mit einem 29:25-Erfolg gegen Ungarn sind die deutschen Handballerinnen ins EM-Finale eingezogen. Damit haben sie die erste Finalteilnahme seit 32 Jahren sicher.",
-      "thema": "Wissen & Alltag",
-      "stimmung": "gut",
+      "id": "koalition-union-spd",
+      "titel": "SPD-Kandidatenduo bekennt sich zur Koalition mit der Union",
+      "zusammenfassung": "Nach Manuela Schwesig hat sich auch Hubertus Heil klar zur Fortführung der Koalition mit der Union bekannt. Spekulationen über einen vorzeitigen Koalitionsbruch wurden zurückgewiesen.",
+      "thema": "Politik",
+      "stimmung": "neutral",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/sport/handball-em-frauen-finale-102.html"
+      "url": "https://www.tagesschau.de/inland/heil-schwesig-koalition-100.html"
+    },
+    {
+      "id": "scheuer-verurteilung-maut",
+      "titel": "Maut-Prozess: Ex-Bundesverkehrsminister Scheuer wegen Falschaussage verurteilt",
+      "zusammenfassung": "Wegen einer Falschaussage im Untersuchungsausschuss zur gescheiterten PKW-Maut ist der ehemalige Bundesverkehrsminister Andreas Scheuer verurteilt worden.",
+      "thema": "Politik",
+      "stimmung": "belastend",
+      "quelle": "Deutschlandfunk",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQY21EQTZFUnBDTmlacG12UVVGWlJmM0FUaHB4dVpOUTUwZU0zQWJReWJnR1JRbXhxcWRDVVRyOXpMSnVHdmRNcm9vcTU0eTNpbU9fUC0yT1BTRE56aXJzUzJSbTVILUFvX3BKZVBjRFRUdmpwQmhKM05STWtLSGp2b2s4c0FhdGdOZnYwM2JESlBna0pCWFlGb014QW"
     },
     {
       "id": "knds-einstieg-bund",
-      "titel": "Bund beteiligt sich mit 50 Prozent am Panzerhersteller KNDS",
-      "zusammenfassung": "Der Einstieg des Bundes beim Rüstungsunternehmen KNDS ist abgeschlossen. Deutschland und Frankreich halten künftig gleiche Anteile an dem Hersteller unter anderem des Kampfpanzers Leopard 2.",
+      "titel": "Bund steigt mit 50 Prozent bei Panzerbauer KNDS ein",
+      "zusammenfassung": "Die Beteiligung des Bundes am Rüstungsunternehmen KNDS ist abgeschlossen. Deutschland und Frankreich halten damit künftig gleich viele Anteile an dem Hersteller.",
       "thema": "Wirtschaft",
       "stimmung": "neutral",
       "quelle": "Tagesschau",
       "url": "https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html"
     },
     {
-      "id": "estland-grenzschutz",
-      "titel": "Estland meldet Fertigstellung von Schutzanlagen an Grenze zu Russland",
-      "zusammenfassung": "Estland hat den Bau von Zäunen, Patrouillenwegen und Überwachungstechnik an der Grenze zu Russland abgeschlossen. Zuvor hatte das NATO-Land bereits die Grenzübergänge geschlossen.",
-      "thema": "Politik",
-      "stimmung": "neutral",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/estland-russland-grenze-104.html"
+      "id": "briefporto-erhoehung",
+      "titel": "Entscheidung der Bundesnetzagentur: Briefporto steigt deutlich",
+      "zusammenfassung": "Die Deutsche Post darf das Porto für Briefe spürbar anheben. Die Bundesnetzagentur hat einer entsprechenden Anpassung zugestimmt.",
+      "thema": "Wirtschaft",
+      "stimmung": "belastend",
+      "quelle": "Deutschlandfunk",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUlduTmk3ZGFzR3liOW9ZMDBuOEFuY3VCdmpCTE40NGxxSFI4MHpBZlRESzdIMXVhZWEzbFBUbTJOYjlrZjdGX05hdjdPdExZY3RwRUpFSklSMnVBZlF2aVdWZ01vNlctT1pYZzBsay1RSjRXcXFOTEdPNG1ZRWdVOEVmTC1JeFZFWmtvOS1MR2dKM3drUllGSVpuN2"
     },
     {
-      "id": "ip-adressen-speicherung",
-      "titel": "Bundestag beschließt gesetzliche Speicherpflicht für IP-Adressen",
-      "zusammenfassung": "Der Bundestag hat eine Neuregelung zur Vorratsdatenspeicherung von IP-Adressen verabschiedet. Damit sollen Ermittlungsbehörden mehr Handlungsspielraum bei der Bekämpfung von Kriminalität im Internet erhalten.",
-      "thema": "Politik",
+      "id": "kapazitätsmarkt-strom",
+      "titel": "Kapazitätsmarkt soll drohende Stromlücken ab 2032 abfedern",
+      "zusammenfassung": "Um die Versorgungssicherheit bei Dunkelflauten zu gewährleisten, plant die Bundesregierung die Einführung eines Kapazitätsmarktes. Dieser soll ab dem Jahr 2032 greifen.",
+      "thema": "Wirtschaft",
+      "stimmung": "neutral",
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/Dunkelflauten-und-Netzengpaesse-Deutschland-droht-Versorgungsrisiko-11565146.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+    },
+    {
+      "id": "eu-sanktionen-russland-krypto",
+      "titel": "Russland: EU verhängt neues Sanktionspaket und nimmt Krypto-Plattformen ins Visier",
+      "zusammenfassung": "Die Europäische Union hat ein weiteres Sanktionspaket gegen Russland beschlossen. Dabei werden insbesondere Kryptoplattformen zur Umgehung von Finanzsanktionen ins Visier genommen.",
+      "thema": "Wirtschaft",
+      "stimmung": "neutral",
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/Russland-EU-verhaengt-neues-Sanktionspaket-nimmt-Krypto-Plattformen-ins-Visier-11564955.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+    },
+    {
+      "id": "tkg-novelle-bundestag",
+      "titel": "Bundestag beschließt TKG-Novelle: Vorrang für Funkmasten, Bahn und Glasfaser",
+      "zusammenfassung": "Mit der Novelle des Telekommunikationsgesetzes will der Bund den Ausbau von Mobilfunk, Schienen-Digitalisierung und Glasfaserinfrastruktur beschleunigen.",
+      "thema": "Technik",
+      "stimmung": "gut",
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/Bundestag-beschliesst-TKG-Novelle-Vorrang-fuer-Funkmasten-Bahn-und-Glasfaser-11564584.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+    },
+    {
+      "id": "linux-luecke-dirty-wrap",
+      "titel": "Linux-Lücke „Dirty Wrap“ ermöglicht Rechteausweitung",
+      "zusammenfassung": "Sicherheitsforschende haben eine kritische Schwachstelle im Linux-Kernel entdeckt. Angreifer könnten unter bestimmten Bedingungen Root-Rechte erlangen.",
+      "thema": "Technik",
+      "stimmung": "belastend",
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/Dirty-Wrap-Linux-Luecke-verschafft-Root-Rechte-11565544.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+    },
+    {
+      "id": "google-suche-anonym-30-treffer",
+      "titel": "Google-Suche: Ohne Login nur noch 30 Treffer",
+      "zusammenfassung": "Nutzer der Google-Suche erhalten ohne Anmeldung ab sofort maximal 30 Ergebnisse pro Suchanfrage angezeigt. Für eine vollständige Nutzung ist ein Login erforderlich.",
+      "thema": "Technik",
+      "stimmung": "neutral",
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/Google-zeigt-anonymen-Nutzern-nur-noch-30-Treffer-11565280.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+    },
+    {
+      "id": "ip-adressen-speicherung-bundestag",
+      "titel": "Internet: Bundestag beschließt Speicherpflicht für IP-Adressen",
+      "zusammenfassung": "Der Bundestag hat eine rechtliche Grundlage zur Speicherung von IP-Adressen beschlossen. Befürworter sehen darin ein wichtiges Werkzeug für die Ermittlungsbehörden.",
+      "thema": "Technik",
       "stimmung": "neutral",
       "quelle": "Deutschlandfunk",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVWJTRTNPeVc3LXU4UEZHSTJkUERyUXhWZG1uT19FUzBTZWIxUmg1cFRibEVGa18zRURoM3VUS2RqcHFoajNjeEhqUlZ0cXU0RHVqUzViRHE3cXNWNzhHT3duSUh5WXVHbE9OdEVoQ2NkUGhzYVhCejJyYjE0R0dlT0duSkFQS1pnVjN2dkhlYURaVlBLUXFZVHpn?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVWJTRTNPeVc3LXU4UEZHSTJkUERyUXhWZG1uT19FUzBTZWIxUmg1cFRibEVGa18zRURoM3VUS2RqcHFoajNjeEhqUlZ0cXU0RHVqUzViRHE3cXNWNzhHT3duSUh5WXVHbE9OdEVoQ2NkUGhzYVhCejJyYjE0R0dlT0duSkFQS1pnVjN2dkhlYURaVlBLUXFZVHpn?o"
     },
     {
-      "id": "landespflegekammer-rlp",
-      "titel": "Rheinland-Pfalz beschließt Auflösung der Landespflegekammer",
-      "zusammenfassung": "Die umstrittene Landespflegekammer in Rheinland-Pfalz wird aufgelöst. Dies markiert das Ende einer jahrelangen gesundheitspolitischen Debatte im Bundesland.",
-      "thema": "Regional",
+      "id": "handyticket-app-wiederda",
+      "titel": "Handyticket.de-Ausfall: Deutschlandticket-App wieder lauffähig",
+      "zusammenfassung": "Nach technischen Problemen und dem Ausfall von Handyticket.de funktioniert die Deutschlandticket-App größtenteils wieder. Einzelne Bereiche werden noch bearbeitet.",
+      "thema": "Technik",
       "stimmung": "neutral",
-      "quelle": "SWR Aktuell RLP",
-      "url": "https://www.swr.de/swraktuell/rheinland-pfalz/landespflegekammer-wird-aufgeloest-100.html"
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/Handyticket-de-Ausfall-Deutschlandticket-App-wieder-lauffaehig-Rest-noch-nicht-11566013.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
     },
     {
-      "id": "feuerwehr-trier-braende",
-      "titel": "Einsatzkräfte löschen zwei Gebäudebrände in Trierer Innenstadt",
-      "zusammenfassung": "Die Feuerwehr Trier musste am Freitag zu gleich zwei Bränden in der Innenstadt ausrücken. Unter anderem wurde ein brennender Dachbalken rasch entdeckt und gelöscht.",
-      "thema": "Regional",
+      "id": "handball-em-frauen-finale",
+      "titel": "Deutsche Handballerinnen erreichen EM-Finale",
+      "zusammenfassung": "Erstmals seit 32 Jahren stehen Deutschlands Handballerinnen im EM-Finale. Im Halbfinale setzte sich das Team gegen Ungarn durch.",
+      "thema": "Wissen & Alltag",
+      "stimmung": "gut",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/sport/handball-em-frauen-finale-102.html"
+    },
+    {
+      "id": "rentenausgleich-nach-scheidung",
+      "titel": "Bundestag: Nach Scheidung nachträglicher Ausgleich bei Renten möglich",
+      "zusammenfassung": "Der Gesetzgeber hat neue Regelungen für den nachträglichen Rentenausgleich nach einer Scheidung geschaffen. Dies soll Härtefälle in der Altersvorsorge vermeiden.",
+      "thema": "Wissen & Alltag",
+      "stimmung": "gut",
+      "quelle": "Deutschlandfunk",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYlktUHpScWpWZjdfX0lsaUtWN2t0MU4xWlJOUjVBMmVUQ0E2eV9Yb1l0dnhkT2xIZ3prajI5TnU4MEx6aGtTdy0xUWFuMWh1cG5UQVBMdkNRdDJMNjVtSVdneHZXSUVhR1ltVGx5Q0gxZUI3VXlhdnNfcExrNFZWaDdIWFhXTVBVRnhIc1JuYXFPRE5oMF96T0paVX"
+    },
+    {
+      "id": "galaxie-erste-sterne",
+      "titel": "Urtümlichste Galaxie bringt Modelle der ersten Sterne ins Wanken",
+      "zusammenfassung": "Astronomische Beobachtungen einer sehr frühen Galaxie stellen bestehende physikalische Modelle zur Entstehung der ersten Sterne infrage. Wissenschaftler werten nun neue Daten aus.",
+      "thema": "Wissen & Alltag",
+      "stimmung": "neutral",
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/Urtuemlichste-Galaxie-bringt-Modelle-der-ersten-Sterne-ins-Wanken-11564452.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+    },
+    {
+      "id": "breitscheidplatz-zehn-jahre",
+      "titel": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut",
+      "zusammenfassung": "Zum zehnten Jahrestag des Terroranschlags auf dem Berliner Weihnachtsmarkt gedenken Hinterbliebene und Ersthelfer der Opfer. Gleichzeitig wird Bilanz über den Umgang mit den Folgen gezogen.",
+      "thema": "Wissen & Alltag",
       "stimmung": "belastend",
-      "quelle": "Regional Hunsrück & Trier",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdW9sc0JGc3Y4QlNjT29VX2Nackc2Uks3dlFidnFPOFRCaTVhSUpKSjhDS0Y5OXYxdVNLRFd1T3huUVhXSWxGQlVSa2FmN1dyMkJ6cGdPZnhicHhoRTkxai1XUjNBUnUwTXp1bWpsa284SEtSYklFQlVTTkVCa0lyWFVDTXpRNW9kTDV5WlRnZzRZZGlQM0pwWlphYVpzLU1YaEdyOXlsX0M?oc=5"
-    },
-    {
-      "id": "edelsteinboerse-idar-oberstein",
-      "titel": "Ehemalige Edelsteinbörse in Idar-Oberstein geräumt",
-      "zusammenfassung": "Das einstige Wahrzeichen und Zentrum der Edelsteinbranche in Idar-Oberstein wurde vollständig geräumt. Nun wird über zukünftige Nutzungsmöglichkeiten des Gebäudes beraten.",
-      "thema": "Regional",
-      "stimmung": "neutral",
-      "quelle": "Regional Hunsrück & Trier",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPejg1RlNOOEtiRjJFV3B4dnZlcHdZVjBUdm5ySEJ5OXo5Nk9jSWZYVVdXMXFneXVhYUhfX2J3V0NMUVhQa2VXUUZ1MDJ6N3NrZTNxVVVoaUhPS055Z2dLNW9tNVB1SUlpSm5yemEzT29EeldEUFVRb19WU2RFX0lSc3hEc0hwNjJ2bjIyZVFtVDF6dXNacFNHNWpCTzR1RFdXdDA3aWt4bEExa25tOEVwTDZ5c2trYzZqMkN1Rg?oc=5"
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html"
     }
   ],
-  "generiert_am": "2026-12-18T20:13:42.261412+00:00"
+  "generiert_am": "2026-12-19T10:31:48.910981+00:00"
 }
