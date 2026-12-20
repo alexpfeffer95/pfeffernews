@@ -1,88 +1,232 @@
 {
-  "datum": "19.12.2026",
-  "ausgabe": "Abend-Ausgabe",
+  "datum": "20.12.2026",
+  "ausgabe": "Morgen-Ausgabe",
   "meldungen": [
     {
-      "id": "trier-3d-schriftzug",
-      "titel": "Trier erhält neuen 3D-Schriftzug",
-      "zusammenfassung": "Die Stadt bekommt einen dreidimensionalen Schriftzug als neuen Blickfang. Der genaue Standort steht derzeit noch nicht fest.",
+      "id": "reg-simmern-motorroller",
+      "titel": "Simmern: Polizei meldet versuchten Motorroller-Diebstahl",
+      "zusammenfassung": "Unbekannte haben am Wochenende versucht, in Simmern einen Motorroller zu entwenden. Die Polizei hat die Ermittlungen aufgenommen.",
+      "thema": "Regional",
+      "stimmung": "neutral",
+      "quelle": "Rhein-Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQSDlCRTBQYjRmU3ZLYmUtdm1ObmxiS0x6cnlvLVZ3bm10MDhwSDJhT1BmTXdhRUw0aWc0VTl0SVpjb2dwTGdyLVFZRUppM25CMnJnRkQyalM1dTRpaFo0VXU5alB6VThKTUNhMkVfSjZiNlBlVGw4TkdlYWVFRDIySVhBSlZ1dVpwZndEOC03TmlabEN6NElaN3hPbjNlczlnNXRuVWtxei1abExKVWJ3b3JLQWdDOXZWclp4d29GTVpNdS1EQ085cmtIUHp4bzZzZjd2ei10MHB2Ny1MXzA1MHVrRENwRFpGU2FiTk83SmZjNzNRU25tWlkyd2Vzb2IyRWdteE5MMU1BS0h4Q05mdHhHSGpoazQ?oc=5"
+    },
+    {
+      "id": "reg-trier-weihnachtsmarkt",
+      "titel": "Trierer Weihnachtsmarkt schließt nach der Saison",
+      "zusammenfassung": "Der Weihnachtsmarkt in Trier geht an diesem Wochenende zu Ende. Veranstalter und Besucher blicken auf eine traditionsreiche letzte Veranstaltung zurück.",
+      "thema": "Regional",
+      "stimmung": "neutral",
+      "quelle": "Tagesschau",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hUDVLNmVGZ09iS0pGNlhTQUVjRl9FSU9Uemt3R3ltWWNDMXkxdVRqYlNwMWNBbTRVYTA3TmpORUR1SXJDWjhtTmhSMnhtZVBNMTkySU9kc1AtM3lVaFI0?oc=5"
+    },
+    {
+      "id": "reg-uni-trier-hackerangriff",
+      "titel": "Hackerangriff auf Universität Trier beeinträchtigt IT-Systeme",
+      "zusammenfassung": "Ein Cyberangriff auf die Universität Trier hat zu massiven Systemausfällen geführt. Studierende und Verwaltung sind von Einschränkungen betroffen.",
+      "thema": "Regional",
+      "stimmung": "belastend",
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN2FzMGxtM01GRjZQM0lQc2llZDhsTXpkN2JodlF2bFp0a3dmUHBZWmdpRDdzMTEwc1FoNHZuQ2stQWlKdElrdHlRbmI3YWcwTUFmS1VyelF6VjJUZUdHbm9ybmZGYXIzTXFDbDYtVGowZDdzRWd0X2ZTSlpXRDRmN204UDFSbFBvbE5MMUVBSFlnTjRBZVY0RlB6M0pYWmlIRms4ODEya2tBS1Vod2pFbkFYMl9VdGd1?oc=5"
+    },
+    {
+      "id": "reg-idar-oberstein-geld",
+      "titel": "Idar-Oberstein erhält 2,2 Millionen Euro zur Haushaltsüberbrückung",
+      "zusammenfassung": "Die Stadt Idar-Oberstein bekommt Finanzmittel in Höhe von 2,2 Millionen Euro zugewiesen. Damit soll die Übergangszeit ohne beschlossenen Haushalt überbrückt werden.",
+      "thema": "Regional",
+      "stimmung": "neutral",
+      "quelle": "Rhein-Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOWFHSWpqdEgtVVdmeW4xYmhLUjZLYnNUZWlJYlpwajhlVWVCdHg2a2xETmdXeU4zSUpRTjFuXzktdDRVLVZKdUJocGhrRGJPajY1NnNTcVNFUGpoS0JqUktFaGh1Z2hjb3poUEtUMWJYZ1k1RnN2VE56TzlHLWkxQkhCSWVzTDFwQXI4X2kwOVJXQ2I0SXE3VTdVNTQ5SFVRTjV0c1ZORndWNXJfRzg3cG4wSXpjbzM2UV9BNXhqaXU?oc=5"
+    },
+    {
+      "id": "reg-wittlich-schnelllader",
+      "titel": "Neue Fastned-Ladestation in Wittlich eröffnet",
+      "zusammenfassung": "In Wittlich geht demnächst eine neue Schnellladestation für E-Autos in Betrieb. Autofahrer sollen dort in kurzer Zeit erhebliche Reichweiten nachladen können.",
+      "thema": "Regional",
+      "stimmung": "gut",
+      "quelle": "Volksfreund",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZ05DN2Y1REFGS09Pa2tacERFcEYzYzJiQnJnZGxnMWRmVUpQSWItVkNTQkE4cnBBNHlIN2RvRzZQNjRuYnFoRGxSNER6U0xtZ1VDcm81YWQ2MldIbWRocUhUakhCaHV0WU5PYzk5aUl2bnJ1WlE3ak5CbmxHbjFaRmM3YTFtVlJTU25jSlV4cTBZTDE2LS1UTnMyQzVaa191Zzl6bU4wT08xYTNjSm5aZ0RUQ21Ya3B4Si1zYWxjeDRvSk8xcElEaWV2ME41c0xfVWFxNw?oc=5"
+    },
+    {
+      "id": "reg-theater-trier-kosten",
+      "titel": "Theater Trier: Betriebskosten steigen auf rund 33,5 Millionen Euro",
+      "zusammenfassung": "Steigende Personalkosten und allgemeine Ausgaben belasten das Theater Trier. Die jährlichen Betriebskosten haben sich auf 33,5 Millionen Euro erhöht.",
+      "thema": "Regional",
+      "stimmung": "belastend",
+      "quelle": "Volksfreund",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNY3BlOUxYeXBhOGFpNXh3STNHdzhPc2xjSGdzZm5nTTVkbTljTDlKWDExRUJnQmxVenFOZEZrbno5Wmp0N3NZZWlEdTVQNDRtR0M2X0lqaWItaWNlbUd3WkNodFZ4R2pSdTRXd0ZiSENOdmdPZUphX2RYOC1UaC00TkFjLW9tdVBsYnVRZE42STZKbS1ydUpiRjByd254QkhNMkN0Rl9JU3g0UEstLXQwZ1A3Z2dMb0FUM2NRZW15eGNYQl9IUHc?oc=5"
+    },
+    {
+      "id": "reg-trier-obdachlosigkeit",
+      "titel": "Initiativen beleuchten Lebensrealitäten von Obdachlosen in Trier",
+      "zusammenfassung": "Eine Berichterstattung widmet sich den Hintergründen von Wohnungslosigkeit in Trier. Experten betonen, dass soziale Risiken prinzipiell jeden treffen können.",
       "thema": "Regional",
       "stimmung": "neutral",
       "quelle": "Volksfreund",
-      "url": "https://www.volksfreund.de"
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOREpHdHNtSHpYcUN2QlF5MDRVbDl1eHJ2alRsMExsUUI1TEQ3Sy1vUERPdU85elE1RmlkZ0tVZEN3dWlrNDVOQ3Z3dEJMLWdaMEUtbnEycmtUOGFwNktGaTZRalRILVRQSWRBZm9XR0V2ck5ibnFUY0hDRFU2WnJSUTBTSWY2bHRvTC1lV3hrMkt3bFJZMjA0Z0xYazltSkFmbXlIX1k3bzdPbFk?oc=5"
     },
     {
-      "id": "weihnachtscircus-trier",
-      "titel": "Trierer Weihnachtscircus feiert Jubiläum mit Robotik-Elementen",
-      "zusammenfassung": "Der Weihnachtscircus in Trier begeht sein Jubiläum in diesem Jahr unter anderem mit Roboter-Tieren in der Manege. Das Programm verbindet traditionelle circensische Darbietungen mit modernen technischen Einlagen.",
+      "id": "reg-wildtierrettung-rlp",
+      "titel": "Rheinland-Pfälzische Wildtierhilfe im Dauereinsatz",
+      "zusammenfassung": "Ehrenamtliche Helfer in der Region kümmern sich rund um die Uhr um verletzte Wildtiere. Die steigende Zahl an Fundtieren stellt die Stationen vor organisatorische Hürden.",
       "thema": "Regional",
-      "stimmung": "gut",
-      "quelle": "SWR Aktuell",
-      "url": "https://www.swr.de"
-    },
-    {
-      "id": "weinpreis-heimat",
-      "titel": "Neuer Weinpreis für Anbaugebiete an Ahr, Mittelrhein und Mosel",
-      "zusammenfassung": "Zur Förderung des regionalen Weinbaus ist ein mit insgesamt 40.000 Euro dotiertes Auszeichnungsprojekt gestartet worden. Damit werden besondere Leistungen in den steilen Lagen der Flussregionen gewürdigt.",
-      "thema": "Regional",
-      "stimmung": "gut",
-      "quelle": "NR-Kurier",
-      "url": "https://www.nr-kurier.de"
-    },
-    {
-      "id": "freie-waehler-bayern",
-      "titel": "Mehring und Rahm bilden neue Doppelspitze der Freien Wähler Bayern",
-      "zusammenfassung": "Gut sechs Wochen nach dem Tod von Hubert Aiwanger haben die Freien Wähler in Bayern ein neues Führungsduo gewählt. Digitalminister Mehring und Landrätin Rahm übernehmen gemeinsam den Vorsitz.",
-      "thema": "Politik",
       "stimmung": "neutral",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/regional/bayern-freie-waehler-neue-spitze-100.html"
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaEtyTlZPRzF6Nnh3UVhxdElnWXM4UWREOG9qZHZhWUZKSVFTOVgzN1RoUHVBZVN2NGstaGZsbEFFcEkxZW5RNUs4TndvT21pa2d5SGhELTl0S01XLXhzWDBhM1hrdEdwcnA2M05OQ3dkemMtUUpLbWFwZHU2eVV1WFJZQ1dNdlhIQW1sZ3dVSG80bjh4NnB3bmNVS05SWjJkZDlSb1RWMmNrbjB3R2JpYlY1UHJzdUYzdmFHVkVQR1RVbUp2S29RRDJpeU84dw?oc=5"
     },
     {
-      "id": "spd-praesidium-personal",
-      "titel": "SPD-Präsidium stellt weiteres Spitzenpersonal auf",
-      "zusammenfassung": "Nach der Einigung auf eine künftige Doppelspitze hat die SPD nun ein Personalpaket für das weitere Präsidium geschnürt. Z zuvor hatte es in den Gremien einige Unstimmigkeiten über die Besetzung gegeben.",
-      "thema": "Politik",
-      "stimmung": "neutral",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-spitze-personal-100.html"
-    },
-    {
-      "id": "breitscheidplatz-festnahme",
-      "titel": "Berliner Polizei nimmt islamistischen Gefährder vorsorglich fest",
-      "zusammenfassung": "Die Berliner Polizei hat am zehnten Jahrestag des Anschlags am Breitscheidplatz einen 23-jährigen Gefährder festgenommen. Der Mann soll trotz richterlicher Auflagen Weihnachtsmärkte besucht haben.",
+      "id": "pol-afd-verbot",
+      "titel": "Debatte über mögliches AfD-Verbotsverfahren spaltet die Koalition",
+      "zusammenfassung": "Nach einem Bundesratsbeschluss zur Prüfung eines AfD-Verbots gibt es in der Bundesregierung unterschiedliche Ansichten. Während Innenminister Dobrindt bremst, suchen andere Regierungsmitglieder nach Kompromissen.",
       "thema": "Politik",
       "stimmung": "belastend",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/regional/berlin/berlin-polizei-festnahme-islamistischer-gefaehrder-100.html"
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRThUdWNraXdTWW82Q1ZNaXdhYUhmTXYzMFJSb0J6eXVQcmtCaFhxYmJlcGh4RkVTMlRRRm8xZnRNYnZ6bmdPTkQxSlczd2xKekE0cnhsZmUxenRaYk11aEx2OVE2V0xxWXNWSkIzdWUtSF82cVQwNS1idDVnbWNwVmVZUGJ3TUJoSDlFWU04SmYtdFcxa3FjWVFxSzA?oc=5"
     },
     {
-      "id": "ice-brand-bielefeld",
-      "titel": "Großeinsatz in Bielefeld: Brand an Bord von ICE",
-      "zusammenfassung": "Wegen eines Feuers im Zuginneren musste ein ICE auf offener Strecke bei Bielefeld evakuiert werden. Im Bahnverkehr kam es zu massiven Verspätungen und Teilsperrungen.",
+      "id": "pol-ip-speicherpflicht",
+      "titel": "Bundestag beschließt gesetzliche Speicherpflicht für IP-Adressen",
+      "zusammenfassung": "Der Deutsche Bundestag hat die Einführung einer Speicherpflicht für IP-Adressen beschlossen. Befürworter verweisen auf die Bekämpfung von Kriminalität, Datenschützer üben Kritik.",
+      "thema": "Politik",
+      "stimmung": "neutral",
+      "quelle": "Deutschlandfunk",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVWJTRTNPeVc3LXU4UEZHSTJkUERyUXhWZG1uT19FUzBTZWIxUmg1cFRibEVGa18zRURoM3VUS2RqcHFoajNjeEhqUlZ0cXU0RHVqUzViRHE3cXNWNzhHT3duSUh5WXVHbE9OdEVoQ2NkUGhzYVhCejJyYjE0R0dlT0duSkFQS1pnVjN2dkhlYURaVlBLUXFZVHpn?o"
+    },
+    {
+      "id": "pol-frankreich-proteste",
+      "titel": "Hunderte Festnahmen bei landesweiten Protesten in Frankreich",
+      "zusammenfassung": "In Frankreich haben erneut Tausende Menschen gegen hohe Lebenshaltungskosten und soziale Ungleichheit demonstriert. Bei den Kundgebungen kam es zu zahlreichen Festnahmen durch die Polizei.",
+      "thema": "Politik",
+      "stimmung": "belastend",
+      "quelle": "Tagesschau",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRHVLRUhpZm85M0dSdWlUbmRZN3J0TzFIazUtMkF0UDZLTDBtenlMZVB4ZXoycnoxRDdKeHNEbkVORjNoRTFXQV8zT1RaNXBNblcyNHhyc19nNGFjTE9KVjM1UGZfTUtPS3I0b3dITi16U084ekJzYlAxS1RDQlVkbGpCRTJYU1VESWVSMXJfV2FtaE5HY3FfN19DaU | Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxQRHVLRUhpZm85M0dSdWlUbmRZN3J0TzFIazUtMkF0UDZLTDBtenlMZVB4ZXoycnoxRDdKeHNEbkVORjNoRTFXQV8zT1RaNXBNblcyNHhyc19nNGFjTE9KVjM1UGZfTUtPS3I0b3dITi16U084ekJzYlAxS1RDQlVkbGpCRTJYU1VESWVSMXJfV2FtaE5HY3FfN19DaUJHc3dnSjR5UXJUMTY2YXhUbnlqSzBQZlJHUWEyNlE?oc=5"
+    },
+    {
+      "id": "pol-berlin-gefaehrder",
+      "titel": "Polizei nimmt islamistischen Gefährder in Berlin fest",
+      "zusammenfassung": "Zehn Jahre nach dem Anschlag am Breitscheidplatz hat die Berliner Polizei einen mutmaßlichen islamistischen Gefährder festgenommen. Er soll trotz Auflagen Weihnachtsmärkte aufgesucht haben.",
+      "thema": "Politik",
+      "stimmung": "belastend",
+      "quelle": "Tagesschau",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNzB5Tlk1ZXM3VGxhdF9oNXRYSVJWcEYyZ1hJbDB2ZDItWjR6UXlzUlRaTUlvb1VTclVOVU9RTzQxZkc5QVVTVGlYYzU1VTd2MzBpOGdoQlVhaWJjSy1uckExLVZVaVZ6ZTBRVW5oQTBvUzFsX25Sak1ncm9waXlUUFgweFZxZGNVWlNyYkE5VjF5MXlKaUdQbjYtNm | Link: https://news.google.com/rss/articles/CBMipwFBVV95cUxQNzB5Tlk1ZXM3VGxhdF9oNXRYSVJWcEYyZ1hJbDB2ZDItWjR6UXlzUlRaTUlvb1VTclVOVU9RTzQxZkc5QVVTVGlYYzU1VTd2MzBpOGdoQlVhaWJjSy1uckExLVZVaVZ6ZTBRVW5oQTBvUzFsX25Sak1ncm9waXlUUFgweFZxZGNVWlNyYkE5VjF5MXlKaUdQbjYtNmZkZTlsdF9nLWRSUQ?oc=5"
+    },
+    {
+      "id": "wi-kapazitaetsmarkt",
+      "titel": "Bundesregierung plant Kapazitätsmarkt zur Absicherung der Stromversorgung",
+      "zusammenfassung": "Um drohenden Engpässen und Stromlücken ab 2032 vorzubeugen, plant Deutschland die Einführung eines Kapazitätsmarktes. Damit sollen verlässliche Erzeugungskapazitäten finanziert werden.",
       "thema": "Wirtschaft",
-      "stimmung": "belastend",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-brand-in-ice-bahnstrecke-von-brackwede-bis-bielefeld-gesperrt-100.html"
-    },
-    {
-      "id": "nodejs-update",
-      "titel": "Node.js veröffentlicht kritisches Sicherheitsupdate",
-      "zusammenfassung": "Entwickler wurden aufgefordert, die Software zeitnah auf die Version 26.15.1 zu aktualisieren. Das Update schließt eine als kritisch eingestufte Sicherheitslücke.",
-      "thema": "Technik",
       "stimmung": "neutral",
       "quelle": "Heise Tech",
-      "url": "https://www.heise.de/news/Node-js-26-15-1-schliesst-kritische-Sicherheitsluecke-11566952.html"
+      "url": "https://www.heise.de/news/Dunkelflauten-und-Netzengpaesse-Deutschland-droht-Versorgungsrisiko-11565146.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
     },
     {
-      "id": "wero-nutzerzahlen",
+      "id": "wi-wero-nutzer",
       "titel": "Bezahldienst Wero verzeichnet 12,6 Millionen Nutzer",
-      "zusammenfassung": "Die europäische PayPal-Alternative verzeichnet nach Angaben der Sparkassen ein starkes Wachstum. Mittlerweile nutzen mehr als zwölf Millionen Menschen den Zahlungsdienst.",
+      "zusammenfassung": "Die europäische PayPal-Alternative \"Wero\" wächst nach Angaben der Sparkassen weiter. Aktuell nutzen rund 12,6 Millionen Menschen den digitalen Bezahldienst.",
       "thema": "Wirtschaft",
       "stimmung": "gut",
       "quelle": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de"
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdVI4OC12d2ZUMHpNbzJwUzNTYUNRWTdjUGRyRTNKaWRhbXZMem5kWE1SWkRMTW16VjZnRElKMU5naHp3dkJYMXd4MWlBR0NwemM0ejBqb09uUUlYMGZiV3RhWTd2dm9yc0RrOHFxQzFPbS1nOTJNQ202YjQySjJ2VkdzcUk5aHNnXzFVNHpydWZMZkdCWWg4TFdfRT | Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxNdVI4OC12d2ZUMHpNbzJwUzNTYUNRWTdjUGRyRTNKaWRhbXZMem5kWE1SWkRMTW16VjZnRElKMU5naHp3dkJYMXd4MWlBR0NwemM0ejBqb09uUUlYMGZiV3RhWTd2dm9yc0RrOHFxQzFPbS1nOTJNQ202YjQySjJ2VkdzcUk5aHNnXzFVNHpydWZMZkdCWWg4TFdfRTVQSUQ2TklwTVAxZGF0N0lYVU1QcDlRdw?oc=5"
+    },
+    {
+      "id": "wi-kakao-krise",
+      "titel": "Steigende Kakaopreise verändern die Süßwarenbranche",
+      "zusammenfassung": "Die anhaltende Krise auf dem Weltmarkt für Kakao stellt Schokoladenhersteller vor wirtschaftliche Herausforderungen. Unternehmen müssen auf veränderte Rohstoffkosten reagieren.",
+      "thema": "Wirtschaft",
+      "stimmung": "belastend",
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYmRwT29qNGVsN0dNbHVsVUpzLU5UU3d4TVVpWVk5RWVjSEJFZWQ0Ml96UWpmdTlRNEozdFdOcGFjRW56NHg2TGZkdVFUbGNYX1dWRDRweUJkY2p6LWhhUURUaHRxemdDRHQ0bWI5Sk1xeHBjbF9Nai10VVQ2VldhYjBYZzJjUnl1V1hmZllYaUNWTmNfb01UeUliNX | Link: https://news.google.com/rss/articles/CBMixgFBVV95cUxPYmRwT29qNGVsN0dNbHVsVUpzLU5UU3d4TVVpWVk5RWVjSEJFZWQ0Ml96UWpmdTlRNEozdFdOcGFjRW56NHg2TGZkdVFUbGNYX1dWRDRweUJkY2p6LWhhUURUaHRxemdDRHQ0bWI5Sk1xeHBjbF9OaUl0VVQ2VldhYjBYZzJjUnl1V1hmZllYaUNWTmNfb01UeUliNXJSUDRQMjltT2FpTWdQUERjN1M0Tmd3elhBRFRGVENPYVM5MkprNk5LRHc?oc=5"
+    },
+    {
+      "id": "wi-ticketschranken-bahn",
+      "zusammenfassung": "Bundesverkehrsminister Bilger zeigt sich offen für die Einführung von Ticketschranken an deutschen Bahnhöfen. In einem Testlauf soll geprüft werden, ob dies den Zugang kontrollierter gestaltet.",
+      "titel": "Verkehrsministerium erwogen Tests mit Ticketschranken bei der Bahn",
+      "thema": "Wirtschaft",
+      "stimmung": "neutral",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html"
+    },
+    {
+      "id": "tec-nodejs-update",
+      "titel": "Node.js 26.15.1 schließt kritische Sicherheitslücke",
+      "zusammenfassung": "Ein neues Update für Node.js behebt eine schwerwiegende Sicherheitslücke. Administratoren wird zeitnah eine Aktualisierung der Systeme empfohlen.",
+      "thema": "Technik",
+      "stimmung": "neutral",
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/Node-js-26-15-1-schliesst-kritische-Sicherheitsluecke-11566952.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+    },
+    {
+      "id": "tec-linux-luecke",
+      "titel": "Linux-Schwachstelle „Dirty Wrap“ ermöglicht Rechteausweitung",
+      "zusammenfassung": "Sicherheitsforscher haben eine Schwachstelle im Linux-Kernel namens „Dirty Wrap“ entdeckt. Angreifer könnten unter Umständen erweiterte Systemrechte erlangen.",
+      "thema": "Technik",
+      "stimmung": "belastend",
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/Dirty-Wrap-Linux-Luecke-verschafft-Root-Rechte-11565544.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+    },
+    {
+      "id": "tec-fritzbox-update",
+      "titel": "AVM veröffentlicht FritzOS 8.55 für weitere Router-Modelle",
+      "zusammenfassung": "Der Netzwerkspezialist AVM stellt das Betriebssystem FritzOS 8.55 für neun ältere Fritzbox-Modelle bereit. Das Update umfasst Leistungsverbesserungen und Sicherheitskorrekturen.",
+      "thema": "Technik",
+      "stimmung": "gut",
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/Neun-Fritzboxen-erhalten-FritzOS-8-55-11564926.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+    },
+    {
+      "id": "tec-google-suche",
+      "titel": "Google schränkt Anzahl der Suchergebnisse für anonyme Nutzer ein",
+      "zusammenfassung": "Nutzer ohne Google-Konto erhalten bei Web-Suchen künftig nur noch maximal 30 Treffer angezeigt. Für den vollständigen Zugriff ist ein Login erforderlich.",
+      "thema": "Technik",
+      "stimmung": "neutral",
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/Google-zeigt-anonymen-Nutzern-nur-noch-30-Treffer-11565280.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+    },
+    {
+      "id": "wi-shelly-cloud",
+      "titel": "Shelly Cloud setzt Zugangsdaten nach Cybervorfall zurück",
+      "zusammenfassung": "Nach einem Sicherheitsvorfall bei der Smart-Home-Plattform Shelly wurden alle Passwörter zurückgesetzt. Nutzer müssen ihre Zugangsdaten neu vergeben.",
+      "thema": "Technik",
+      "stimmung": "belastend",
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/Shelly-Cloud-Ruecksetzen-der-Zugangsdaten-nach-Cybervorfall-11566942.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+    },
+    {
+      "id": "wiss-längste-nacht",
+      "titel": "Wintersonnenwende: Warum die längste Nacht des Jahres gut für den Bio-Rhythmus sein kann",
+      "zusammenfassung": "Mit der Wintersonnenwende erreicht die Dunkelheit ihren Höchststand. Mediziner und Psychologen betonen, dass bewusste Ruhephasen in dieser Zeit dem Körper bei der Regeneration helfen können.",
+      "thema": "Wissen & Alltag",
+      "stimmung": "gut",
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZXhiRHF0OTZYN0szRGNmU3JBc3hab0w5aG5PMmhSQVprLTNVejZ5ZDRha3NoVkVUUGlTVW1ld0h4b05rVG15NE9fVkw5WXI3TF9iWW9qU21ZLVdvbXFXZ1lZTXlfX1pibFVrSmk4N3pFTWhQSzVpYXN3NGlOaWs3UFI3S2VlOGg1dlpycTM2M1BZcGMwRnQ3OWowS0 | Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxOZXhiRHF0OTZYN0szRGNmU3JBc3hab0w5aG5PMmhSQVprLTNVejZ5ZDRha3NoVkVUUGlTVW1ld0h4b05rVG15NE9fVkw5WXI3TF9iWW9qU21ZLVdvbXFXZ1lZTXlfX1pibFVrSmk4N3pFTWhQSzVpYXN3NGlOaWs3UFI3S2VlOGg1dlpycTM2M1BZcGMwRnQ3OWowS0tKYjI0YXhIX2JBLW1qMTZNaVI5ZFdqODFPMnpESUNobmZiWnBZX3ZjeUQtRFI5OXAyZw?oc=5"
+    },
+    {
+      "id": "wiss-nachhaltige-weihnachten",
+      "titel": "Tipps für ressourcenschonende Feiertage und Geschenke",
+      "zusammenfassung": "Experten raten dazu, den Konsum rund um die Weihnachtsfeiertage bewusster zu gestalten. Durch wiederverwendbare Verpackungen und langlebige Präsente lässt sich Müll deutlich reduzieren.",
+      "thema": "Wissen & Alltag",
+      "stimmung": "gut",
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSU0wbEZQb0dGemdPczZVUDVYc2d0cW1JSUE5OENlOGg1T1BuaFJwaXBsa1ZwMXpETEZOeml4MGczVzVNYkJUYWlzeEdObU5HV1NmaWJ0Y0p5R0JBY3pZMlAxR0o3VkN5VGNtaG9YM0p3OXVlM3F0WGlPdWFYSlZKdDhKalg3aXA3c1pYMDBQSGcwaVY3ck1qczlvS3 | Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxNSU0wbEZQb0dGemdPczZVUDVYc2d0cW1JSUE5OENlOGg1T1BuaFJwaXBsa1ZwMXpETEZOeml4MGczVzVNYkJUYWlzeEdObU5HV1NmaWJ0Y0p5R0JBY3pZMlAxR0o3VkN5VGNtaG9YM0p3OXVlM3F0WGlPdWFYSlZKdDhKalg3aXA3c1pYMDBQSGcwaVY3ck1qczlvS3Y4VWJpcXA2Nl85Mlp3VWFmSVFteE4wSWc?oc=5"
+    },
+    {
+      "id": "wiss-sekt-alternativen",
+      "titel": "Crémant und Prosecco gewinnen beim Jahreswechsel an Beliebtheit",
+      "zusammenfassung": "Beim klassischen Anstoßen greifen Verbraucher laut Statistiken immer häufiger zu Alternativen wie Crémant oder Prosecco. Die Nachfrage nach diesen Schaumweinen steigt kontinuierlich an.",
+      "thema": "Wissen & Alltag",
+      "stimmung": "neutral",
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTVlYSkc4Y1RYWTMtOHNHWGk5YmY2bHgwdHlFM281TFJhTTBONHczeTFud3BLZno2MUpGeHZDOUsyeC1yZ2tLbTFKdlNUd1RrVDFwalNBcThiR01aTVVTY1JTNTBpWmg3TTJ4NEdVbkctZXJuQVBDc0V0UnNsT3dkM0czaVJYY0F4S210U0lvSWlQV004VHhKN0tTV0 | Link: https://news.google.com/rss/articles/CBMipwFBVV95cUxNTVlYSkc4Y1RYWTMtOHNHWGk5YmY2bHgwdHlFM281TFJhTTBONHczeTFud3BLZno2MUpGeHZDOUsyeC1yZ2tLbTFKdlNUd1RrVDFwalNBcThiR01aTVVTY1JTNTBpWmg3TTJ4NEdVbkctZXJuQVBDc0V0UnNsT3dkM0czaVJYY0F4S210U0lvSWlQV004VHhKN0tTV09iM1JzVlluRGNmUQ?oc=5"
+    },
+    {
+      "id": "wiss-ki-daten",
+      "titel": "Umgang mit Nutzerdaten bei KI-Anwendungen wie ChatGPT und Co.",
+      "zusammenfassung": "Verbraucherschützer informieren über die Verwendung von Eingaben bei sprachbasierten KI-Diensten. Nutzer sollten darauf achten, keine sensiblen oder personenbezogenen Daten preiszugeben.",
+      "thema": "Wissen & Alltag",
+      "stimmung": "neutral",
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/Das-passiert-with-allen-Informationen-die-man-Muse-dots-und-ChatGPT-gibt-11556128.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
     }
   ],
-  "generiert_am": "2026-12-19T19:25:07.917738+00:00"
+  "generiert_am": "2026-12-20T10:40:03.499492+00:00"
 }
