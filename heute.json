@@ -1,223 +1,88 @@
 {
   "datum": "21.12.2026",
-  "ausgabe": "Morgen-Ausgabe",
+  "ausgabe": "Abend-Ausgabe",
   "meldungen": [
     {
-      "id": "bio-jobs-abau-idar-oberstein",
-      "titel": "BioNTech baut Arbeitsplätze in Idar-Oberstein ab",
-      "zusammenfassung": "Am Standort Idar-Oberstein fallen rund 440 Arbeitsplätze bei BioNTech weg. Betroffene und lokale Akteure sprechen von einem schweren Rückschlag für die Region.",
-      "thema": "Regional",
-      "stimmung": "belastend",
-      "quelle": "SWR Aktuell RLP",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMjVIZzdwTGF5U2tDdXJIRzBXSGVMM01FZS1wVGxmdGN3b2Y4czVJaExwbEwyVnNaOEdaUklOalFFbXFQZnJlVDh1WFlYdUtLbHNreWlKT2hoLXk4TEM4X3J2elRCVmZiTWxVNlRyQmVBdF9FRm83a2lCenZUdU1RYVlHLWhtYnZnZW1DX3hVQ3hiUk9kSHFLMmxRYlMyVHVicnBZVlhUMkFWUWNiNmtiWHdGN2YzeG9FdTJicjlGSm9iQkFFb2ZDWHgwNVZVQ1UteU1FNFg0VkFOZw?oc=5"
-    },
-    {
-      "id": "hackerangriff-uni-trier",
-      "titel": "Cyberangriff beeinträchtigt IT-Systeme der Universität Trier",
-      "zusammenfassung": "Ein Hackerangriff hat zu massiven Systemausfällen an der Universität Trier geführt. Studierende und Mitarbeitende sind stark in ihrem Arbeitsalltag eingeschränkt.",
-      "thema": "Regional",
-      "stimmung": "belastend",
-      "quelle": "SWR Aktuell RLP",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN2FzMGxtM01GRjZQM0lQc2llZDhsTXpkN2JodlF2bFp0a3dmUHBZWmdpRDdzMTEwc1FoNHZuQ2stQWlKdElrdHlRbmI3YWcwTUFmS1VyelF6VjJUZUdHbm9ybmZGYXIzTXFDbDYtVGowZDdzRWd0X2ZTSlpXRDRmN204UDFSbFBvbE5MMUVBSFlnTjRBZVY0RlB6M0pYWmlIRms4ODEya2tBS1Vod2pFbkFYMl9VdGd1?oc=5"
-    },
-    {
-      "id": "demo-gegen-rechts-trier",
-      "titel": "Kundgebung für Demokratie und gegen Rechtsextremismus in Trier",
-      "zusammenfassung": "In Trier haben Menschen ein deutliches Zeichen für Demokratie und Vielfalt gesetzt. Die Veranstaltung verlief friedlich und zog zahlreiche Teilnehmende an.",
-      "thema": "Regional",
-      "stimmung": "neutral",
-      "quelle": "SWR Aktuell RLP",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1iMjJ5ZVBFa0ZjMGVBMUMzT0JWMEMtQU5GUUZ5cHM4TlFSZElyYjNHdl9STEZ6eFpfUUQ0LTdvMkZiMnpLMHV4VkgtZUdYVmFVNjFTQVZibzlEX2ZLTVE2RWFJTmlyODZ1ZHFzMzRMSnZuYURpX3BKVGNnVE0?oc=5"
-    },
-    {
-      "id": "erbeskopf-entwicklungskonzept",
-      "titel": "Land fördert ganzjähriges Konzept für den Erbeskopf",
-      "zusammenfassung": "Der Erbeskopf soll mit finanzieller Unterstützung des Landes attraktiver für den Ganzjahrestourismus werden. Ein neues Entwicklungskonzept wurde auf den Weg gebracht.",
+      "id": "trier-weihnachtscircus-roboter",
+      "titel": "Roboter-Tiere beim Trierer Weihnachtscircus zum Jubiläum",
+      "zusammenfassung": "Der Trierer Weihnachtscircus feiert sein Jubiläum und setzt in der Manege unter anderem auf Roboter-Tiere. Die Show verbindet klassische Artistik mit moderner Technik.",
       "thema": "Regional",
       "stimmung": "gut",
-      "quelle": "Wochenspiegel",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORHJRY2dJUVREOWdxSGs4VFMyNWFsVmtpV2pkUTg5dWo2Y3c2YVVWWTA0ZWNvQS0tS3hDbi1uTFZ6Qkl4SWpKd3RIWEhLY3JtZ0lfdVpYZUtnbWdCZ1dvc0Q4Wlp2aHdwdzV0c3ZYOE8wM1E0dXRxQ29NNlAxSTh1cDhVVVh3ZzV5Z29nS0JvYTVJa2h5MzdGM0RiMXhPRGQ3bU9TVS1NUzBOdldJUzBLTW5meWFSbFV5SnRtQ2V5OHh0N2xxQVFDandXZzc2WnQ5UEppM0hlaVFCOXlvWHdV?oc=5"
+      "quelle": "SWR",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNS1fRU9oa044UnpodkFGLWFieV9nRWZxV3VMOHY3cU8wQl8wZEtfTjZhQ0tFREYwSFNrYUVYQTRzeUN5ZzVsTlFoM3o2dVotSnlrcGRYNThQOTNKMG0wV094UmhpdWtmalJoaGgzeGc5YUNiMmRRNklmU21wNHo3Qzd5MWRiLVhEVnpGdzRDTjVoMU9tX1ViOWd4VnM0TjB6WHpiLTZsbkphMXdLWDd5Z244dzZydw?oc=5"
     },
     {
-      "id": "hospizhaus-trier",
-      "titel": "Neues Hospizhaus für die Region Trier geplant",
-      "zusammenfassung": "Zur Verbesserung der palliativen Versorgung in der Region Trier ist die Errichtung eines neuen Hospizhauses geplant. Das Projekt soll die stationäre Betreuung stärken.",
+      "id": "trier-weihnachtsmarkt-uebernahme",
+      "titel": "Ehepaar aus der Eifel übernimmt Trierer Weihnachtsmarkt",
+      "zusammenfassung": "Die Organisation des Trierer Weihnachtsmarkts wechselt ab dem kommenden Jahr. Ein Ehepaar aus der Eifel übernimmt künftig die Leitung der Veranstaltung.",
       "thema": "Regional",
       "stimmung": "neutral",
-      "quelle": "Wochenspiegel",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNG9QLTdNWWY0QmVKdkVVMHE4OVRqY3dwNzR1QkdQVnpQWm5namxuSXd6UHBKb196T1kxbGJZTWlzaTd6RjJ6RVZqSzdwdlRfQjFfNkZxR3RtRU9VNWx6YmU0dS1NSGZMUDdjSzdCLWgwS2hlTFM3MFgtZ0VkUm1GMXRoSEJtNjh4MElCXzB6ZjBoTjBVcnYyVUZiZkRlaWNF?oc=5"
-    },
-    {
-      "id": "gladiators-trier-bbl",
-      "titel": "Gladiators Trier unterliegen Rostock Seawolves im Heimspiel",
-      "zusammenfassung": "Die Gladiators Trier haben ihr Bundesliga-Heimspiel gegen die Rostock Seawolves verloren. Die Gäste setzten sich am Ende mit einer starken Offensivleistung durch.",
-      "thema": "Regional",
-      "stimmung": "neutral",
-      "quelle": "Sportschau",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbmJna2M2T29COHYtZ19oNElkNHlTV29yZzFFbmtIa1JUYU5ubmxWR3FYTExObDgyNXZRVFA0eEJkRFFWUnRwclk5bXJ2MEczVVQ5TWliUVVUcVVXNTJ5Zi1TNGZVNllkVGNuSGJ0N05NQlJlMmlPN1M3REFpMG9Ld2thU3BIeHVmMDcxYkpwT0lmQ3BfR2pGT0VSMkx4YzJOZzVMdjFhV2RZRGpVZjl6NHp3RDI?oc=5"
-    },
-    {
-      "id": "a61-falschfahrer-polizei-sucht-zeugen",
-      "titel": "Polizei sucht nach tödlichem Falschfahrerunfall auf A61 nach Zeugen",
-      "zusammenfassung": "Nach einem tödlichen Unfall auf der Autobahn 61 ermittelt die Polizei zur genauen Fahrstrecke des Falschfahrers. Zeugen werden gebeten, sich bei den Behörden zu melden.",
-      "thema": "Regional",
-      "stimmung": "belastend",
-      "quelle": "SWR Aktuell RLP",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ3lOa0xqVGs4TkVfMlNjM1ZzT09JanItRk9NNFRhNVhQNi12M1lNak9ncmpfNDVfTjliaEhYck5ZUFlpbnVNTGM5QWtUdjMyeGJXd0M1dDRycjJ5cEVDRmR0bXZKbWg2UGRYNnRtMzFzbmtSeHRoeTIzVmlnVjVfS0JxR2pmNHpfVHNuZk0tNko1YWZYQmV0WEMtT2g0RnJ1ajJMMllGZm5xZm1GQkdmWDlINjc?oc=5"
-    },
-    {
-      "id": "holz-lorenz-bernkastel",
-      "titel": "Traditionsbetrieb Holz Lorenz in Bernkastel-Kues",
-      "zusammenfassung": "Das Unternehmen Holz Lorenz in Bernkastel-Kues blickt auf eine lange Historie zurück. Die Reportage beleuchtet die wirtschaftliche Entwicklung des regionalen Betriebs.",
-      "thema": "Regional",
-      "stimmung": "gut",
       "quelle": "Volksfreund",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOV2ZBMlF0VHhxa0w5czNjbEhZZ2tMM1NBajdEWEV3VEUxa1hNZlhweWJfYjBVMnJ0SkZkaFNEZTFtNDY3c1Q5Nk5uaTJkV3UtbERzdlFJMUNQSG5GcFFsRUdMdzZfb0hjM3hmU0p4VldtYmZiNWZJMEJJamRoNDJFcFAzcGFtcGJCRk1VQ29Qd1FtR2dnWloyUjBBYnFrdTF5SHN1b0wwYTNUTDVBbENSQzFzT2NWam5CWlBtYTlhcnlLdmNraTNrLXFNcVFyZw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVUVadnJaSkxnNFhZNzFtNXZ5NGxCYWJTdXFURWFIZi1qZlRhb2xhTUxjSEYwaDlsOHdyTmJyNFRiWENFeTVsMkN6STJER2RxZTZEZHd2TTRfeXRhZHltdlhiLU1sLWl3SVhldDNkUUVCT0VNbWh3VUI2TnVCU0kzQ1paYW01YWtJa1k5NlUyYm1KYTBZLUsxYkd4ejAzNWJqcHNueGY3TXRDdVp1LTFOSXY4cG5jdw?oc=5"
     },
     {
-      "id": "afd-verbot-kompromiss",
-      "titel": "Debatte über AfD-Verbotsverfahren: SPD und Union suchen Kompromiss",
-      "zusammenfassung": "Die Koalitionspartner beraten weiter über das Vorgehen bezüglich einer möglichen AfD-Verbotsprüfung. Während Innenminister Dobrindtskeptisch bleibt, wird eine Kompromisslösung diskutiert.",
+      "id": "theater-trier-sanierung",
+      "titel": "Sanierung des Theaters Trier wird nach Insolvenz fortgeführt",
+      "zusammenfassung": "Nach der Insolvenz des beauftragten Architekturbüros übernimmt der Generalplaner die anstehenden Aufgaben bei der Theatersanierung. Damit sollen Verzögerungen im Zeitplan vermieden werden.",
+      "thema": "Regional",
+      "stimmung": "neutral",
+      "quelle": "Wochenspiegel",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRkdNMENkcEdSOTdVcWVyZ3A5ME5XWFNTR0pIT0YtRHhyTVl5R3RuRnQyaFEzU3M2MXhRNlJpUXdhX0cyTVp1MFJpRGw3SmxKa2dzQkNBTGRvdkRpQUtKeXNNSWFGc0JEVm1Ib1Y1RlNhNTF1WTlhY1EtWlFicjJlbEpPVFdCSFlxTjR6Qlp5S2ZBMEdvMWF2NC1Dd1ZOTjJfUWpmX0lmZ1lNU1ZqRC15UmhpN2dpRndncFN0dUlEVzQtSjVneEE?oc=5"
+    },
+    {
+      "id": "un-generalsekretaerin-uebergang",
+      "titel": "UN-Sicherheitsrat nominiert Übergangslösung für Generalsekretariat",
+      "zusammenfassung": "Die UN-Diplomatin Pollard soll ab Januar für zwei Monate vorläufig das Amt der Generalsekretärin übernehmen. Die Mitgliedsstaaten konnten sich bislang nicht auf eine dauerhafte Nachfolge einigen.",
       "thema": "Politik",
       "stimmung": "neutral",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/pruefung-afd-verbot-debatte-100.html"
+      "url": "https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html"
     },
     {
-      "id": "weidel-china-kontakt",
-      "titel": "Recherchen zu Auslandsreisen von Alice Weidel nach China",
-      "zusammenfassung": "Berichte über politische Reisen der AfD-Vorsitzenden Alice Weidel nach China im Jahr 2016 und 2017 werfen Fragen auf. Geheimdienstexperten prüfen mögliche Einflussnahmeaktionen.",
+      "id": "polen-agenten-festnahme",
+      "titel": "Mutmaßliche russische Agenten in Polen festgenommen",
+      "zusammenfassung": "Polnische Behörden haben vier Personen wegen des Verdachts geplanter Brandanschläge im Auftrag des russischen Militärs festgenommen. Unter den Tatverdächtigen befinden sich polnische Staatsbürger sowie ein Italiener.",
       "thema": "Politik",
       "stimmung": "belastend",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/investigativ/br-recherche/weidel-china-100.html"
+      "url": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html"
     },
     {
-      "id": "steuerreform-verzoegerung",
-      "titel": "Einkommensteuerreform der Bundesregierung verschoben",
-      "zusammenfassung": "Die geplante Einkommensteuerreform wird nicht mehr vor Weihnachten beschlossen. Zwischen den Koalitionspartnern besteht noch Abstimmungsbedarf beim Zeitplan.",
-      "thema": "Politik",
-      "stimmung": "neutral",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-bundesregierung-100.html"
-    },
-    {
-      "id": "sicherheitsbehoerden-lagezentrum",
-      "titel": "Forderung nach gemeinsamen Lagezentrum der Sicherheitsbehörden",
-      "zusammenfassung": "Nach Vorkommnissen im europäischen Ausland fordert der Verteidigungsausschuss eine engere Vernetzung. Ein gemeinsames Lagezentrum aller Sicherheitsbehörden soll den Schutz erhöhen.",
-      "thema": "Politik",
-      "stimmung": "neutral",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/roewekamp-lagezentrum-100.html"
-    },
-    {
-      "id": "ifo-stellenabbau",
-      "titel": "ifo-Institut: Unternehmen planen verstärkt Personalabbau",
-      "zusammenfassung": "Trotz leichter konjunktureller Lichtblicke halten sich deutsche Unternehmen bei Neueinstellungen zurück. Vor allem in der Automobilindustrie steht weiterer Stellenabbau bevor.",
+      "id": "pflegeheim-kosten-anstieg",
+      "titel": "Eigenanteile für Pflegeheimbewohner deutlich gestiegen",
+      "zusammenfassung": "Die finanziellen Zuzahlungen für Pflegeheimplätze in Deutschland haben spürbar zugenommen. Da die Pflegeversicherung nur einen Teil der Ausgaben übernimmt, steigt die Belastung für Betroffene.",
       "thema": "Wirtschaft",
       "stimmung": "belastend",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-stellenabbau-unternehmen-autobranche-elektroindustrie-100.html"
+      "url": "https://www.tagesschau.de/inland/gesellschaft/pflegeheim-kosten-anstieg-100.html"
     },
     {
-      "id": "dax-jahresendrally",
-      "titel": "DAX setzt Erholung zum Start der Weihnachtswoche fort",
-      "zusammenfassung": "Die deutschen Aktienmärkte zeigen zum Jahresende hin eine leichte Erholungstendenz. Marktbeobachter richten den Blick nun auf kommende Inflationsdaten aus den USA.",
+      "id": "vw-warnstreiks-ig-metall",
+      "titel": "IG Metall plant Warnstreiks bei Volkswagen zum Jahresbeginn",
+      "zusammenfassung": "Im Tarifkonflikt mit Volkswagen kündigt die IG Metall Arbeitsniederlegungen für Anfang des kommenden Jahres an. Grund sind verhärtete Fronten bei Gehaltsforderungen und Sparplänen.",
       "thema": "Wirtschaft",
       "stimmung": "neutral",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-boerse-dax-dow-jones-aktien-100.html"
+      "url": "https://www.tagesschau.de/wirtschaft/ig-metall-macht-weg-fuer-warnstreiks-frei-100.html"
     },
     {
-      "id": "gasspeicher-bundesnetzagentur",
-      "titel": "Bundesnetzagentur bewertet deutsche Gasspeicher als ausreichend",
-      "zusammenfassung": "Der Präsident der Bundesnetzagentur stuft die aktuellen Füllstände der deutschen Gasspeicher als sicher für den Winter ein. Ein Mangel sei derzeit nicht zu befürchten.",
-      "thema": "Wirtschaft",
-      "stimmung": "gut",
-      "quelle": "Deutschlandfunk",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLXp1N2pmdzRZNElzbzUtaTJid0NUUWdiMmhBc2c4MnhFNEZBcWd2Z0hWaFllZ1lDd0s2Qzl3Y0UwRFdpblNuTGx1a2h6Tk1mbnBnWk05LTJKU25WUTczU2dadnVEWDdWM0VrUC1yZzFKUTIxWXpwQjYyY3dMcjQ4bW9QbmcyN0xVU3hHLUwxQWRDTE1yWkd3dmQwTk?oc=5"
-    },
-    {
-      "id": "deutsche-bahn-leipzig",
-      "titel": "Deutsche Bahn kauft Leipziger Hauptbahnhof von Investor zurück",
-      "zusammenfassung": "Die Deutsche Bahn hat den Leipziger Hauptbahnhof wieder vollständig in den eigenen Besitz übernommen. Zuvor war die Immobilie Teil eines Investorenmodells.",
-      "thema": "Wirtschaft",
-      "stimmung": "gut",
-      "quelle": "Deutschlandfunk",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOFZDZXJ5VmJNQXBKZS1zaHNUX2o0UEhCVk9xRVBmNTFQNTZXNFpYQWRWZDRVNnZEdjdZbGlhM1BnanloT01sOXVBdHItRnVZUHdScThOd05jQjRTV0tjeHJUTlhwUEd6NklEc3FrX1V0ZU5xaExiNDBlb0FwbzNqQmxpeDNZUG1EY3prTExhelZ1UEZq?oc=5"
-    },
-    {
-      "id": "telekom-ki-gigafactory",
-      "titel": "Telekom plant Bau erster KI-Gigafactory in Bayern",
-      "zusammenfassung": "Die Deutsche Telekom investiert in den Bau eines großen Rechenzentrums für Künstliche Intelligenz. Der Standort in Bayern soll die hiesige Infrastruktur für maschinelles Lernen stärken.",
+      "id": "ezb-bargeld-cyberangriffe",
+      "titel": "EZB-Bankenaufsicht rät zu Bargeldreserven für Notfälle",
+      "zusammenfassung": "Angesichts zunehmender Cyberangriffe auf Finanzinstitute empfiehlt die Bankenaufsicht der Europäischen Zentralbank das Bereithalten von Bargeld im Haushalt. Damit sollen eventuelle Ausfälle elektronischer Zahlungssysteme überbrückt werden.",
       "thema": "Technik",
-      "stimmung": "gut",
-      "quelle": "Heise Tech",
-      "url": "https://www.heise.de/news/Telekom-will-erste-KI-Gigafactory-in-Bayern-bauen-11567894.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+      "stimmung": "neutral",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/bargeld-cyberangriffe-banken-100.html"
     },
     {
-      "id": "datenlecks-ikea-mydealz",
-      "titel": "Sicherheitsvorfälle bei Unternehmen wie IKEA und Mydealz bekannt",
-      "zusammenfassung": "Mehrere bekannte Online-Dienste und Unternehmen melden Datenlecks oder Sicherheitsvorfälle. Nutzerinnen und Nutzer sollten Zugangsdaten überprüfen und gegebenenfalls ändern.",
-      "thema": "Technik",
-      "stimmung": "belastend",
-      "quelle": "Heise Tech",
-      "url": "https://www.heise.de/news/Datenlecks-bei-IKEA-mydealz-Yodeck-Eurostar-und-Native-Instruments-11567912.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
-    },
-    {
-      "id": "meta-muse-chats-werbung",
-      "zusammenfassung": "Meta plant offenbar, Chats mit dem KI-Assistenten Muse künftig auch für Werbezwecke auf Facebook und Instagram einzusetzen. Datenschützer sehen diese Entwicklung kritisch.",
+      "id": "nvidia-hugging-face-uebernahme",
+      "titel": "EU-Kommission prüft geplante Übernahme von Hugging Face durch Nvidia",
+      "zusammenfassung": "Die europäische Wettbewerbsbehörde untersucht die geplante Milliardenübernahme der KI-Plattform Hugging Face durch den Chipkonzern Nvidia. Es wird geprüft, ob die Übernahme Auswirkungen auf den freien Wettbewerb hat.",
       "thema": "Technik",
       "stimmung": "neutral",
       "quelle": "Heise Tech",
-      "url": "https://www.heise.de/news/Meta-will-nun-doch-Muse-Chats-fuer-Werbung-auf-Facebook-und-Instagram-nutzen-11567822.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "titel": "Meta will KI-Chatinhalte für Werbung auf Plattformen nutzen"
-    },
-    {
-      "id": "linux-kernel-74",
-      "titel": "Neuer Linux-Kernel 7.4 veröffentlicht",
-      "zusammenfassung": "Die Entwicklergemeinschaft hat die Version 7.4 des Linux-Kernels freigegeben. Das Update bringt zahlreiche Leistungsverbesserungen und neue Hardware-Treiber mit.",
-      "thema": "Technik",
-      "stimmung": "gut",
-      "quelle": "Heise Tech",
-      "url": "https://www.heise.de/news/Linux-Kernel-7-4-erschienen-11567640.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
-    },
-    {
-      "id": "verschenkekisten-rechtliches",
-      "titel": "Rechtliche Hinweise zu „Zu verschenken“-Kisten im öffentlichen Raum",
-      "zusammenfassung": "Das Aufstellen von Kisten mit gebrauchten Gegenständen im öffentlichen Raum ist rechtlich nicht unbedenklich. Bei Behinderung von Gehwegen drohen unter Umständen Bußgelder.",
-      "thema": "Wissen & Alltag",
-      "stimmung": "neutral",
-      "quelle": "SWR Aktuell RLP",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONXBnamxnbzBGZGtmTHhrblUyV2laQ1c1MUFSZUc5S1Jlcnp5cXFSaWZBTF9OLTFIa0JZNnphYWx1Y1Z5V2pfdHFtRVRxVWJmT3hXd2ljWEE5RVMwY3pQYUtBQ0lwRC1uUU82V2FEa29vQTNoRUdZN1BKVnl0Y3FfRUFCaVcyWmhxRGt6QmNCcEpIdTB4OTcySkhNRExHWVJvN1A4?oc=5"
-    },
-    {
-      "id": "cremant-prosecco-trend",
-      "titel": "Beliebtheit von Crémant und Prosecco zum Jahreswechsel",
-      "zusammenfassung": "Schaumweine wie Crémant und Prosecco erfreuen sich wachsender Beliebtheit als Alternativen zum klassischen Champagner. Insbesondere zu den Feiertagen steigen die Verkaufszahlen.",
-      "thema": "Wissen & Alltag",
-      "stimmung": "gut",
-      "quelle": "SWR Aktuell RLP",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTVlYSkc4Y1RYWTMtOHNHWGk5YmY2bHgwdHlFM281TFJhTTBONHczeTFud3BLZno2MUpGeHZDOUsyeC1yZ2tLbTFKdlNUd1RrVDFwalNBcThiR01aTVVTY1JTNTBpWmg3TTJ4NEdVbkctZXJuQVBDc0V0UnNsT3dkM0czaVJYY0F4S210U0lvSWlQV004VHhKN0tTV09iM1JzVlluRGNmUQ?oc=5"
-    },
-    {
-      "id": "wildtierrettung-ehrenamt",
-      "titel": "Rettung und Pflege von verletzten Wildtieren im Alltag",
-      "zusammenfassung": "Ehrenamtliche Tierschützer leisten tagtäglich im Land wichtige Einsätze für verletzte Wildtiere. Die Anlaufstellen verzeichnen oft eine hohe Zahl an Hilferufen.",
-      "thema": "Wissen & Alltag",
-      "stimmung": "gut",
-      "quelle": "SWR Aktuell RLP",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaEtyTlZPRzF6Nnh3UVhxdElnWXM4UWREOG9qZHZhWUZKSVFTOVgzN1RoUHVBZVN2NGstaGZsbEFFcEkxZW5RNUs4TndvT21pa2d5SGhELTl0S01XLXhzWDBhM1hrdEdwcnA2M05OQ3dkemMtUUpLbWFwZHU2eVV1WFJZQ1dNdlhIQW1sZ3dVSG80bjh4NnB3bmNVS05SWjJkZDlSb1RWMmNrbjB3R2JpYlY1UHJzdUYzdmFHVkVQR1RVbUp2S29RRDJpeU84dw?oc=5"
-    },
-    {
-      "id": "kino-westerwald-engagement",
-      "titel": "Kino im Westerwald wird von Betreiber allein am Laufen gehalten",
-      "zusammenfassung": "Mit viel persönlichem Einsatz betreibt ein engagierter Kinobesitzer eine Spielstätte im Westerwald. Das Projekt zeigt, wie lokale Kulturangebote erhalten werden können.",
-      "thema": "Wissen & Alltag",
-      "stimmung": "gut",
-      "quelle": "SWR Aktuell RLP",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMEZvTGtFMDI1Vm5IM1ZWbURub2ZFUElCUFJSd0U4RVVkdzQ2VUxNNW9aV19GRHhPS3ZyWHp4X1JFOGRJZkNKTEpoNGh2OHVyRlR3dko4MncxZ3VRcjFlOFAyUXJVdjdhVmhhTzhfbmNRb0lVNmFGQjhxNEJxMkVZV01feV8xWVpWVUtDbTZLeWhNTjFhWl93VG1GVnFlZHFxd2JmakRfRTdycC1XVjJGc21vY1V2ajNTQmpvZTlITndjaU5NcHUw?oc=5"
+      "url": "https://www.heise.de/news/Wettbewerb-EU-Kommission-prueft-Nvidias-Milliardenuebernahme-von-Hugging-Face-11568524.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
     }
   ],
-  "generiert_am": "2026-12-21T12:46:14.139125+00:00"
+  "generiert_am": "2026-12-21T22:47:11.371608+00:00"
 }
