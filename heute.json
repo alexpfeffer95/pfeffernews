@@ -1,88 +1,223 @@
 {
-  "datum": "20.12.2026",
-  "ausgabe": "Abend-Ausgabe",
+  "datum": "21.12.2026",
+  "ausgabe": "Morgen-Ausgabe",
   "meldungen": [
     {
-      "id": "demo-trier-rechtsextremismus",
-      "titel": "Demonstration gegen Rechtsextremismus in Trier",
-      "zusammenfassung": "In Trier haben Menschen bei einer Kundgebung ein Zeichen für Demokratie und gegen Rechtsextremismus gesetzt. Die Versammlung verlief friedlich.",
+      "id": "bio-jobs-abau-idar-oberstein",
+      "titel": "BioNTech baut Arbeitsplätze in Idar-Oberstein ab",
+      "zusammenfassung": "Am Standort Idar-Oberstein fallen rund 440 Arbeitsplätze bei BioNTech weg. Betroffene und lokale Akteure sprechen von einem schweren Rückschlag für die Region.",
+      "thema": "Regional",
+      "stimmung": "belastend",
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMjVIZzdwTGF5U2tDdXJIRzBXSGVMM01FZS1wVGxmdGN3b2Y4czVJaExwbEwyVnNaOEdaUklOalFFbXFQZnJlVDh1WFlYdUtLbHNreWlKT2hoLXk4TEM4X3J2elRCVmZiTWxVNlRyQmVBdF9FRm83a2lCenZUdU1RYVlHLWhtYnZnZW1DX3hVQ3hiUk9kSHFLMmxRYlMyVHVicnBZVlhUMkFWUWNiNmtiWHdGN2YzeG9FdTJicjlGSm9iQkFFb2ZDWHgwNVZVQ1UteU1FNFg0VkFOZw?oc=5"
+    },
+    {
+      "id": "hackerangriff-uni-trier",
+      "titel": "Cyberangriff beeinträchtigt IT-Systeme der Universität Trier",
+      "zusammenfassung": "Ein Hackerangriff hat zu massiven Systemausfällen an der Universität Trier geführt. Studierende und Mitarbeitende sind stark in ihrem Arbeitsalltag eingeschränkt.",
+      "thema": "Regional",
+      "stimmung": "belastend",
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN2FzMGxtM01GRjZQM0lQc2llZDhsTXpkN2JodlF2bFp0a3dmUHBZWmdpRDdzMTEwc1FoNHZuQ2stQWlKdElrdHlRbmI3YWcwTUFmS1VyelF6VjJUZUdHbm9ybmZGYXIzTXFDbDYtVGowZDdzRWd0X2ZTSlpXRDRmN204UDFSbFBvbE5MMUVBSFlnTjRBZVY0RlB6M0pYWmlIRms4ODEya2tBS1Vod2pFbkFYMl9VdGd1?oc=5"
+    },
+    {
+      "id": "demo-gegen-rechts-trier",
+      "titel": "Kundgebung für Demokratie und gegen Rechtsextremismus in Trier",
+      "zusammenfassung": "In Trier haben Menschen ein deutliches Zeichen für Demokratie und Vielfalt gesetzt. Die Veranstaltung verlief friedlich und zog zahlreiche Teilnehmende an.",
       "thema": "Regional",
       "stimmung": "neutral",
       "quelle": "SWR Aktuell RLP",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1iMjJ5ZVBFa0ZjMGVBMUMzT0JWMEMtQU5GUUZ5cHM4TlFSZElyYjNHdl9STEZ6eFpfUUQ0LTdvMkZiMnpLMHV4VkgtZUdYVmFVNjFTQVZibzlEX2ZLTVE2RWFJTmlyODZ1ZHFzMzRMSnZuYURpX3BKVGNnVE0?oc=5"
     },
     {
-      "id": "lichterglanz-hunsrueck-trecker",
-      "titel": "Festlich geschmückte Trecker rollten durch den Hunsrück",
-      "zusammenfassung": "Am vierten Adventswochenende zogen Landwirte und die Landjugend mit beleuchteten Traktoren durch 21 Ortschaften. Damit wurde eine beliebte regionale Tradition fortgeführt.",
+      "id": "erbeskopf-entwicklungskonzept",
+      "titel": "Land fördert ganzjähriges Konzept für den Erbeskopf",
+      "zusammenfassung": "Der Erbeskopf soll mit finanzieller Unterstützung des Landes attraktiver für den Ganzjahrestourismus werden. Ein neues Entwicklungskonzept wurde auf den Weg gebracht.",
       "thema": "Regional",
       "stimmung": "gut",
-      "quelle": "Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQk1CUTcyTlpiQXIxNTFFblZNLTNxZzlJM2JuZUtkVWdWUHNHLUFFbDRrZGhBUThiMmxhVTJ5cl9Zc2tmN1pSbXNwWmhpOC1sNFMyZnlfeVp3TE0xeHEtVGFvQjZwazQ1V2Zrd3BfM0pKcmhSaVFXMS11b2dtX2xBTllTSmRVZjlDSm1WeWxlNTJad2ZpMG00V29uUjhuUnlST3ZMYW93dEZBbTYtRVRGUHFidDlMa0NjQUM0YVlzX0Z4VkYwdHpvX3NHVjloVmdVRk1nOWxMYzdXSWh0QzVpSjFIRUQ?oc=5"
+      "quelle": "Wochenspiegel",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORHJRY2dJUVREOWdxSGs4VFMyNWFsVmtpV2pkUTg5dWo2Y3c2YVVWWTA0ZWNvQS0tS3hDbi1uTFZ6Qkl4SWpKd3RIWEhLY3JtZ0lfdVpYZUtnbWdCZ1dvc0Q4Wlp2aHdwdzV0c3ZYOE8wM1E0dXRxQ29NNlAxSTh1cDhVVVh3ZzV5Z29nS0JvYTVJa2h5MzdGM0RiMXhPRGQ3bU9TVS1NUzBOdldJUzBLTW5meWFSbFV5SnRtQ2V5OHh0N2xxQVFDandXZzc2WnQ5UEppM0hlaVFCOXlvWHdV?oc=5"
     },
     {
-      "id": "gladiators-trier-rostock",
-      "titel": "Gladiators Trier unterliegen Rostock Seawolves deutlich",
-      "zusammenfassung": "Die BBL-Basketballer aus Trier haben ihr Heimspiel gegen Rostock mit 73:94 verloren. Es ist die zweite Heimniederlage der laufenden Saison.",
+      "id": "hospizhaus-trier",
+      "titel": "Neues Hospizhaus für die Region Trier geplant",
+      "zusammenfassung": "Zur Verbesserung der palliativen Versorgung in der Region Trier ist die Errichtung eines neuen Hospizhauses geplant. Das Projekt soll die stationäre Betreuung stärken.",
+      "thema": "Regional",
+      "stimmung": "neutral",
+      "quelle": "Wochenspiegel",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNG9QLTdNWWY0QmVKdkVVMHE4OVRqY3dwNzR1QkdQVnpQWm5namxuSXd6UHBKb196T1kxbGJZTWlzaTd6RjJ6RVZqSzdwdlRfQjFfNkZxR3RtRU9VNWx6YmU0dS1NSGZMUDdjSzdCLWgwS2hlTFM3MFgtZ0VkUm1GMXRoSEJtNjh4MElCXzB6ZjBoTjBVcnYyVUZiZkRlaWNF?oc=5"
+    },
+    {
+      "id": "gladiators-trier-bbl",
+      "titel": "Gladiators Trier unterliegen Rostock Seawolves im Heimspiel",
+      "zusammenfassung": "Die Gladiators Trier haben ihr Bundesliga-Heimspiel gegen die Rostock Seawolves verloren. Die Gäste setzten sich am Ende mit einer starken Offensivleistung durch.",
+      "thema": "Regional",
+      "stimmung": "neutral",
+      "quelle": "Sportschau",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbmJna2M2T29COHYtZ19oNElkNHlTV29yZzFFbmtIa1JUYU5ubmxWR3FYTExObDgyNXZRVFA0eEJkRFFWUnRwclk5bXJ2MEczVVQ5TWliUVVUcVVXNTJ5Zi1TNGZVNllkVGNuSGJ0N05NQlJlMmlPN1M3REFpMG9Ld2thU3BIeHVmMDcxYkpwT0lmQ3BfR2pGT0VSMkx4YzJOZzVMdjFhV2RZRGpVZjl6NHp3RDI?oc=5"
+    },
+    {
+      "id": "a61-falschfahrer-polizei-sucht-zeugen",
+      "titel": "Polizei sucht nach tödlichem Falschfahrerunfall auf A61 nach Zeugen",
+      "zusammenfassung": "Nach einem tödlichen Unfall auf der Autobahn 61 ermittelt die Polizei zur genauen Fahrstrecke des Falschfahrers. Zeugen werden gebeten, sich bei den Behörden zu melden.",
       "thema": "Regional",
       "stimmung": "belastend",
-      "quelle": "Sportschau",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbmJna2M2T29COHYtZ19oNElkNHlTV29yZzFFbmtIa1JUYU5ubmxWR3FYTExObDgyNXZRVFA0eEJkRFFWUnRwclk5bXJ2MEczVVQ5TWliUVVUcVVXNTJ5Zi1TNGZVNllkVGNuSGJ0N05NQlJlMmlPN1M3REFpMG9Ld2thU3BIeHVmMDcxYkpwT0lmQ3BfR2pGT0VSMk?oc=5"
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ3lOa0xqVGs4TkVfMlNjM1ZzT09JanItRk9NNFRhNVhQNi12M1lNak9ncmpfNDVfTjliaEhYck5ZUFlpbnVNTGM5QWtUdjMyeGJXd0M1dDRycjJ5cEVDRmR0bXZKbWg2UGRYNnRtMzFzbmtSeHRoeTIzVmlnVjVfS0JxR2pmNHpfVHNuZk0tNko1YWZYQmV0WEMtT2g0RnJ1ajJMMllGZm5xZm1GQkdmWDlINjc?oc=5"
     },
     {
-      "id": "israel-ausschreitungen-proteste",
-      "titel": "Erneute Proteste und Ausschreitungen in Israel",
-      "zusammenfassung": "Bei Demonstrationen der rechten Opposition ist es in Israel zu Zusammenstößen mit der Polizei gekommen. Experten äußern Besorgnis über die politische Stabilität.",
+      "id": "holz-lorenz-bernkastel",
+      "titel": "Traditionsbetrieb Holz Lorenz in Bernkastel-Kues",
+      "zusammenfassung": "Das Unternehmen Holz Lorenz in Bernkastel-Kues blickt auf eine lange Historie zurück. Die Reportage beleuchtet die wirtschaftliche Entwicklung des regionalen Betriebs.",
+      "thema": "Regional",
+      "stimmung": "gut",
+      "quelle": "Volksfreund",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOV2ZBMlF0VHhxa0w5czNjbEhZZ2tMM1NBajdEWEV3VEUxa1hNZlhweWJfYjBVMnJ0SkZkaFNEZTFtNDY3c1Q5Nk5uaTJkV3UtbERzdlFJMUNQSG5GcFFsRUdMdzZfb0hjM3hmU0p4VldtYmZiNWZJMEJJamRoNDJFcFAzcGFtcGJCRk1VQ29Qd1FtR2dnWloyUjBBYnFrdTF5SHN1b0wwYTNUTDVBbENSQzFzT2NWam5CWlBtYTlhcnlLdmNraTNrLXFNcVFyZw?oc=5"
+    },
+    {
+      "id": "afd-verbot-kompromiss",
+      "titel": "Debatte über AfD-Verbotsverfahren: SPD und Union suchen Kompromiss",
+      "zusammenfassung": "Die Koalitionspartner beraten weiter über das Vorgehen bezüglich einer möglichen AfD-Verbotsprüfung. Während Innenminister Dobrindtskeptisch bleibt, wird eine Kompromisslösung diskutiert.",
+      "thema": "Politik",
+      "stimmung": "neutral",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/pruefung-afd-verbot-debatte-100.html"
+    },
+    {
+      "id": "weidel-china-kontakt",
+      "titel": "Recherchen zu Auslandsreisen von Alice Weidel nach China",
+      "zusammenfassung": "Berichte über politische Reisen der AfD-Vorsitzenden Alice Weidel nach China im Jahr 2016 und 2017 werfen Fragen auf. Geheimdienstexperten prüfen mögliche Einflussnahmeaktionen.",
       "thema": "Politik",
       "stimmung": "belastend",
       "quelle": "Tagesschau",
-      "url": "https://news.github.com/ausland/europa/israel-eisenkot-ausschreitungen-100.html"
+      "url": "https://www.tagesschau.de/investigativ/br-recherche/weidel-china-100.html"
     },
     {
-      "id": "serbien-sprengstofffabrik-explosion",
-      "titel": "US-Geheimdienste sehen mögliche russische Rolle bei Fabrikexplosion in Serbien",
-      "zusammenfassung": "Nach der verheerenden Explosion in einer serbischen Sprengstofffabrik bringen Medienberichten zufolge US-Geheimdienste den Vorfall mit Russland in Verbindung. Offizielle Ermittlungen dauern an.",
+      "id": "steuerreform-verzoegerung",
+      "titel": "Einkommensteuerreform der Bundesregierung verschoben",
+      "zusammenfassung": "Die geplante Einkommensteuerreform wird nicht mehr vor Weihnachten beschlossen. Zwischen den Koalitionspartnern besteht noch Abstimmungsbedarf beim Zeitplan.",
       "thema": "Politik",
+      "stimmung": "neutral",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-bundesregierung-100.html"
+    },
+    {
+      "id": "sicherheitsbehoerden-lagezentrum",
+      "titel": "Forderung nach gemeinsamen Lagezentrum der Sicherheitsbehörden",
+      "zusammenfassung": "Nach Vorkommnissen im europäischen Ausland fordert der Verteidigungsausschuss eine engere Vernetzung. Ein gemeinsames Lagezentrum aller Sicherheitsbehörden soll den Schutz erhöhen.",
+      "thema": "Politik",
+      "stimmung": "neutral",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/roewekamp-lagezentrum-100.html"
+    },
+    {
+      "id": "ifo-stellenabbau",
+      "titel": "ifo-Institut: Unternehmen planen verstärkt Personalabbau",
+      "zusammenfassung": "Trotz leichter konjunktureller Lichtblicke halten sich deutsche Unternehmen bei Neueinstellungen zurück. Vor allem in der Automobilindustrie steht weiterer Stellenabbau bevor.",
+      "thema": "Wirtschaft",
       "stimmung": "belastend",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html"
+      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-stellenabbau-unternehmen-autobranche-elektroindustrie-100.html"
     },
     {
-      "id": "einzelhandel-weihnachtsgeschaeft-bilanz",
-      "titel": "Deutscher Einzelhandel zieht verhaltene Bilanz zum Weihnachtsgeschäft",
-      "zusammenfassung": "Viele Händler zeigen sich enttäuscht vom diesjährigen Weihnachtsgeschäft, das hinter den Erwartungen zurückblieb. Einige Betriebe setzen nun auf kurzfristige Käufe kurz vor dem Fest.",
+      "id": "dax-jahresendrally",
+      "titel": "DAX setzt Erholung zum Start der Weihnachtswoche fort",
+      "zusammenfassung": "Die deutschen Aktienmärkte zeigen zum Jahresende hin eine leichte Erholungstendenz. Marktbeobachter richten den Blick nun auf kommende Inflationsdaten aus den USA.",
       "thema": "Wirtschaft",
       "stimmung": "neutral",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/einzelhandel-weihnachten-geschaeft-100.html"
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-boerse-dax-dow-jones-aktien-100.html"
     },
     {
-      "id": "hackerangriffe-australien",
-      "titel": "Welle von Cyberangriffen trifft australisches Innenministerium",
-      "zusammenfassung": "Nach IT-Vorfällen bei Handelsketten ist nun auch das australische Innenministerium Ziel von Hackerangriffen geworden. Behörden und Experten warnen vor anhaltenden Risiken.",
+      "id": "gasspeicher-bundesnetzagentur",
+      "titel": "Bundesnetzagentur bewertet deutsche Gasspeicher als ausreichend",
+      "zusammenfassung": "Der Präsident der Bundesnetzagentur stuft die aktuellen Füllstände der deutschen Gasspeicher als sicher für den Winter ein. Ein Mangel sei derzeit nicht zu befürchten.",
+      "thema": "Wirtschaft",
+      "stimmung": "gut",
+      "quelle": "Deutschlandfunk",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLXp1N2pmdzRZNElzbzUtaTJid0NUUWdiMmhBc2c4MnhFNEZBcWd2Z0hWaFllZ1lDd0s2Qzl3Y0UwRFdpblNuTGx1a2h6Tk1mbnBnWk05LTJKU25WUTczU2dadnVEWDdWM0VrUC1yZzFKUTIxWXpwQjYyY3dMcjQ4bW9QbmcyN0xVU3hHLUwxQWRDTE1yWkd3dmQwTk?oc=5"
+    },
+    {
+      "id": "deutsche-bahn-leipzig",
+      "titel": "Deutsche Bahn kauft Leipziger Hauptbahnhof von Investor zurück",
+      "zusammenfassung": "Die Deutsche Bahn hat den Leipziger Hauptbahnhof wieder vollständig in den eigenen Besitz übernommen. Zuvor war die Immobilie Teil eines Investorenmodells.",
+      "thema": "Wirtschaft",
+      "stimmung": "gut",
+      "quelle": "Deutschlandfunk",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOFZDZXJ5VmJNQXBKZS1zaHNUX2o0UEhCVk9xRVBmNTFQNTZXNFpYQWRWZDRVNnZEdjdZbGlhM1BnanloT01sOXVBdHItRnVZUHdScThOd05jQjRTV0tjeHJUTlhwUEd6NklEc3FrX1V0ZU5xaExiNDBlb0FwbzNqQmxpeDNZUG1EY3prTExhelZ1UEZq?oc=5"
+    },
+    {
+      "id": "telekom-ki-gigafactory",
+      "titel": "Telekom plant Bau erster KI-Gigafactory in Bayern",
+      "zusammenfassung": "Die Deutsche Telekom investiert in den Bau eines großen Rechenzentrums für Künstliche Intelligenz. Der Standort in Bayern soll die hiesige Infrastruktur für maschinelles Lernen stärken.",
       "thema": "Technik",
-      "stimmung": "belastend",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/ozeanien/hackerangriff-australiern-100.html"
+      "stimmung": "gut",
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/Telekom-will-erste-KI-Gigafactory-in-Bayern-bauen-11567894.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
     },
     {
-      "id": "trivago-deals-datenleck",
-      "titel": "Bericht über mögliches Datenleck bei Buchungsplattform Trivago Deals",
-      "zusammenfassung": "Auf der Plattform Trivago Deals soll es zu einem unbefugten Zugriff auf Nutzerdaten gekommen sein. Betroffene Systeme werden derzeit überprüft.",
+      "id": "datenlecks-ikea-mydealz",
+      "titel": "Sicherheitsvorfälle bei Unternehmen wie IKEA und Mydealz bekannt",
+      "zusammenfassung": "Mehrere bekannte Online-Dienste und Unternehmen melden Datenlecks oder Sicherheitsvorfälle. Nutzerinnen und Nutzer sollten Zugangsdaten überprüfen und gegebenenfalls ändern.",
       "thema": "Technik",
       "stimmung": "belastend",
       "quelle": "Heise Tech",
-      "url": "https://www.heise.de/news/Buchungsplattform-Trivago-Deals-Offenbar-Datenleck-11567124.html"
+      "url": "https://www.heise.de/news/Datenlecks-bei-IKEA-mydealz-Yodeck-Eurostar-und-Native-Instruments-11567912.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
     },
     {
-      "id": "usa-weihnachtsmann-schule",
-      "titel": "Traditionsreiche Ausbildungsstätte für professionelle Weihnachtsmänner in den USA",
-      "zusammenfassung": "Seit rund 90 Jahren bereitet eine spezielle Schule in den USA Darsteller auf die Rolle des Weihnachtsmanns vor. Auf dem Lehrplan stehen neben Auftreten auch Interaktion und Hintergrundwissen.",
+      "id": "meta-muse-chats-werbung",
+      "zusammenfassung": "Meta plant offenbar, Chats mit dem KI-Assistenten Muse künftig auch für Werbezwecke auf Facebook und Instagram einzusetzen. Datenschützer sehen diese Entwicklung kritisch.",
+      "thema": "Technik",
+      "stimmung": "neutral",
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/Meta-will-nun-doch-Muse-Chats-fuer-Werbung-auf-Facebook-und-Instagram-nutzen-11567822.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "titel": "Meta will KI-Chatinhalte für Werbung auf Plattformen nutzen"
+    },
+    {
+      "id": "linux-kernel-74",
+      "titel": "Neuer Linux-Kernel 7.4 veröffentlicht",
+      "zusammenfassung": "Die Entwicklergemeinschaft hat die Version 7.4 des Linux-Kernels freigegeben. Das Update bringt zahlreiche Leistungsverbesserungen und neue Hardware-Treiber mit.",
+      "thema": "Technik",
+      "stimmung": "gut",
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/Linux-Kernel-7-4-erschienen-11567640.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+    },
+    {
+      "id": "verschenkekisten-rechtliches",
+      "titel": "Rechtliche Hinweise zu „Zu verschenken“-Kisten im öffentlichen Raum",
+      "zusammenfassung": "Das Aufstellen von Kisten mit gebrauchten Gegenständen im öffentlichen Raum ist rechtlich nicht unbedenklich. Bei Behinderung von Gehwegen drohen unter Umständen Bußgelder.",
+      "thema": "Wissen & Alltag",
+      "stimmung": "neutral",
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONXBnamxnbzBGZGtmTHhrblUyV2laQ1c1MUFSZUc5S1Jlcnp5cXFSaWZBTF9OLTFIa0JZNnphYWx1Y1Z5V2pfdHFtRVRxVWJmT3hXd2ljWEE5RVMwY3pQYUtBQ0lwRC1uUU82V2FEa29vQTNoRUdZN1BKVnl0Y3FfRUFCaVcyWmhxRGt6QmNCcEpIdTB4OTcySkhNRExHWVJvN1A4?oc=5"
+    },
+    {
+      "id": "cremant-prosecco-trend",
+      "titel": "Beliebtheit von Crémant und Prosecco zum Jahreswechsel",
+      "zusammenfassung": "Schaumweine wie Crémant und Prosecco erfreuen sich wachsender Beliebtheit als Alternativen zum klassischen Champagner. Insbesondere zu den Feiertagen steigen die Verkaufszahlen.",
       "thema": "Wissen & Alltag",
       "stimmung": "gut",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/usa-weihnachtsmaenner-ausbildung-100.html"
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTVlYSkc4Y1RYWTMtOHNHWGk5YmY2bHgwdHlFM281TFJhTTBONHczeTFud3BLZno2MUpGeHZDOUsyeC1yZ2tLbTFKdlNUd1RrVDFwalNBcThiR01aTVVTY1JTNTBpWmg3TTJ4NEdVbkctZXJuQVBDc0V0UnNsT3dkM0czaVJYY0F4S210U0lvSWlQV004VHhKN0tTV09iM1JzVlluRGNmUQ?oc=5"
+    },
+    {
+      "id": "wildtierrettung-ehrenamt",
+      "titel": "Rettung und Pflege von verletzten Wildtieren im Alltag",
+      "zusammenfassung": "Ehrenamtliche Tierschützer leisten tagtäglich im Land wichtige Einsätze für verletzte Wildtiere. Die Anlaufstellen verzeichnen oft eine hohe Zahl an Hilferufen.",
+      "thema": "Wissen & Alltag",
+      "stimmung": "gut",
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaEtyTlZPRzF6Nnh3UVhxdElnWXM4UWREOG9qZHZhWUZKSVFTOVgzN1RoUHVBZVN2NGstaGZsbEFFcEkxZW5RNUs4TndvT21pa2d5SGhELTl0S01XLXhzWDBhM1hrdEdwcnA2M05OQ3dkemMtUUpLbWFwZHU2eVV1WFJZQ1dNdlhIQW1sZ3dVSG80bjh4NnB3bmNVS05SWjJkZDlSb1RWMmNrbjB3R2JpYlY1UHJzdUYzdmFHVkVQR1RVbUp2S29RRDJpeU84dw?oc=5"
+    },
+    {
+      "id": "kino-westerwald-engagement",
+      "titel": "Kino im Westerwald wird von Betreiber allein am Laufen gehalten",
+      "zusammenfassung": "Mit viel persönlichem Einsatz betreibt ein engagierter Kinobesitzer eine Spielstätte im Westerwald. Das Projekt zeigt, wie lokale Kulturangebote erhalten werden können.",
+      "thema": "Wissen & Alltag",
+      "stimmung": "gut",
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMEZvTGtFMDI1Vm5IM1ZWbURub2ZFUElCUFJSd0U4RVVkdzQ2VUxNNW9aV19GRHhPS3ZyWHp4X1JFOGRJZkNKTEpoNGh2OHVyRlR3dko4MncxZ3VRcjFlOFAyUXJVdjdhVmhhTzhfbmNRb0lVNmFGQjhxNEJxMkVZV01feV8xWVpWVUtDbTZLeWhNTjFhWl93VG1GVnFlZHFxd2JmakRfRTdycC1XVjJGc21vY1V2ajNTQmpvZTlITndjaU5NcHUw?oc=5"
     }
   ],
-  "generiert_am": "2026-12-20T19:41:14.704880+00:00"
+  "generiert_am": "2026-12-21T12:46:14.139125+00:00"
 }
