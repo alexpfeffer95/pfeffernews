@@ -1,88 +1,97 @@
 {
-  "datum": "21.12.2026",
+  "datum": "22.12.2026",
   "ausgabe": "Abend-Ausgabe",
   "meldungen": [
     {
-      "id": "trier-weihnachtscircus-roboter",
-      "titel": "Roboter-Tiere beim Trierer Weihnachtscircus zum Jubiläum",
-      "zusammenfassung": "Der Trierer Weihnachtscircus feiert sein Jubiläum und setzt in der Manege unter anderem auf Roboter-Tiere. Die Show verbindet klassische Artistik mit moderner Technik.",
+      "id": "flughafen-hahn-bilanz-2026",
+      "titel": "Flughafen Hahn schreibt weniger Verluste",
+      "zusammenfassung": "Der Flughafen Hahn hat im vergangenen Geschäftsjahr schwarze Zahlen zwar noch nicht erreicht, verzeichnet aber einen Rückgang seiner Verluste. Das teilte das Unternehmen mit.",
+      "thema": "Regional",
+      "stimmung": "neutral",
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://www.swr.de/swraktuell/rheinland-pfalz/hunsrueck/flughafen-hahn-bilanz-verluste-gesunken-100.html"
+    },
+    {
+      "id": "tierseuche-mosel-jagdhunde",
+      "titel": "Treibjagd an der Mosel: Jagdhunde mit tödlichem Virus infiziert",
+      "zusammenfassung": "Bei einer Treibjagd an der Mosel haben sich mehrere Jagdhunde mit einem tödlichen Virus infiziert und mussten eingeschläfert werden. Behörden mahnen zur Vorsicht bei Jagdaktivitäten.",
+      "thema": "Regional",
+      "stimmung": "belastend",
+      "quelle": "Volksfreund",
+      "url": "https://www.volksfreund.de/region/mosel-saar-trier/gefaehrliche-tierseuche-sechs-jagdhunde-bei-treibjagd-an-der-mosel-mit-toedlichem-virus-infiziert_aid-1000000"
+    },
+    {
+      "id": "weihnachtscircus-trier-jubilaeum",
+      "titel": "Roboter-Tiere in der Manege: Weihnachtscircus Trier feiert Jubiläum",
+      "zusammenfassung": "Der Weihnachtscircus in Trier begeht sein Jubiläum in diesem Jahr mit einer Besonderheit und setzt auf den Einsatz von Roboter-Tieren in der Manege. Damit reagiert die Show auf moderne Entwicklungen.",
       "thema": "Regional",
       "stimmung": "gut",
-      "quelle": "SWR",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNS1fRU9oa044UnpodkFGLWFieV9nRWZxV3VMOHY3cU8wQl8wZEtfTjZhQ0tFREYwSFNrYUVYQTRzeUN5ZzVsTlFoM3o2dVotSnlrcGRYNThQOTNKMG0wV094UmhpdWtmalJoaGgzeGc5YUNiMmRRNklmU21wNHo3Qzd5MWRiLVhEVnpGdzRDTjVoMU9tX1ViOWd4VnM0TjB6WHpiLTZsbkphMXdLWDd5Z244dzZydw?oc=5"
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://www.swr.de/swraktuell/rheinland-pfalz/trier/weihnachtscircus-trier-roboter-tiere-jubilaeum-100.html"
     },
     {
-      "id": "trier-weihnachtsmarkt-uebernahme",
-      "titel": "Ehepaar aus der Eifel übernimmt Trierer Weihnachtsmarkt",
-      "zusammenfassung": "Die Organisation des Trierer Weihnachtsmarkts wechselt ab dem kommenden Jahr. Ein Ehepaar aus der Eifel übernimmt künftig die Leitung der Veranstaltung.",
-      "thema": "Regional",
-      "stimmung": "neutral",
-      "quelle": "Volksfreund",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVUVadnJaSkxnNFhZNzFtNXZ5NGxCYWJTdXFURWFIZi1qZlRhb2xhTUxjSEYwaDlsOHdyTmJyNFRiWENFeTVsMkN6STJER2RxZTZEZHd2TTRfeXRhZHltdlhiLU1sLWl3SVhldDNkUUVCT0VNbWh3VUI2TnVCU0kzQ1paYW01YWtJa1k5NlUyYm1KYTBZLUsxYkd4ejAzNWJqcHNueGY3TXRDdVp1LTFOSXY4cG5jdw?oc=5"
-    },
-    {
-      "id": "theater-trier-sanierung",
-      "titel": "Sanierung des Theaters Trier wird nach Insolvenz fortgeführt",
-      "zusammenfassung": "Nach der Insolvenz des beauftragten Architekturbüros übernimmt der Generalplaner die anstehenden Aufgaben bei der Theatersanierung. Damit sollen Verzögerungen im Zeitplan vermieden werden.",
-      "thema": "Regional",
-      "stimmung": "neutral",
-      "quelle": "Wochenspiegel",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRkdNMENkcEdSOTdVcWVyZ3A5ME5XWFNTR0pIT0YtRHhyTVl5R3RuRnQyaFEzU3M2MXhRNlJpUXdhX0cyTVp1MFJpRGw3SmxKa2dzQkNBTGRvdkRpQUtKeXNNSWFGc0JEVm1Ib1Y1RlNhNTF1WTlhY1EtWlFicjJlbEpPVFdCSFlxTjR6Qlp5S2ZBMEdvMWF2NC1Dd1ZOTjJfUWpmX0lmZ1lNU1ZqRC15UmhpN2dpRndncFN0dUlEVzQtSjVneEE?oc=5"
-    },
-    {
-      "id": "un-generalsekretaerin-uebergang",
-      "titel": "UN-Sicherheitsrat nominiert Übergangslösung für Generalsekretariat",
-      "zusammenfassung": "Die UN-Diplomatin Pollard soll ab Januar für zwei Monate vorläufig das Amt der Generalsekretärin übernehmen. Die Mitgliedsstaaten konnten sich bislang nicht auf eine dauerhafte Nachfolge einigen.",
-      "thema": "Politik",
-      "stimmung": "neutral",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html"
-    },
-    {
-      "id": "polen-agenten-festnahme",
-      "titel": "Mutmaßliche russische Agenten in Polen festgenommen",
-      "zusammenfassung": "Polnische Behörden haben vier Personen wegen des Verdachts geplanter Brandanschläge im Auftrag des russischen Militärs festgenommen. Unter den Tatverdächtigen befinden sich polnische Staatsbürger sowie ein Italiener.",
+      "id": "merz-ablehnung-afd-arbeitsgruppe",
+      "titel": "Bundeskanzler Merz lehnt Bund-Länder-Arbeitsgruppe zu AfD ab",
+      "zusammenfassung": "Bundeskanzler Friedrich Merz hat eine vom Bundesrat geforderte Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens abgelehnt. Dies stößt auf scharfe Kritik aus mehreren Parteien.",
       "thema": "Politik",
       "stimmung": "belastend",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html"
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-bund-laender-100.html"
     },
     {
-      "id": "pflegeheim-kosten-anstieg",
-      "titel": "Eigenanteile für Pflegeheimbewohner deutlich gestiegen",
-      "zusammenfassung": "Die finanziellen Zuzahlungen für Pflegeheimplätze in Deutschland haben spürbar zugenommen. Da die Pflegeversicherung nur einen Teil der Ausgaben übernimmt, steigt die Belastung für Betroffene.",
+      "id": "elternunterhalt-verfassungsgericht-urteil",
+      "titel": "Verfassungsbeschwerde zu 100.000-Euro-Grenze gescheitert",
+      "zusammenfassung": "Das Bundesverfassungsgericht hat die Klage von Kommunen gegen die Belastungen beim Elternunterhalt abgewiesen. Die gesetzliche Freigrenze von 100.000 Euro Jahresgehalt für Kinderpflegebedürftiger bleibt bestehen.",
+      "thema": "Politik",
+      "stimmung": "neutral",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/bundesverfassungsgericht-elternunterhalt-100.html"
+    },
+    {
+      "id": "us-exportkontrollen-halbleiter-europa",
+      "titel": "Neue US-Exportkontrollen für Computerchips treffen europäische Firmen",
+      "zusammenfassung": "Die verschärften US-Exportkontrollen für Halbleiterprodukte und Computerchips wirken sich auch auf Unternehmen in Europa aus. Insbesondere Anlagenbauer und Zulieferer müssen mit Geschäftseinbußen rechnen.",
       "thema": "Wirtschaft",
       "stimmung": "belastend",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/pflegeheim-kosten-anstieg-100.html"
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/us-exportkontrollen-asml-zeiss-100.html"
     },
     {
-      "id": "vw-warnstreiks-ig-metall",
-      "titel": "IG Metall plant Warnstreiks bei Volkswagen zum Jahresbeginn",
-      "zusammenfassung": "Im Tarifkonflikt mit Volkswagen kündigt die IG Metall Arbeitsniederlegungen für Anfang des kommenden Jahres an. Grund sind verhärtete Fronten bei Gehaltsforderungen und Sparplänen.",
-      "thema": "Wirtschaft",
-      "stimmung": "neutral",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/ig-metall-macht-weg-fuer-warnstreiks-frei-100.html"
-    },
-    {
-      "id": "ezb-bargeld-cyberangriffe",
-      "titel": "EZB-Bankenaufsicht rät zu Bargeldreserven für Notfälle",
-      "zusammenfassung": "Angesichts zunehmender Cyberangriffe auf Finanzinstitute empfiehlt die Bankenaufsicht der Europäischen Zentralbank das Bereithalten von Bargeld im Haushalt. Damit sollen eventuelle Ausfälle elektronischer Zahlungssysteme überbrückt werden.",
+      "id": "govee-schwachstellen-nutzerkonten",
+      "titel": "Schwachstellen bei Govee erlaubten Kontoübernahmen",
+      "zusammenfassung": "Sicherheitsforscher haben gravierende Schwachstellen beim Anbieter Govee aufgedeckt, die potenziell die Übernahme von Millionen Nutzerkonten ermöglicht hätten. Der Hersteller wurde informiert.",
       "thema": "Technik",
-      "stimmung": "neutral",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/bargeld-cyberangriffe-banken-100.html"
-    },
-    {
-      "id": "nvidia-hugging-face-uebernahme",
-      "titel": "EU-Kommission prüft geplante Übernahme von Hugging Face durch Nvidia",
-      "zusammenfassung": "Die europäische Wettbewerbsbehörde untersucht die geplante Milliardenübernahme der KI-Plattform Hugging Face durch den Chipkonzern Nvidia. Es wird geprüft, ob die Übernahme Auswirkungen auf den freien Wettbewerb hat.",
-      "thema": "Technik",
-      "stimmung": "neutral",
+      "stimmung": "belastend",
       "quelle": "Heise Tech",
-      "url": "https://www.heise.de/news/Wettbewerb-EU-Kommission-prueft-Nvidias-Milliardenuebernahme-von-Hugging-Face-11568524.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+      "url": "https://www.heise.de/news/Govee-Schwachstellen-erlaubten-Uebernahme-von-14-8-Millionen-Nutzerkonten-11569273.html"
+    },
+    {
+      "id": "linux-kernel-7-4-veroeffentlicht",
+      "titel": "Linux-Kernel 7.4 offiziell erschienen",
+      "zusammenfassung": "Entwickler haben die neue Version 7.4 des Linux-Kernels veröffentlicht. Das Update bringt zahlreiche Treiber-Aktualisierungen und Leistungsverbesserungen mit sich.",
+      "thema": "Technik",
+      "stimmung": "gut",
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/Linux-Kernel-7-4-erschienen-11567640.html"
+    },
+    {
+      "id": "mers-faelle-china-beobachtung",
+      "titel": "Drei MERS-Infektionen in China gemeldet",
+      "zusammenfassung": "In China haben sich drei Menschen mit dem Coronaviruserreger MERS angesteckt. Die Weltgesundheitsorganisation und Behörden beobachten die Situation, während die genaue Infektionsquelle noch unklar ist.",
+      "thema": "Wissen & Alltag",
+      "stimmung": "neutral",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/wissen/gesundheit/mers-coronavirus-in-china-100.html"
+    },
+    {
+      "id": "wohnraum-studie-singles-großstaedte",
+      "titel": "Studie: Kaum noch bezahlbarer Wohnraum für Singles in Großstädten",
+      "zusammenfassung": "Wohnungsmarktforscher weisen in einer neuen Studie darauf hin, dass bezahlbarer Wohnraum für Einpersonenhaushalte in deutschen Großstädten weiter knapp bleibt. Die Mietbelastung insgesamt zeigt sich stabil.",
+      "thema": "Wissen & Alltag",
+      "stimmung": "belastend",
+      "quelle": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/studie-kaum-noch-bezahlbarer-wohnraum-fuer-singles-in-grossstaedten-100.html"
     }
   ],
-  "generiert_am": "2026-12-21T22:47:11.371608+00:00"
+  "generiert_am": "2026-12-22T21:09:24.019712+00:00"
 }
