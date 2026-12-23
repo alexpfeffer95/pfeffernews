@@ -1,97 +1,223 @@
 {
-  "datum": "22.12.2026",
-  "ausgabe": "Abend-Ausgabe",
+  "datum": "23.12.2026",
+  "ausgabe": "Morgen-Ausgabe",
   "meldungen": [
     {
-      "id": "flughafen-hahn-bilanz-2026",
-      "titel": "Flughafen Hahn schreibt weniger Verluste",
-      "zusammenfassung": "Der Flughafen Hahn hat im vergangenen Geschäftsjahr schwarze Zahlen zwar noch nicht erreicht, verzeichnet aber einen Rückgang seiner Verluste. Das teilte das Unternehmen mit.",
+      "id": "hund-jagdweg-rockenhausen",
+      "titel": "Hund musste nach Jagd bei Rockenhausen eingeschläfert werden",
+      "zusammenfassung": "Ein Hund hat sich bei einer Jagd im Raum Rockenhausen mit einem Virus infiziert und musste eingeschläfert werden. Die Behörden raten Hundehaltern zu erhöhter Wachsamkeit.",
+      "thema": "Regional",
+      "stimmung": "belastend",
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNank4ZWRibTdacmkwaHN4QmVDQ0RjM0pKeVBURGJURWZQR21yVUlNT1Btd2tBeU1uVjdlUnhqeTRwOUZVT24zWUM4OU0xQXl3d3U3MlFVOGJVd3VSVXZ0WmhPQlc3SHFrQW4xMWhMRDJscFZCX09ZbTAyOXVDWEpQdXpaZFNkVTlhSnlwVzJvbmY3MW9wZ1lNR3Y0YT"
+    },
+    {
+      "id": "schweinepest-pfalz",
+      "titel": "Weitere Fälle der Afrikanischen Schweinepest in der Südpfalz",
+      "zusammenfassung": "In der Südpfalz wurden zahlreiche neue Fälle der Afrikanischen Schweinepest nachgewiesen. Das Weihnachtsgeschäft mit Wildfleisch läuft trotz der Restriktionen vorerst weiter.",
+      "thema": "Regional",
+      "stimmung": "belastend",
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNY0l6c21hRzJSRVh4bVhnNUh0NVh3SENXOFVoaHVhSjg3NTdfOFNrb2ZQR1dNZU1pRFJSbVVIa01aV3BTZ0ZqaFlkYm45LTd3elRPdzVBdDlIUV84VFJYV21KOWhDNEVPZG1mQXBqd2xOOF9jMUIzTy1LSVgtbUVnS0l0a2NLX3liamg1NGNSQlcwQjY5MWx2MThDT1"
+    },
+    {
+      "id": "cannabisplantage-ulmet",
+      "titel": "Polizei entdeckt Cannabisplantage in Ulmet",
+      "zusammenfassung": "Bei einem Einsatz in Ulmet hat die Polizei eine professionelle Cannabisplantage mit mehr als 1.000 Pflanzen ausgehoben. Die Ermittlungen zu den Hintermännern dauern an.",
       "thema": "Regional",
       "stimmung": "neutral",
       "quelle": "SWR Aktuell RLP",
-      "url": "https://www.swr.de/swraktuell/rheinland-pfalz/hunsrueck/flughafen-hahn-bilanz-verluste-gesunken-100.html"
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQmVlaHhBZGxtTWtKM0kzSXhWa1lQVmZnUUhhSlg1YzZVcWlPUGJZU3luZVNKX1kzQXRNb1hJaVlUXzJqR2gxdXgxQk1UdFF6WEJfNFRwemNGdnJKVFZzQ2gwWXFZSGZZX1FrSWJIX2x6SDgwc3FnYlVuZzR2RW9zc0VLZ1NOQ2ttWVdzcldReUMxZ1RkNU0tcV9QdV"
     },
     {
-      "id": "tierseuche-mosel-jagdhunde",
-      "titel": "Treibjagd an der Mosel: Jagdhunde mit tödlichem Virus infiziert",
-      "zusammenfassung": "Bei einer Treibjagd an der Mosel haben sich mehrere Jagdhunde mit einem tödlichen Virus infiziert und mussten eingeschläfert werden. Behörden mahnen zur Vorsicht bei Jagdaktivitäten.",
+      "id": "anlagebetruge-rlp",
+      "titel": "LKA warnt vor Zunahme von Online-Anlagebetrug",
+      "zusammenfassung": "Das Landeskriminalamt Rheinland-Pfalz verzeichnet vermehrt Fälle von betrügerischen Geldanlagen im Internet. Hunderte Bürger wurden bereits um Ersparnisse gebracht.",
       "thema": "Regional",
       "stimmung": "belastend",
-      "quelle": "Volksfreund",
-      "url": "https://www.volksfreund.de/region/mosel-saar-trier/gefaehrliche-tierseuche-sechs-jagdhunde-bei-treibjagd-an-der-mosel-mit-toedlichem-virus-infiziert_aid-1000000"
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVowVTg1U3h1dVhWOFNyRUp6bzg5Um9TNHY2dlF1YnVsZnNOQ1NMZUxsNllLTjUwbHUwbUpsaW5VZmJYa3Z6ZUp2czZweUxocHBlUFpjekdCS2tLYmJMRGJ4Z1E4aUFrRnFBVXNramp0eTRWUE40RWdhd1JjUm5jWk1ERVpqTTlCNzM0TG9zTEFFTmRnaWozZWdTLW"
     },
     {
-      "id": "weihnachtscircus-trier-jubilaeum",
-      "titel": "Roboter-Tiere in der Manege: Weihnachtscircus Trier feiert Jubiläum",
-      "zusammenfassung": "Der Weihnachtscircus in Trier begeht sein Jubiläum in diesem Jahr mit einer Besonderheit und setzt auf den Einsatz von Roboter-Tieren in der Manege. Damit reagiert die Show auf moderne Entwicklungen.",
+      "id": "einzelhandel-weihnachten-rlp",
+      "titel": "Rheinland-pfälzischer Einzelhandel zieht Weihnachtsbilanz",
+      "zusammenfassung": "Die Händler im Land blicken unterschiedlich auf das diesjährige Weihnachtsgeschäft. Während der Online-Handel zulegt, schätzt ein Teil der Geschäfte vor Ort die Frequenz als stabil ein.",
       "thema": "Regional",
+      "stimmung": "neutral",
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaHQ5UXQ4eGdaUlI0OEVEVC13SHd4WWxjajJaVVphdms1OTRKa2RkWDMzNDZ4ZFZTQzgyQjB6UjI5ajRxNThEYUltUUdiMnNxUXVxWDBEVHB6YlNsOFpoUl9NUmZmS2MtSFBSVnN0Zlg3UHRkd050TENmckM2ZUlEYW43VTBBU3p3bTlCT0oxNC14ZkdMX21MdUxIYU"
+    },
+    {
+      "id": "mainz-feuerwerk-kampagne",
+      "titel": "Mainz startet Informationskampagne gegen Silvester-Feuerwerk",
+      "zusammenfassung": "Mit einer neuen Kampagne macht die Stadt Mainz auf die Gefahren von unsachgemäßem Silvesterfeuerwerk aufmerksam. Im Fokus stehen dabei vor allem gesundheitliche Risiken.",
+      "thema": "Regional",
+      "stimmung": "neutral",
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRUNUT0xhaHJUMVFKdUlwMlVSMWdQVUxyYy1LVkdaUVQ1c3FuUTgzMERxR1ZBTDh6MmRzVlZmUkQ4bkZ5dWgyR2k2MHdzSzNGdy1MQUo4UTJ6RHA4SGZ3SkplRDdCLVJuUGlnREQxbzhXY1ZrcU5rVmR4RC1mR0k0ejFGOUxOUzZ1Ync4d1RTOUNpRkllS2EyUTBqMW"
+    },
+    {
+      "id": "weihnachten-gefaengnisse-pfalz",
+      "titel": "Weihnachten hinter Gittern in den Justizvollzugsanstalten",
+      "zusammenfassung": "Auch in den Gefängnissen in der Pfalz läuft das Leben über die Feiertage nach einem speziellen Programm. Seelsorge und Sportangebote sollen für einen geregelten Ablauf sorgen.",
+      "thema": "Regional",
+      "stimmung": "neutral",
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORFh6WUFESXYwdjZPZUFrSzJ2YlE1QWhqSDBSclFxSVhSQnF6RlNraGh5M0hzeTJSbjJya0xDWDB0Vzg5bHpwTGx3YnpaeVgxOUVDZkNPYlZoV3c3R1RTVDJrRG1zRjZtblF0RGI2aWpJU0dFc2c3bnMxMWp4SkdUOU1MT2lvaVBsZmM2WDBnQjVQVTRyZmg4TlhkcV"
+    },
+    {
+      "id": "grenzkontrollen-januar",
+      "titel": "Änderungen bei Grenzkontrollen ab Januar angekündigt",
+      "zusammenfassung": "Ab dem kommenden Monat soll es an bestimmten Grenzübergängen zu angepassten Kontrollprozessen kommen, um Wartezeiten für Reisende und Pendler zu verkürzen.",
+      "thema": "Regional",
+      "stimmung": "neutral",
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa0ptLWVHaEN6eEJDcEdhMUd6RGY1ZVJyb1hnUUlZNVBvb05CYWtLTEVIQy1SWVVxWVAzMENKRnJFZGZSb1BOM3V6N3AxZXpYY3RYaUt4dE16WGxlbjhLajBPcVJrZm9ZWkVYVTFLR0RrSUI3T1d2VTdYSFk4c1htUlBaRjRzOENoeXpwRVROOWlmOHVzNXNicmRHMmw"
+    },
+    {
+      "id": "merz-ablehnung-afd-gremium",
+      "titel": "Kanzler Merz erteilt Absage an Bund-Länder-Arbeitsgruppe zu AfD-Verbotsverfahren",
+      "zusammenfassung": "Bundeskanzler Friedrich Merz lehnt die Einrichtung einer gemeinsamen Bund-Länder-Arbeitsgruppe zur Prüfung eines möglichen AfD-Verbotsverfahrens ab. In der Politik sorgt diese Haltung für Diskussionen.",
+      "thema": "Politik",
+      "stimmung": "neutral",
+      "quelle": "Deutschlandfunk",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdXVPaVhCOEtJcl9VemdweXFfWDZjRkJLeFNuTmdUZjdiN3FLWko5ZldfU0FtSHhCcDl3WXlWWG82dWdaa1IxS2VPcWxXOElDaFVQT0lOUFJ1VlpVc19McmF3XzVPcjZ0eGRLZkFkOGRvR190a2NNVjVCZkhGNVVPeDZIU0ZyS2kxR2o5NF9lOEljaU1QbTFWczVwRH"
+    },
+    {
+      "id": "elternunterhalt-verfassungsbeschwerde",
+      "titel": "Verfassungsbeschwerde zu 100.000-Euro-Grenze beim Elternunterhalt gescheitert",
+      "zusammenfassung": "Das Bundesverfassungsgericht hat eine Beschwerde gegen die Einkommensgrenze beim Elternunterhalt abgewiesen. Damit bleibt die Regelung bestehen, dass Kinder erst ab einem Jahreseinkommen von 100.000 Euro für pflegebedürftige Eltern aufkommen müssen.",
+      "thema": "Politik",
+      "stimmung": "neutral",
+      "quelle": "Deutschlandfunk",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaEdTZFZvNGRyUUhHRmhKQllDdFg1SVNhX2VjcjI3MWhSRFFJNV9aU2VMdjczWlVFYld5RUZhZWpBVTNXYTI4RG9MZFZJSmt2OElTdWVZaGItMjk0cE56UnBfWlg3OG5oc003cTJOV1dIUi12S01qeV9EVmg5bHlfM09lU1lBTEZpcUFzdTBISmstSC1vcmVlai1qWH"
+    },
+    {
+      "id": "aktivrente-beschaeftigung",
+      "zusammenfassung": "Die Einführung der sogenannten Aktivrente hat zu zehntausenden neuen Beschäftigungsverhältnissen bei Rentnern geführt. Das Modell soll älteren Menschen den Verbleib im Arbeitsmarkt erleichtern.",
+      "titel": "Aktivrente führt zu zehntausenden neuen Arbeitsverhältnissen",
+      "thema": "Politik",
       "stimmung": "gut",
-      "quelle": "SWR Aktuell RLP",
-      "url": "https://www.swr.de/swraktuell/rheinland-pfalz/trier/weihnachtscircus-trier-roboter-tiere-jubilaeum-100.html"
+      "quelle": "Deutschlandfunk",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaXZfTzJBbHRXUEdkWncwcU1YMFhRSjRRR19aRXJuRVJaekQ2NkVHb1o3aGhmRE5aSTRrUEh1REdXYU1zOEwyT0NZSW0yWldvaHRMRERXcFZhbjVnRXZJaGJpa1JZbmluZUlnTUlsSjRRRzlEYnFBcXBBODA4TjE2S243X2F6dDJCc0FobUpBakdZa2xRUXRHOEdtMl"
     },
     {
-      "id": "merz-ablehnung-afd-arbeitsgruppe",
-      "titel": "Bundeskanzler Merz lehnt Bund-Länder-Arbeitsgruppe zu AfD ab",
-      "zusammenfassung": "Bundeskanzler Friedrich Merz hat eine vom Bundesrat geforderte Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens abgelehnt. Dies stößt auf scharfe Kritik aus mehreren Parteien.",
-      "thema": "Politik",
-      "stimmung": "belastend",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-bund-laender-100.html"
-    },
-    {
-      "id": "elternunterhalt-verfassungsgericht-urteil",
-      "titel": "Verfassungsbeschwerde zu 100.000-Euro-Grenze gescheitert",
-      "zusammenfassung": "Das Bundesverfassungsgericht hat die Klage von Kommunen gegen die Belastungen beim Elternunterhalt abgewiesen. Die gesetzliche Freigrenze von 100.000 Euro Jahresgehalt für Kinderpflegebedürftiger bleibt bestehen.",
+      "id": "serbien-studenten-premier",
+      "titel": "Serbische Studentenbewegung nominiert früheren Notenbankchef als Premier",
+      "zusammenfassung": "Vertreter der studentischen Protestbewegung in Serbien haben den ehemaligen Notenbankchef Dejan Soskic als künftigen Ministerpräsidenten vorgeschlagen. Er soll sich für Rechtsstaatlichkeit einsetzen.",
       "thema": "Politik",
       "stimmung": "neutral",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/bundesverfassungsgericht-elternunterhalt-100.html"
+      "url": "https://www.tagesschau.de/ausland/europa/soskic-neuer-premier-in-serbien-100.html"
     },
     {
-      "id": "us-exportkontrollen-halbleiter-europa",
-      "titel": "Neue US-Exportkontrollen für Computerchips treffen europäische Firmen",
-      "zusammenfassung": "Die verschärften US-Exportkontrollen für Halbleiterprodukte und Computerchips wirken sich auch auf Unternehmen in Europa aus. Insbesondere Anlagenbauer und Zulieferer müssen mit Geschäftseinbußen rechnen.",
+      "id": "immobilienpreise-drittes-quartal",
+      "titel": "Statistisches Bundesamt: Wohnimmobilien verbilligen sich leicht",
+      "zusammenfassung": "Im dritten Quartal sind die Preise für Häuser und Wohnungen im Vergleich zum Vorjahr leicht gesunken. Während Metropolen Rückgänge verzeichnen, steigen die Preise im ländlichen Raum teilweise an.",
+      "thema": "Wirtschaft",
+      "stimmung": "neutral",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/immobilienpreise-deutschland-statistisches-bundesamt-100.html"
+    },
+    {
+      "id": "commerzbank-vorstand-angebot",
+      "titel": "Commerzbank-Vorstand bietet Rückzug bei Unicredit-Übernahme an",
+      "zusammenfassung": "Angesichts möglicher Pläne einer Übernahme durch die italienische Unicredit haben Commerzbank-Chefin Orlopp und drei Vorstandskollegen ihren Rückzug angeboten.",
       "thema": "Wirtschaft",
       "stimmung": "belastend",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/us-exportkontrollen-asml-zeiss-100.html"
+      "quelle": "Deutschlandfunk",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUUQybzdNOW1QeFRUWHBJTWFSNkh0QWVaLXZXSWZxYlJKdDNndEh4elhpVzc3a1lBbTRnRHhsYnYwdnFsN1U1bGNnX252S1JMcGROc2dKbEppZ3JIRG1rRWZMWXFKQTlhdGJiZnQzYWs4VWpNaVBuYWtJR3RtRzFrNG5hUXBjcVZ5Sno1TFZteENyVkhmSXdXLUNrUD"
     },
     {
-      "id": "govee-schwachstellen-nutzerkonten",
-      "titel": "Schwachstellen bei Govee erlaubten Kontoübernahmen",
-      "zusammenfassung": "Sicherheitsforscher haben gravierende Schwachstellen beim Anbieter Govee aufgedeckt, die potenziell die Übernahme von Millionen Nutzerkonten ermöglicht hätten. Der Hersteller wurde informiert.",
+      "id": "dax-weihnachtsrally",
+      "titel": "Deutscher Aktienindex setzt Aufwärtstrend fort",
+      "zusammenfassung": "Die Weihnachtsrally an den Börsen hält an, der DAX steuert auf mehrere Gewinntage in Folge zu. Marktbeobachter warten nun auf neue Konjunkturdaten aus den USA.",
+      "thema": "Wirtschaft",
+      "stimmung": "gut",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-weihnachtsrally-100.html"
+    },
+    {
+      "id": "spendenbereitschaft-hilfswerke",
+      "titel": "Hilfsorganisationen verzeichnen anhaltend hohe Spendenbereitschaft",
+      "zusammenfassung": "Große deutsche Hilfsorganisationen blicken auf ein stabiles Spendenjahr zurück. Die Hilfsbereitschaft der Bevölkerung sei trotz wirtschaftlicher Herausforderungen bemerkenswert hoch geblieben.",
+      "thema": "Wirtschaft",
+      "stimmung": "gut",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/spendenbereitschaft-deutschland-100.html"
+    },
+    {
+      "id": "tesla-fahrassistenz-zulassung",
+      "titel": "Tesla erhält Zulassung für Fahrassistenzsystem in Deutschland",
+      "zusammenfassung": "Der E-Auto-Hersteller Tesla darf sein Fahrassistenzsystem TAD nun auch auf deutschen Straßen einsetzen. Das System gilt als ein weiterer Schritt in Richtung automatisiertes Fahren.",
+      "thema": "Technik",
+      "stimmung": "neutral",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/technologie/tesla-vorstufe-autonomes-fahren-assistenzsystem-100.html"
+    },
+    {
+      "id": "starface-schwachstelle-warnung",
+      "titel": "Sicherheitswarnung: Aktuelle Angriffe auf Starface-Telefonanlagen",
+      "zusammenfassung": "Sicherheitsbehörden und IT-Experten warnen vor akuten Angriffen auf Starface-Telefonanlagen. Nutzer und Administratoren werden aufgefordert, genannte Sicherheitsupdates umgehend einzuspielen.",
       "thema": "Technik",
       "stimmung": "belastend",
       "quelle": "Heise Tech",
-      "url": "https://www.heise.de/news/Govee-Schwachstellen-erlaubten-Uebernahme-von-14-8-Millionen-Nutzerkonten-11569273.html"
+      "url": "https://www.heise.de/news/Jetzt-handeln-Angriffe-auf-Starface-Telefonanlagen-11570389.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
     },
     {
-      "id": "linux-kernel-7-4-veroeffentlicht",
-      "titel": "Linux-Kernel 7.4 offiziell erschienen",
-      "zusammenfassung": "Entwickler haben die neue Version 7.4 des Linux-Kernels veröffentlicht. Das Update bringt zahlreiche Treiber-Aktualisierungen und Leistungsverbesserungen mit sich.",
+      "id": "govee-datenleck-konten",
+      "titel": "Schwachstellen bei Govee gefährdeten Millionen Nutzerkonten",
+      "zusammenfassung": "Beim Smart-Home-Anbieter Govee erlaubten Sicherheitslücken potenziell den Zugriff auf zahlreiche Nutzerkonten. Das Unternehmen hat die Probleme nach eigenen Angaben behoben.",
+      "thema": "Technik",
+      "stimmung": "belastend",
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/Govee-Schwachstellen-erlaubten-Uebernahme-von-14-8-Millionen-Nutzerkonten-11569273.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+    },
+    {
+      "id": "telekom-ki-gigafactory-bayern",
+      "titel": "Telekom plant Bau erster KI-Gigafactory in Bayern",
+      "zusammenfassung": "Die Deutsche Telekom will in Bayern ein großes Rechenzentrum errichten, das speziell auf Anwendungen im Bereich der künstlichen Intelligenz ausgerichtet ist.",
       "thema": "Technik",
       "stimmung": "gut",
       "quelle": "Heise Tech",
-      "url": "https://www.heise.de/news/Linux-Kernel-7-4-erschienen-11567640.html"
+      "url": "https://www.heise.de/news/Telekom-will-erste-KI-Gigafactory-in-Bayern-bauen-11567894.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
     },
     {
-      "id": "mers-faelle-china-beobachtung",
-      "titel": "Drei MERS-Infektionen in China gemeldet",
-      "zusammenfassung": "In China haben sich drei Menschen mit dem Coronaviruserreger MERS angesteckt. Die Weltgesundheitsorganisation und Behörden beobachten die Situation, während die genaue Infektionsquelle noch unklar ist.",
+      "id": "barber-angels-obdachlose",
+      "titel": "Initiative 'Barber Angels' bietet kostenlose Haarschnitte an",
+      "zusammenfassung": "Friseure der Gruppe 'Barber Angels' setzen sich ehrenamtlich dafür ein, wohnungslosen und bedürftigen Menschen kostenlos die Haare zu schneiden. Die Aktion soll dazu beitragen, den Selbstwert zu stärken.",
+      "thema": "Wissen & Alltag",
+      "stimmung": "gut",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/friseure-kostenlose-haarschnitte-barber-angels-100.html"
+    },
+    {
+      "id": "clint-eastwood-verstorben",
+      "titel": "Schauspieler und Regisseur Clint Eastwood mit 96 Jahren gestorben",
+      "zusammenfassung": "Der US-amerikanische Schauspieler und Oscar-Preisträger Clint Eastwood ist im Alter von 96 Jahren gestorben. Er prägte über Jahrzehnte hinweg das internationale Kino.",
       "thema": "Wissen & Alltag",
       "stimmung": "neutral",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/wissen/gesundheit/mers-coronavirus-in-china-100.html"
+      "url": "https://www.tagesschau.de/kultur/clint-eastwood-tot-102.html"
     },
     {
-      "id": "wohnraum-studie-singles-großstaedte",
-      "titel": "Studie: Kaum noch bezahlbarer Wohnraum für Singles in Großstädten",
-      "zusammenfassung": "Wohnungsmarktforscher weisen in einer neuen Studie darauf hin, dass bezahlbarer Wohnraum für Einpersonenhaushalte in deutschen Großstädten weiter knapp bleibt. Die Mietbelastung insgesamt zeigt sich stabil.",
+      "id": "verschenkekisten-alltag",
+      "titel": "Diskussion um Verschenkekisten im öffentlichen Raum",
+      "zusammenfassung": "Kisten für nicht mehr benötigte Gegenstände vor Häusern erfreuen sich mancherorts Beliebtheit, sorgen aber auch für rechtliche Fragen und Unmut über verlassenen Unrat.",
       "thema": "Wissen & Alltag",
-      "stimmung": "belastend",
-      "quelle": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/studie-kaum-noch-bezahlbarer-wohnraum-fuer-singles-in-grossstaedten-100.html"
+      "stimmung": "neutral",
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRkxvdHlJa2s0QzBGNWZWaXhldXE4ZHNSN1V3X3JGczZabW12NTYtZjZPS0Fkc3B6Q211dV9RQUFPQmtMSHVSRmJadEFORTZHZERRWDZOdlVxeW5EQ2lfc3ZWanVTZU92M3JJck5zOU11bWI5VmNiVk9pVnl1WmxYMzlrVkt5SWlXR213Um02S3h3UQ"
+    },
+    {
+      "id": "weihnachtsbraeuche-neu-rlp",
+      "titel": "Neue Bräuche und Traditionen in der Weihnachtszeit",
+      "zusammenfassung": "Neben klassischen Traditionen finden zunehmend neuere Bräuche wie die Weihnachtsgurke oder Wichteltüren Einzug in Haushalte in Rheinland-Pfalz.",
+      "thema": "Wissen & Alltag",
+      "stimmung": "gut",
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeGdVZmVGQVhoTFZyYmVXbTlkd2ppNkRxVzV4b3FPQjdrZ3ZTSUF2X2p2bGhhblVxb2dZb25rREIxUU9jSkFpb0xvTUpXMlEzZzRmX0otRHNvYmlGdGdGQk85SmV2YkZqUUFVYVFzMVZCcFc0dm1Mcm9LZ3Q1SThaVjV5Wi1wNnBoSDU5MjhXRUdxd0RzS1RsY3d3al"
     }
   ],
-  "generiert_am": "2026-12-22T21:09:24.019712+00:00"
+  "generiert_am": "2026-12-23T12:04:23.089224+00:00"
 }
