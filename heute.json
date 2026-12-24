@@ -1,88 +1,214 @@
 {
-  "datum": "23.12.2026",
-  "ausgabe": "Abend-Ausgabe",
+  "datum": "24.12.2026",
+  "ausgabe": "Morgen-Ausgabe",
   "meldungen": [
     {
-      "id": "trier-theatersanierung",
-      "titel": "Land Rheinland-Pfalz fördert Theatersanierung in Trier mit 54 Millionen Euro",
-      "zusammenfassung": "Das Land unterstützt die umfassende Sanierung des Theaters in Trier mit einer beträchtlichen Finanzspritze. Die Maßnahme soll den Spielbetrieb langfristig sichern.",
+      "id": "reg-1-cannabis-ulmet",
+      "titel": "Polizei entdeckt große Cannabis-Plantage in Ulmet",
+      "zusammenfassung": "Im rheinland-pfälzischen Ulmet hat die Polizei eine verbotene Plantage mit mehr als 1.000 Cannabis-Pflanzen ausgehoben. Es ist bereits der vierte größere Fund dieser Art im Landkreis Kusel innerhalb von zwei Monaten.",
       "thema": "Regional",
-      "stimmung": "gut",
-      "quelle": "Wochenspiegel",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX1hiVU1PV1VIMHg1OURJTXdzdDNSb3hsOFJjdFRwX1JuZEZiVHdoSmZ1TlZtNUJPay1WeFFFdlByQllNQUZBUUVIczVXWWg0ZldOandSRW50Wk5Rd1NHWWVKWmtNTGZRZ2VEZFhTSFpVMnU2Q2ZQRUFlOEFoaVhWdVJscVd6RTBpRWdNREJzTl9GWU1HR25md2NrbVI5aG8wLTl0S1hIa3dXUlpBX2Y1QjFaZ3ZNVHRON2paQnFmek5JUmVjQzVkWGRuQktFYXdQWkE?oc=5"
+      "stimmung": "belastend",
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQmVlaHhBZGxtTWtKM0kzSXhWa1lQVmZnUUhhSlg1YzZVcWlPUGJZU3luZVNKX1kzQXRNb1hJaVlUXzJqR2gxdXgxQk1UdFF6WEJfNFRwemNGdnJKVFZzQ2gwWXFZSGZZX1FrSWJIX2x6SDgwc3FnYlVuZzR2RW9zc0VLZ1NOQ2ttWVdzcldReUMxZ1RkNU0tcV9QdV"
     },
     {
-      "id": "trier-geburtsraum",
-      "titel": "Geburtshaus in Trier kann großen Geburtsraum nach Rechtsstreit wieder nutzen",
-      "zusammenfassung": "Nach einem längeren juristischen Verfahren wegen Lärmschutzklagen darf das Trierer Geburtshaus seinen größten Raum wieder freigeben. Damit entspannt sich die Kapazitätssituation für werdende Eltern spürbar.",
-      "thema": "Regional",
-      "stimmung": "gut",
-      "quelle": "SR.de",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSm9ic0QtMlI1VGQxcDdJTDhqaG96bzN0b1MtZEhMa2hvRHRXY2ZiMWJDZkRyYTlkdzRZeDR5X3V3eGx1WE1tZ3ctRVNiVGNlRmNiZ0dUaDgzYXUwcWFrT3NOYl9nZHdkc0hFek9SbjFZWGQyZFp0SUE3LTBreURQYlRmTnNUbjVUMVRFS09hTEo0Mmg5cTJWRmppQ2JqYUZFcnBEV0Rad25WUjBrdEVUbmJ3?oc=5"
-    },
-    {
-      "id": "flughafen-hahn-bilanz",
-      "titel": "Triwo halbiert das Minus am Hunsrückflughafen Hahn",
-      "zusammenfassung": "Dem aktuellen Geschäftsbericht zufolge konnte der Betreiber den Verlust am Flughafen Hahn im vergangenen Zeitraum deutlich verringern. Die wirtschaftliche Entwicklung zeigt laut Bericht positive Tendenzen.",
+      "id": "reg-2-schweinepest-pfalz",
+      "titel": "Afrikanische Schweinepest breitet sich in der Südpfalz aus",
+      "zusammenfassung": "Die Zahl der bestätigten Fälle der Afrikanischen Schweinepest in der Südpfalz ist auf 17 gestiegen. Das Weihnachtsgeschäft mit lokalem Wildfleisch läuft trotz der Restriktionen bislang weiter.",
       "thema": "Regional",
       "stimmung": "neutral",
-      "quelle": "Volksfreund",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaTFobUNXaXV5V2NVN2VyMWZwRXNWQXRUOVpCXzhyLUF5OUhzeS0tS05NcGhJYUxRVURFdTA5WUpLdzdTekxtd1c0b1BJODlLOERfNnhYeWctQWlSYXA1dVNjeWFqa2xBZWZDdHU2a1RQbUhzLXlMbU5BTWxGWi1MSW40VlEyb2ZCbnN4MHpXOWdiQzZZSEptQ1VmNG5VSUl4YXdRTThPcE5uTlI0OXpHYU1lZWdXTUtoXzItMzBrYzRaV2lRV214TEY3VFk2M3B2?oc=5"
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVDZIbDRQWVdoNnNxMHNyMlhmanphcU00cDBzdU5ZM2RyOVJ4VkJZTExlclA5TzR3SE5lalhPZUNWcS10eGRZM1BSRnhWa1lOS0dwaXZhWTd3Tjl3THRXRU45R3BOYW1yeno5Q3dqVlhMMFZSM1E3LWdJdTFPMzhGanVYVEFyTzJTcmNCbHJrc0JvUkRxZkR3UmxjLU"
     },
     {
-      "id": "frankreich-wahl",
-      "titel": "Präsidentschaftswahl in Frankreich wegen Feiertag vorverlegt",
-      "zusammenfassung": "Die zweite Runde der französischen Präsidentschaftswahl wurde vom 2. auf einen neuen Termin verschoben. Hintergrund sind Bedenken im Zusammenhang mit traditionellen Großdemonstrationen am Tag der Arbeit.",
+      "id": "reg-3-trier-theater",
+      "titel": "Land sichert Millionen für Theatersanierung in Trier zu",
+      "zusammenfassung": "Das Land Rheinland-pfalz hat eine finanzielle Förderung in Höhe von 54 Millionen Euro für die anstehende Sanierung des Theaters in Trier zugesagt. Damit soll das Gebäude grundlegend modernisiert werden.",
+      "thema": "Regional",
+      "stimmung": "gut",
+      "quelle": "Pizzicato",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSFpCZlR6MzdBYkVUcndrQk9XU2dLdFZBYmo4Z2lfWmFsQnlPNFAxbWFXUFFNMTZtTmd0Y281bWR4VERMWUEzRlBaY0JVSkZKblVHZ1FtZl9DQXpiY2lMeklXWnNpbzNoS0lBWTkyR0dydUhmaFRzVmgxbUl1ZldOQ3pyZGZoNGVCNklxS0VyVzV0eFItYU0zNkxuLV"
+    },
+    {
+      "id": "reg-4-bad-kreuznach-bauantraege",
+      "titel": "Bad Kreuznach stellt Bauanträge auf digitale Abwicklung um",
+      "zusammenfassung": "Die Stadtverwaltung Bad Kreuznach führt die digitale Einreichung von Bauanträgen ein. Damit wird der bisherige papierbasierte Prozess in diesem Bereich schrittweise abgelöst.",
+      "thema": "Regional",
+      "stimmung": "neutral",
+      "quelle": "Allgemeine Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSEh4Y2NIVGhISllIbVNYbC1pNXpuVzNJZDFiOXpnODZKaXE5b2U2SDJUR0NwbFVjdmFYQmtBSmVfTlU0QmJUbE9Cdl9id01CM1hCcEVvM1BTcDlVSDlMVlo3dmFEOWFDcG81SmUzby1JOEJVUU52V2t1Rk80U0ZaT2k4MU9BYTkxNC1Xc2IydVRmOWxqNEtTNEdran"
+    },
+    {
+      "id": "reg-5-demo-trier",
+      "titel": "Kundgebung in Trier für demokratische Werte",
+      "zusammenfassung": "In Trier haben Menschen im Rahmen einer Versammlung ein Zeichen für Demokratie und gegen Rechtsextremismus gesetzt. Die Veranstaltung verlief weitgehend friedlich.",
+      "thema": "Regional",
+      "stimmung": "neutral",
+      "quelle": "Tagesschau",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRnJIeWdzRFM4TmE1eWtUbUdGZXhxVWJ3YVQ0cmYwbHBxVm5NU3doVWRZbXlkOW9vYThQamVVTi12UUFNVGNMOElfSUlPWHdlWnVWZXRLQ1pKbEZtU09GUEhQa3M1S3Y3dDdyTno3OU1jNnV0MURLSnJCbzNobzh3NU1PTkcwVVB3YVVMZm5LVVBtT2laZ052czhjbU"
+    },
+    {
+      "id": "reg-6-busangriff-rlp",
+      "titel": "Angriff auf Busfahrer in Nieder-Olm",
+      "zusammenfassung": "Unbekannte Täter haben einen Busfahrer in Nieder-Olm während seiner Pause mit Pfefferspray attackiert. Die Kriminalpolizei hat die Ermittlungen zu den Hintergründen aufgenommen.",
+      "thema": "Regional",
+      "stimmung": "belastend",
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNazFFUFlobXF2RTg3TFUyQXZybGFhUm9rUzVwaUJtSUFmcnJKeDJYNHl6UjkydFRxc3hxTHQtTFpyS1FoUE4wMmw1RTJpYUJoTDBlcDNhdWlCYVZlQmczUlNSLUl6bl9qNENaOGtMSG54WW9lUzcyd3JKQ0ktYnNFYjRHbWFUdGF5X3plOWpTYTdSb1YtWXFPa1lUSH"
+    },
+    {
+      "id": "reg-7-grenzkontrollen-rlp",
+      "titel": "Anpassung der Grenzkontrollen im neuen Jahr angekündigt",
+      "zusammenfassung": "Ab Januar soll es an bestimmten Grenzabschnitten zu Änderungen bei Kontrollen kommen, um Wartezeiten zu verkürzen. Reisende und Pendler in der Region müssen sich auf neue Abläufe einstellen.",
+      "thema": "Regional",
+      "stimmung": "neutral",
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa0ptLWVHaEN6eEJDcEdhMUd6RGY1ZVJyb1hnUUlZNVBvb05CYWtLTEVIQy1SWVVxWVAzMENKRnJFZGZSb1BOM3V6N3AxZXpYY3RYaUt4dE16WGxlbjhLajBPcVJrZm9ZWkVYVTFLR0RrSUI3T1d2VTdYSFk4c1htUlBaRjRzOENoeXpwRVROOWlmOHVzNXNicmRHMm"
+    },
+    {
+      "id": "pol-1-afd-personalie",
+      "titel": "Kritik an Personalentscheidung von sachsen-anhaltischem Minister",
+      "zusammenfassung": "Der Deutsche Richterbund hat die Beschäftigung eines verurteilten Straftäters als Büroleiter durch Sachsens-Anhalts Justizminister Brämer (AfD) kritisiert. Der Vorgang sorgt landesweit für politische Debatten.",
+      "thema": "Politik",
+      "stimmung": "belastend",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/richterbund-kritik-personalie-cassel-100.html"
+    },
+    {
+      "id": "pol-2-merz-arbeitsgruppe",
+      "titel": "Bundeskanzler Merz lehnt Bund-Länder-Gremium zu AfD ab",
+      "zusammenfassung": "Bundeskanzler Friedrich Merz hat eine von mehreren Ländern geforderte Arbeitsgruppe zur Prüfung eines möglichen AfD-Verbotsverfahrens abgelehnt. In der Frage eines Umgangs mit der Partei gibt es weiterhin Uneinigkeit.",
+      "thema": "Politik",
+      "stimmung": "neutral",
+      "quelle": "Deutschlandfunk",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdXVPaVhCOEtJcl9VemdweXFfWDZjRkJLeFNuTmdUZjdiN3FLWko5ZldfU0FtSHhCcDl3WXlWWG82dWdaa1IxS2VPcWxXOElDaFVQT0lOUFJ1VlpVc19McmF3XzVPcjZ0eGRLZkFkOGRvR190a2NNVjVCZkhGNVVPeDZIU0ZyS2kxR2o5NF9lOEljaU1QbTFWczVwRH"
+    },
+    {
+      "id": "pol-3-ukraine-waffenruhe",
+      "titel": "EU-Staatschefs fordern längere Waffenruhe in der Ukraine",
+      "zusammenfassung": "Mehrere europäische Regierungschefs haben sich für eine Verlängerung der geltenden Feuerpause in der Ukraine ausgesprochen. Die bisherige zweitägige Vereinbarung sei nach Ansicht von Kanzler Merz und anderen Politikern zu kurz.",
       "thema": "Politik",
       "stimmung": "neutral",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaftswahl-106.html"
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html"
     },
     {
-      "id": "oelpreise-entspannung",
-      "titel": "Leichter Rückgang der Ölpreise sorgt für Entspannung an Tankstellen",
-      "zusammenfassung": "Nach mehreren Tagen mit steigenden Notierungen auf dem Weltmarkt geben die Ölpreise wieder leicht nach. Autofahrer können sich kurz vor den Feiertagen über etwas günstigere Kraftstoffpreise freuen.",
-      "thema": "Wirtschaft",
+      "id": "pol-4-steinmeier-weihnachten",
+      "titel": "Bundespräsident ruft in Ansprache zu Dankbarkeit auf",
+      "zusammenfassung": "In seiner Weihnachtsansprache hat Bundespräsident Frank-Walter Steinmeier die Bedeutung von Dankbarkeit hervorgehoben. Er würdigte den Einsatz von Bürgerinnen und Bürgern für das Gemeinwesen.",
+      "thema": "Politik",
       "stimmung": "gut",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/oelpreise-entspannung-tanken-guenstiger-100.html"
+      "url": "https://www.tagesschau.de/inland/innenpolitik/steinmeier-weihnachtsansprache-126.html"
     },
     {
-      "id": "immobilien-preise",
-      "titel": "Statistisches Bundesamt: Leichter Rückgang bei Wohnimmobilienpreisen",
-      "zusammenfassung": "Häuser und Wohnungen haben sich im dritten Quartal im Vorjahresvergleich leicht verbilligt. Vor allem in den großen Metropolen sanken die Preise, während ländliche Regionen teilweise Zuwächse verzeichneten.",
+      "id": "wirt-1-spritpreise",
+      "titel": "Wirtschaftsweise Schnitzer rechnet mit höheren Spritpreisen",
+      "zusammenfassung": "Mit dem Auslaufen des bisherigen Preisdeckels erwartet die Sachverständige Veronika Schnitzer im kommenden Jahr einen kräftigen Anstieg der Kraftstoffpreise. Die Wirksamkeit der Nachfolgeregelung wird bezweifelt.",
+      "thema": "Wirtschaft",
+      "stimmung": "belastend",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/wirtschaftsweise-schnitzer-spritpreise-100.html"
+    },
+    {
+      "id": "wirt-2-netzkosten",
+      "titel": "Neuregelung bei Netzkosten für Stromerzeuger ab 2029",
+      "zusammenfassung": "Die Bundesnetzagentur hat beschlossen, Betreiber von Solaranlagen und andere Stromerzeuger ab dem Jahr 2029 an den Netzkosten zu beteiligen. Damit soll die Finanzierung der Netzinfrastruktur angepasst werden.",
+      "thema": "Wirtschaft",
+      "stimmung": "neutral",
+      "quelle": "Deutschlandfunk",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVFlyWVduYkl2Nk1jZEtBcjdGNGF4TnFxMXdROWtCUGJNYXJfcVExQldEZmNxNTU4SnVUZ25OZGx4MV9xYktHNldmTHE5LUw3M2dxblZ3RG9ZcnlzaTlWMjE2eGUzbHlMU2VOdm1QSU5RLXo4RGN5a2pCV1l4QkRFUzlHTHd5bTJYQmZDQzBXOWl6OWJham1Fa1ZDOG"
+    },
+    {
+      "id": "wirt-3-usa-china-zölle",
+      "titel": "USA und China verlängern Pause im Handelsstreit",
+      "zusammenfassung": "Die Vereinigten Staaten und China haben die Aussetzung gegenseitiger Strafzölle verlängert. Der sogenannte Handelsfrieden soll demnach bis zum 10. Juli des kommenden Jahres halten.",
       "thema": "Wirtschaft",
       "stimmung": "neutral",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/immobilienpreise-deutschland-statistisches-bundesamt-100.html"
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html"
     },
     {
-      "id": "rki-infektionen",
-      "titel": "Robert Koch-Institut meldet Zunahme von Grippe- und Corona-Fällen",
-      "zusammenfassung": "Mit dem kühlen und nassen Wetter steigt in Deutschland traditionell die Zahl der Atemwegsinfektionen. Das RKI stuft das aktuelle Infektionsgeschehen als für die Jahreszeit üblich ein.",
-      "thema": "Wissen & Alltag",
+      "id": "wirt-4-elternunterhalt",
+      "titel": "Verfassungsgericht bestätigt Freigrenze beim Elternunterhalt",
+      "zusammenfassung": "Das Bundesverfassungsgericht hat die bestehende Einkommensgrenze von 100.000 Euro beim Elternunterhalt bestätigt. Eine entsprechende Verfassungsbeschwerde blieb ohne Erfolg.",
+      "thema": "Wirtschaft",
+      "stimmung": "neutral",
+      "quelle": "Deutschlandfunk",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcmFULV9sTUZXMnNmdmNGMTBlYkZDLU9HV091OE1rakNSYnpzVUM0U3lGWm1WeW45WTY1V0xmeU1RWWRHSEdqTVlHQkZLeDJVcmwwS1ZYU0FCVndYN2RWWXRXNmozYkRJTE1TV3ZYRWNpRmFhaUx0SjQ4QUNBS0JWaVBKR2FiLXVrUGRYMFNGcXpHWUNDaEFqZFZUbE"
+    },
+    {
+      "id": "tech-1-govee-lücke",
+      "zusammenfassung": "Sicherheitsforscher haben Schwachstellen bei dem Smart-Home-Anbieter Govee aufgedeckt, die potenziell den Zugriff auf Millionen Nutzerkonten erlaubten. Das Unternehmen hat entsprechende Korrekturen angekündigt.",
+      "titel": "Schwachstellen bei Smart-Home-Anbieter Govee entdeckt",
+      "thema": "Technik",
       "stimmung": "belastend",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/rki-grippe-corona-100.html"
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/Govee-Schwachstellen-erlaubten-Uebernahme-von-14-8-Millionen-Nutzerkonten-11569273.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
     },
     {
-      "id": "einsamkeit-feiertage",
-      "titel": "Studien und Verbände machen auf Einsamkeit zu den Feiertagen aufmerksam",
-      "zusammenfassung": "Das Weihnachtsfest wird von vielen Menschen als Zeit großer Einsamkeit wahrgenommen. Neben älteren Bürgerinnen und Bürgern sind davon zunehmend auch jüngere Altersgruppen betroffen.",
-      "thema": "Wissen & Alltag",
+      "id": "tech-2-starface-angriffe",
+      "titel": "Aktuelle Angriffe auf Starface-Telefonanlagen gemeldet",
+      "zusammenfassung": "Es wird vor gezielten Cyberangriffen auf bestimmte Starface-Telefonanlagen gewarnt. Administratoren werden aufgefordert, Sicherheitsupdates zeitnah einzuspielen.",
+      "thema": "Technik",
       "stimmung": "belastend",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/einsamkeit-weihnachten-jahresende-100.html"
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/Jetzt-handeln-Angriffe-auf-Starface-Telefonanlagen-11570389.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
     },
     {
-      "id": "wetter-weihnachten",
-      "titel": "Deutscher Wetterdienst prognostiziert windiges und graues Weihnachtswetter",
-      "zusammenfassung": "Die Aussichten für die kommenden Feiertage zeigen sich wechselhaft und von Wind geprägt. Aussichten auf Schnee gibt es in den kommenden Tagen im Wesentlichen nur in den höheren Lagen.",
+      "id": "tech-3-tesla-assistenz",
+      "titel": "Zulassung für hochautomatisiertes Fahren von Tesla",
+      "zusammenfassung": "Die Behörden haben Tesla die Installation eines neuen Fahrassistenzsystems für den Straßenverkehr genehmigt. Das System erlaubt unter bestimmten Bedingungen hochautomatisiertes Fahren.",
+      "thema": "Technik",
+      "stimmung": "neutral",
+      "quelle": "Deutschlandfunk",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMUJYVkFvSTIwdVVUZ2xlX0JscGIwWlk2SHZiZjRkMVJGQXhOY0g3YzZhRGJWb1RZVmc3WGIwaXdmRnFXX2h1VVFqU1RDT3JxeTN2SUhFaHpqbG1kdm5MT2l4TEwxbDRTaGFtQnlKS0Z0MjhXX1JJMXRhZHR1X3ExZzFIVlVuYktJaldqSG5QR0V1LVpBTm8xMXAzZk"
+    },
+    {
+      "id": "tech-4-telekom-ki",
+      "titel": "Telekom plant Bau einer KI-Gigafactory in Bayern",
+      "zusammenfassung": "Die Deutsche Telekom hat Pläne zur Errichtung einer großen Rechenzentrumsanlage für Künstliche Intelligenz in Bayern vorgestellt. Das Projekt soll die hinführende Infrastruktur für KI-Anwendungen stärken.",
+      "thema": "Technik",
+      "stimmung": "gut",
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/Telekom-will-erste-KI-Gigafactory-in-Bayern-bauen-11567894.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+    },
+    {
+      "id": "wissen-1-einsamkeit",
+      "titel": "Gemeinsame Weihnachtsmahle gegen Einsamkeit im Alter",
+      "zusammenfassung": "Verschiedene Initiativen bringen zu den Feiertagen ältere Menschen zusammen, um Isolation entgegenzuwirken. Mit gemeinsamen Mahlzeiten und Gesprächen soll ein Beitrag zur gesellschaftlichen Teilhabe geleistet werden.",
+      "thema": "Wissen & Alltag",
+      "stimmung": "gut",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/weihnachten-einsamkeit-festmahl-senioren-100.html"
+    },
+    {
+      "id": "wissen-2-kalorien",
+      "titel": "Ernährungsexperten ordnen Kalorienaufnahme an Feiertagen ein",
+      "zusammenfassung": "Die Feiertage sind traditionell von üppigem Essen geprägt. Mediziner und Ernährungsberater erklären, wie stark sich das Essverhalten kurzzeitig auf das Körpergewicht auswirkt und wie man unbeschwert durch die Tage kommt.",
       "thema": "Wissen & Alltag",
       "stimmung": "neutral",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/nass-und-grau-wetter-ueber-weihnachten-100.html"
+      "url": "https://www.tagesschau.de/wissen/weihnachtsvoellerei-gewichtszunahme-100.html"
+    },
+    {
+      "id": "wissen-3-post-pakete",
+      "titel": "Hinweise zum Fristende für Weihnachtssendungen",
+      "zusammenfassung": "Post- und Paketdienstleister verzeichnen in den Tagen vor dem Fest ein hohes Aufkommen. Mit Tipps zur korrekten Adressierung und rechtzeitigen Abgabe soll die Zustellung der letzten Sendungen reibungslos gelingen.",
+      "thema": "Wissen & Alltag",
+      "stimmung": "neutral",
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTlNaaV9IVmNaU2QtbDIzVDNhT0tKX1dfOUp0NS1SUmpmX1RYcGFwbV9tRjIxU2FPaVR5aW5WWmJaakNLYllfMnhUazBBdkpWa3VDMGtfeGtoZTB0aTRMWVBoZkNSNkdXNXg0TTUxYTY1X0d6ZjlnSnhQZzRfWXJSQ2NRanJyR1dnSjNPRU5JMDBqSGhubmN5RkVnWj"
+    },
+    {
+      "id": "wissen-4-tiere-weihnachten",
+      "titel": "Zoo Kaiserslautern an allen Feiertagen für Besucher geöffnet",
+      "zusammenfassung": "Der Zoo in Kaiserslautern bietet auch über die Weihnachtsfeiertage reguläre Öffnungszeiten an. Pfleger sorgen an den Feiertagen für die Versorgung der Tiere und bieten Rundgänge an.",
+      "thema": "Wissen & Alltag",
+      "stimmung": "gut",
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUGVnbHdZb2FFaW9uS2w2M2RGRmFVdnhPbTJCX0JhcE8tOEl2VU9JMDNNOU91c3hxcGhpajRtN3lGMEo2SG83SG9SYjBFQnFKTDYxT19KN091cUxwZnp4WGFiUWJ6Q05jdGNpWk1DQzEzMXNHTjcyNEE1Z2hqZWE1NDRaRG8ySkNfci1mMlE1Rl9EdzZJNVg1bjItUD"
     }
   ],
-  "generiert_am": "2026-12-23T20:57:52.832373+00:00"
+  "generiert_am": "2026-12-24T12:13:30.345633+00:00"
 }
