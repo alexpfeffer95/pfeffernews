@@ -1,79 +1,232 @@
 {
-  "datum": "24.12.2026",
-  "ausgabe": "Abend-Ausgabe",
+  "datum": "25.12.2026",
+  "ausgabe": "Morgen-Ausgabe",
   "meldungen": [
     {
-      "id": "gladiators-trier-trepca",
-      "titel": "Gladiators Trier unterliegen im FIBA Europe Cup gegen KB Trepca",
-      "zusammenfassung": "Die Gladiators Trier haben ihr letztes Vorrundenspiel im FIBA Europe Cup im Kosovo mit einem dezimierten Kader verloren. Finanzielle Verluste entstehen dem Verein durch die Europapokal-Teilnahme jedoch nicht.",
-      "thema": "Regional",
-      "stimmung": "neutral",
-      "quelle": "SWR Aktuell RLP",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQT3pwWHF6VnFlWjBubFhSempVcVJMLWxTeVo1d0Yya2hXQnNYbEtxMTdvMGZCbkZTUmVXU0pvYWFWQnFXRzJIMk1TZkY4cVVLSjVJbHVveWVUWUpKcDVlWEJjdkhjUm5xM3B6ZTZlYWpBb1dYS3NUWUxuYmRjZjlsYTBMclRHdDdCUkdFdE9uOF90ZE5LRk4zeE0xNDZkMklIZ0JSNzFuUEdtU1otM2VUZlJPQ0dBb2hFZFowdW5vdHVvampfOVhFakVTNzVkS2xuT3k1Z3FLdEo0VlNVVU9BT1hvYWdnWHZZdS1HUA?oc=5"
-    },
-    {
-      "id": "rettung-nahe-weihnachten",
-      "titel": "Vier Schutzengel retten Mann aus der Nahe",
-      "zusammenfassung": "An Heiligabend ist es im Kreis Bad Kreuznach zu einem dramatischen Rettungseinsatz gekommen. Vier Personen konnten einen Mann rechtzeitig aus der Nahe bergen und Schlimmeres verhindern.",
+      "id": "rettung-nahe-bad-kreuznach",
+      "titel": "Vier Männer retten 67-Jährigen aus der Nahe",
+      "zusammenfassung": "An Heiligabend haben vier Männer in Bad Kreuznach einen 67-Jährigen aus der Nahe gerettet. Die Polizei bezeichnete die Ersthelfer als Schutzengel.",
       "thema": "Regional",
       "stimmung": "gut",
       "quelle": "SWR Aktuell RLP",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSTdnMFdpOThvZk91VUlWTW5zUjliQnJ3Vlo5NzJEMFNNQ2NBY3ZXZFdKTGJzVGFRNC1kc3RQRUEtdjhsZzl5U0ROaHhFNThkcUgtT2VBemg3SHJfN1dVTlhNZmpWNjRkMXlRU0txTVM1NjJJUE1RMjNicFdOYVdfNl9MTVdmOGJzTF9xM0E1c3BRR0liWkNrTllpcUhob2h1ckRyLTlOVW53QQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSTdnMFdpOThvZk91VUlWTW5zUjliQnJ3Vlo5NzJEMFNNQ2NBY3ZXZFdKTGJzVGFRNC1kc3RQRUEtdjhsZzl5U0ROaHhFNThkcUgtT2VBemg3SHJfN1dVTlhNZmpWNjRkMXlRU0txTVM1NjJJUE1RMjNicFdOYVdfNl9MTVdmOGJzTF9xM0E1c3BRR0liWkNrTllpcU"
     },
     {
-      "id": "phishing-volksbank-trier",
-      "titel": "Phishing-Welle im Namen der Volksbank Trier Eifel",
-      "zusammenfassung": "Kunden der Volksbank Trier Eifel eG werden derzeit mit täuschend echten E-Mails unter dem Titel „Ihre Buchungsprüfung“ konfrontiert. Verbraucherschützer raten zur Wachsamkeit und zu keinen direkten Klicks auf enthaltene Links.",
+      "id": "wunschbaum-kreuznach-hunsrueck",
+      "titel": "Online-Wunschbaum erfüllt 100 Wünsche",
+      "zusammenfassung": "Eine digitale Wunschbaum-Aktion in Bad Kreuznach und dem Rhein-Hunsrück-Kreis hat rund 100 Geschenke an Weihnachten vermittelt. Damit wurden soziale Projekte vor Ort unterstützt.",
+      "thema": "Regional",
+      "stimmung": "gut",
+      "quelle": "Antenne Bad Kreuznach",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbXpEUmtKX3NZWDJEQmtFLW5IbHJxTkpzR3FKU1g4cFJVOVFWN2xXaUVWVzVoVG53b1dPSU53c3lPa1VGeVd5WWVvM0xBMmZWVU95XzNDRXh2WDUwcmdpQ2hWNUFGUmRLUXVjSG9LRlUwRTRZYWx1UGM3N0hrSHBDVGdoSEVRMDluXy1fQTlLTThmY0FDNkp5WTQ0Tk"
+    },
+    {
+      "id": "theater-trier-sanierung",
+      "titel": "Land fördert Generalsanierung des Theaters Trier",
+      "zusammenfassung": "Das Land Rhein-Hunsrück und Rheinland-Pfalz unterstützen die anstehende Generalsanierung des Theater Trier mit Fördermitteln. Damit soll der langfristige Erhalt des Spielbetriebs gesichert werden.",
+      "thema": "Regional",
+      "stimmung": "neutral",
+      "quelle": "Musik Heute",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSU5yOFgwQ2lEbHZacVdOOFJ2a2JyNXR6S3JrU1pLV1R3Y2dRZDN1TXJZV3lZcjZmOVVIWDN3Q2VDV2s3bFFTYWVBdkxvbG9YSy1EbDFBMjQ4d3hSeHRLMlV4WVVDMnBTbk9sZWRWUGItMjZRRENjNmFCbGFwZWFkY1hQNmU"
+    },
+    {
+      "id": "einbruch-bernkastel-kues",
+      "titel": "Einbruch an Heiligabend in Bernkastel-Kues",
+      "zusammenfassung": "Unbekannte sind am Heiligabend in ein Wohngebäude in Bernkastel-Kues eingebrochen. Die Polizei hat die Ermittlungen aufgenommen und bittet um Zeugenhinweise.",
       "thema": "Regional",
       "stimmung": "belastend",
-      "quelle": "Anwalt.de",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMW85RWZJOFB0QlpTT1NlZWR3OGV0bG0zNnFYdTJDMmFvMnQxU1lUNnVWNVpfMHByUWhnTWRvLWRUa2dKOFNTSlVLYXBRcWhqNHZXZHQ0elJDejBGY3pQTE01ZGVGSGcxSmF3elhBQjFlT1FWMjlTQ0pPVnZVaXdjV2hFd3MzYjFWeEgtVkdKTGtNeU1BeTlTZHVuay1Wb1hleWV6Mk02dFJwOXNIN1JfWlZFRHZXc3BUcjdfb09NcktDMFhwenRpaFVWbEZrU0JJWDBIWFdJSnNOOVA5dTYteVgxMGdBVjFCMWxrcw?oc=5"
+      "quelle": "Antenne Bad Kreuznach",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5yVFc4dDFwbHZZYTl6UHhNM09EMkpNa2pqMXVIMVBpWVNhb3duMUFWNXVXT1JHTTZSYS02emFEeURCbXFJYmdhTXp1a25PMnU1SDh4V29PVS11UEtzekxaLXJXNjY3WGJyZzZFc1g0TzVsVTBwMzBQbkZJaThPUQ"
     },
     {
-      "id": "meta-brillen-niederlande",
-      "titel": "Gericht in Amsterdam verbietet Verkauf von Meta-Smart Glasses",
-      "zusammenfassung": "Ein niederländisches Gericht hat dem US-Konzern Meta den Verkauf von Brillen mit integrierten Kameras und Mikrofonen untersagt. Die Richter sahen darin eine unzulässige Gefährdung der Privatsphäre.",
+      "id": "schweinepest-suedpfalz",
+      "titel": "Afrikanische Schweinepest breitet sich aus",
+      "zusammenfassung": "In der Südpfalz wurden inzwischen 17 Fälle der Afrikanischen Schweinepest bestätigt. Die Behörden mahnen zur Einhaltung der Sicherheitsvorgaben.",
+      "thema": "Regional",
+      "stimmung": "belastend",
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVDZIbDRQWVdoNnNxMHNyMlhmanphcU00cDBzdU5ZM2RyOVJ4VkJZTExlclA5TzR3SE5lalhPZUNWcS10eGRZM1BSRnhWa1lOS0dwaXZhWTd3Tjl3THRXRU45R3BOYW1yeno5Q3dqVlhMMFZSM1E3LWdJdTFPMzhGanVYVEFyTzJTcmNCbHJrc0JvUkRxZkR3UmxjLU"
+    },
+    {
+      "id": "demo-trier-demokratie",
+      "titel": "Demonstration für Demokratie und gegen Rechtsextremismus",
+      "zusammenfassung": "In Trier haben Menschen im Rahmen einer Kundgebung ein Zeichen für Demokratie und Vielfalt gesetzt. Die Veranstaltung verlief nach Polizeiangaben friedlich.",
+      "thema": "Regional",
+      "stimmung": "neutral",
+      "quelle": "Tagesschau",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRnJIeWdzRFM4TmE1eWtUbUdGZXhxVWJ3YVQ0cmYwbHBxVm5NU3doVWRZbXlkOW9vYThQamVVTi12UUFNVGNMOElfSUlPWHdlWnVWZXRLQ1pKbEZtU09GUEhQa3M1S3Y3dDdyTno3OU1jNnV0MURLSnJCbzNobzh3NU1PTkcwVVB3YVVMZm5LVVBtT2laZ052czhjbU"
+    },
+    {
+      "id": "krippenspiel-hunsrueck",
+      "titel": "Krippenspiel im Hunsrück verbindet Tradition und Moderne",
+      "zusammenfassung": "Eine Kirchengemeinde im Hunsrück verbindet traditionelle Weihnachtsbräuche mit digitalen Elementen. Das Projekt soll insbesondere jüngere Generationen einbinden.",
+      "thema": "Regional",
+      "stimmung": "gut",
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdU1PRi10eDVWS2FqYWIzZl9qZUNPcUxGaTl6QnpzVE83UGhuZ0pnM3hlWUJWYzBhWVJmemFILXdHWXphYkZVU2ZzQ3haTDJQVlRzRGNyN0EtRjJuamZfSEVhY3JwZVlYN3hENkplZzZzczNQUVBoTEE0LWV5a2NheW1leE5aYm5OYVJkWTV4MjlXam1oNmtFVVYxcWw"
+    },
+    {
+      "id": "steinmeier-weihnachtsansprache",
+      "titel": "Steinmeier betont Stärke der Demokratie",
+      "zusammenfassung": "Bundespräsident Frank-Walter Steinmeier hat in seiner Weihnachtsansprache an den Wert von Dankbarkeit erinnert. Vielfalt sei demnach eine Stärke und keine Last für die Gesellschaft.",
+      "thema": "Politik",
+      "stimmung": "gut",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/steinmeier-ansprache-weihnachten-100.html"
+    },
+    {
+      "id": "schwarz-rote-bilanz",
+      "titel": "Bundesregierung zieht Reform-Bilanz für 2026",
+      "zusammenfassung": "Trotz interner Meinungsverschiedenheiten hat die Koalition im Jahr 2026 wichtige Reformen in den Bereichen Gesundheit und Pflege auf den Weg gebracht. Einige größere Vorhaben stehen jedoch noch aus.",
+      "thema": "Politik",
+      "stimmung": "neutral",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/schwarz-rot-reformen-bilanz-100.html"
+    },
+    {
+      "id": "ukraine-waffenruhe",
+      "titel": "Vereinbarte Waffenruhe weitgehend eingehalten",
+      "zusammenfassung": "Die zweitägige Waffenruhe zwischen Russland und der Ukraine wird Beobachtern zufolge größtenteils eingehalten. Beide Seiten meldeten jedoch vereinzelte Verstöße.",
+      "thema": "Politik",
+      "stimmung": "neutral",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html"
+    },
+    {
+      "id": "fisa-verlaengerung",
+      "titel": "US-Senat verlängert Überwachungsgesetz",
+      "zusammenfassung": "Der US-Senat hat die umstrittene Paragrafen-Regelung nach Section 702 des Geheimdienstgesetzes verlängert. Kritiker bemängeln mangelnden Schutz für ausländische Bürger.",
+      "thema": "Politik",
+      "stimmung": "belastend",
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/FISA-Section-702-US-Senat-verlaengert-umstrittenes-NSA-Ueberwachungsgesetz-11568668.html"
+    },
+    {
+      "id": "trump-kuba-druck",
+      "titel": "USA erhöhen diplomatischen Druck auf Kuba",
+      "zusammenfassung": "Die US-Regierung hat die Führung in Havanna vor weiteren Schritten gewarnt. Die bilateralen Spannungen zwischen beiden Staaten nehmen damit zu.",
+      "thema": "Politik",
+      "stimmung": "belastend",
+      "quelle": "Deutschlandfunk",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBKUVRTQ1d6cllETzF6U2tXeURWYXVYcmR1aUZpdE5oNXByTWlmTS1QNndORC1xSFNSQndLYnN3ZFdfQ0NxZlFWQmhqd3NUbUVLNU5UTmZ4MXhyX1FIUzhvOEJiWjFURWxDODYxQ21JcnFDSHNwUm93?oc=5"
+    },
+    {
+      "id": "wirtschaftsweisen-pflege",
+      "titel": "Wirtschaftsweise fordert schärfere Pflegereform",
+      "zusammenfassung": "Die Chefin der Wirtschaftsweisen, Monika Schnitzer, hat sich für eine Anpassung der Eigenanteile in der Pflege ausgesprochen. Unter bestimmten Bedingungen könne auch ein Hausverkauf zumutbar sein.",
+      "thema": "Wirtschaft",
+      "stimmung": "belastend",
+      "quelle": "Deutschlandfunk",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY2hyZnozbVN4UkcwbGpvMUNSekI2eHZ1clBHWEdfblA0aDdJYXlxTUJqT0FfdVZ6ZnNCUXhRMGEwMExqVm9STU5hanZTYkdyMHlBYWpOWjR6T3hRc0hXR1UzRVNDU2wxSUY1bUlITmw5UXctR0IzR1BJU3ItTll1RXJQaHByWG1lSXBSNnNXeHFLcEZvcTg2S3BPRD4kcDJMenpyUDVZZw?oc=5"
+    },
+    {
+      "id": "arbeitsagentur-ostdeutschland",
+      "titel": "Arbeitsagentur sieht Bedarf an Zuwanderung",
+      "zusammenfassung": "Laut Einschätzung der Bundesagentur für Arbeit bleibt Ostdeutschland stark auf Zuwanderung angewiesen. Grund dafür ist der demografische Wandel und der Fachkräftemangel.",
+      "thema": "Wirtschaft",
+      "stimmung": "neutral",
+      "quelle": "Deutschlandfunk",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSzNUM3FmRTJuUWN2blpGWGZwR1hIVGZ5NFhxM1BWVGNWNTdqMk9KOWxQOEdkbjNIYjlsSk43R2dnN1hSMmQ4WEpJUTBVVVdhaFk4REF1aHZmaHFlMEUzM2wwd0hqeVAtX3FaQ295R2RDSWtSM1JxN0xBSFRKdlF0OXNhX2FPRkdZQl85SzR3TXpMYUtFZGZVYURR?oc=5"
+    },
+    {
+      "id": "weihnachtsgeschaeft-last-minute",
+      "titel": "Händler ziehen Bilanz zum Last-Minute-Shopping",
+      "zusammenfassung": "Der Einzelhandel blickt auf die letzten Tage des Weihnachtsgeschäfts zurück. Viele Verbraucher kauften Geschenke erst kurz vor den Feiertagen.",
+      "thema": "Wirtschaft",
+      "stimmung": "neutral",
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSlNKMTdMUDFZWThMNVFxUmdlaFhhbnp2ejhkVWFBZ2h3b3RwcTd1U1hpRkpZeTRZUGhTR3VvUU9vd1dUZWlTQmFnclhlanhLRVRCSEdPaTdKQU04emtBQnc2dnBYeDhBaVRRWExKUldBTl9fUlhjdXB4RzFRYUk5Nlh0Q1FpbnlVQWdwcThzZnIyTnJmcDFV?oc=5"
+    },
+    {
+      "id": "ki-chips-exportgesetz",
+      "titel": "US-Präsident will Gesetz zu KI-Chips unterzeichnen",
+      "zusammenfassung": "Trotz internationaler Warnungen will die US-Regierung den Export von KI-Kompensationschips einschränken. Die Handelsbeziehungen zu China könnten dadurch erneut belastet werden.",
+      "thema": "Wirtschaft",
+      "stimmung": "belastend",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html"
+    },
+    {
+      "id": "niederlande-meta-brillen",
+      "titel": "Niederlande verhängen Verkaufsverbot für Meta-Brillen",
+      "zusammenfassung": "Die Datenschutzbehörden in den Niederlanden untersagen den Verkauf bestimmter Meta-Smartglasses. Grund sind Bedenken hinsichtlich der Verarbeitung von Bilddaten.",
+      "thema": "Technik",
+      "stimmung": "belastend",
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/Niederlande-Verkaufsverbot-fuer-Meta-Brillen-Verarbeitungsverbot-fuer-Bilddaten-11571571.html"
+    },
+    {
+      "id": "govee-schwachstelle",
+      "titel": "Sicherheitslücke bei Smart-Home-Anbieter Govee",
+      "zusammenfassung": "Schwachstellen in den Systemen des Herstellers Govee haben potenziell den Zugriff auf Millionen Nutzerkonten erlaubt. Das Unternehmen hat nach eigenen Angaben Gegenmaßnahmen eingeleitet.",
+      "thema": "Technik",
+      "stimmung": "belastend",
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/Govee-Schwachstellen-erlaubten-Uebernahme-von-14-8-Millionen-Nutzerkonten-11569273.html"
+    },
+    {
+      "id": "iss-reparatur",
+      "titel": "Astronauten brechen zu unerwartetem Außeneinsatz auf",
+      "zusammenfassung": "An der Internationalen Raumstation ISS musste ein technischer Defekt behoben werden. Die Besatzung führte dafür einen ungeplanten Außeneinsatz durch.",
       "thema": "Technik",
       "stimmung": "neutral",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html"
+      "url": "https://www.tagesschau.de/ausland/amerika/iss-astronauten-ausseneinsatz-100.html"
     },
     {
-      "id": "kongo-unwetter-tote",
-      "titel": "Schwere Regenfälle fordern in Kinshasa mehr als 115 Menschenleben",
-      "zusammenfassung": "Nach tagelangen heftigen Unwettern in der kongolesischen Hauptstadt Kinshasa ist die Zahl der Toten auf mindestens 115 gestiegen. Neben den Sturmschäden wächst nun auch die Sorge vor dem Ausbruch von Krankheiten.",
-      "thema": "Wissen & Alltag",
-      "stimmung": "belastend",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html"
-    },
-    {
-      "id": "ruestung-ford-gelaende-koeln",
-      "titel": "Rüstungsfirmen prüfen Standort auf ehemaligem Kölner Ford-Gelände",
-      "zusammenfassung": "Die Konzerne Lockheed Martin und Rafael erwägen Medienberichten zufolge, Teile ihrer Produktion auf dem bisherigen Ford-Areal in Köln-Niehl anzusiedeln. Bislang handelt es sich jedoch um erste Prüfungen.",
-      "thema": "Wirtschaft",
-      "stimmung": "neutral",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-fordgelaende-koeln-ruestungsindustrie-statt-autoproduktion-100.html"
-    },
-    {
-      "id": "bamf-sprachempfehlungen",
-      "titel": "BAMF zieht umstrittene Sprachempfehlungen für private Gespräche zurück",
-      "zusammenfassung": "Das Bundesamt für Migration und Flüchtlinge hat seine internen Empfehlungen für den Sprachgebrauch bei privaten Gesprächen über Migration revidiert. Zuvor hatte der Schritt für kontroverse politische Debatten gesorgt.",
-      "thema": "Politik",
+      "id": "tesla-autopilot-zulassung",
+      "titel": "Tesla erhält Freigabe für Fahrassistenzsystem",
+      "zusammenfassung": "Für den Einsatz in bestimmten Bereichen darf Tesla ein hochautomatisiertes Fahrassistenzsystem installieren. Die Zulassung ist an strenge Auflagen geknüpft.",
+      "thema": "Technik",
       "stimmung": "neutral",
       "quelle": "Deutschlandfunk",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdjh1OWZKdUVoZlp2ZC1ITWlvdjZENk1XcHg3VThGRlVKdFJFanhXZ2FuamJibzVjYzR1VVpzNmNFTkk4ZHhmMElkVWZzQ3ExOFp4aGlpdHNVb3c2N1hZa3E1eVlYc01OMGl1TEIxZ2RSd3Y0QlBVdkZ4Rk15UGdSS3FLWDh0RTFTQWlpeXlLcFJNRF9vRVFxZG5Jan"
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMUJYVkFvSTIwdVVUZ2xlX0JscGIwWlk2SHZiZjRkMVJGQXhOY0g3YzZhRGJWb1RZVmc3WGIwaXdmRnFXX2h1VVFqU1RDT3JxeTN2SUhFaHpqbG1kdm5MT2l4TEwxbDRTaGFtQnlKS0Z0MjhXX1JJMXRhZHR1X3ExZzFIVlVuYktJaldqSG5QR0V1LVpBTm8xMXAzZkEtdDQ3ZkpOQTZR?oc=5"
+    },
+    {
+      "id": "starlink-einschraenkung-ukraine",
+      "titel": "SpaceX bestätigt Einschränkung des Starlink-Netzwerks",
+      "zusammenfassung": "Das Unternehmen SpaceX hat eingeräumt, das Satellitennetzwerk Starlink in Teilen der Ukraine bei unautorisierter Nutzung limitiert zu haben. Es gehe um die Einhaltung vertraglicher Vorgaben.",
+      "thema": "Technik",
+      "stimmung": "belastend",
+      "quelle": "Deutschlandfunk",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWDZ5aDI2RHU0b2NLV3F5bnA3V2J0N09ta2VScDRVVDVZVXNyZGdtLUdpOHZzb3FDR1YtUXRDa2FqSnpjNkZkVnY2ODdsT25aaDFFa3A5RERKR1UwaUhaaW0zZVRRNjRPNEV3MVBxUUFzdDJMbW5oSzU2RU1PWW05bDVuWVR0SHdFOGszcTFibTZGWlZTTkVpNGRFNUtVVmUtcUpXcEhUTXlDZE5pcnFieXFyd19SaXFwVndhaG95MjRhSy12NlR2cWJyaGU?oc=5"
     },
     {
       "id": "klimaresistenter-hopfen",
-      "titel": "Brauereien stellen wegen Erderwärmung auf hitzeresistente Hopfensorten um",
-      "zusammenfassung": "Da herkömmlicher Hopfen empfindlich auf steigende Temperaturen reagiert, setzt die Landwirtschaft verstärkt auf neue Züchtungen. Ob dies den Geschmack des Biers künftig verändern wird, wird in der Branche diskutiert.",
+      "titel": "Brauereien stellen auf hitzeresistente Hopfensorten um",
+      "zusammenfassung": "Wegen steigender Temperaturen durch den Klimawandel experimentiert die Landwirtschaft verstärkt mit robusten Hopfensorten. Ob sich dies auf den Geschmack auswirkt, wird in Fachkreisen diskutiert.",
       "thema": "Wissen & Alltag",
       "stimmung": "neutral",
       "quelle": "Tagesschau",
       "url": "https://www.tagesschau.de/wissen/klima/klimaresistenter-hopfen-100.html"
+    },
+    {
+      "id": "papst-weihnachtspredigt",
+      "titel": "Papst fordert Vorrang der Menschenwürde",
+      "zusammenfassung": "In seiner Weihnachtspredigt hat Papst Leo XIV. vor den Risiken von Kriegen und Künstlicher Intelligenz gewarnt. Menschlichkeit müsse stets über reiner Effizienz stehen.",
+      "thema": "Wissen & Alltag",
+      "stimmung": "neutral",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/europa/papst-weihnachten-messe-100.html"
+    },
+    {
+      "id": "george-michael-erinnerung",
+      "titel": "Das musikalische Erbe von George Michael",
+      "zusammenfassung": "Zum Jahrestag seines Todes erinnern Medien an das Schaffen des britischen Sängers. Neben dem Weihnachtsklassiker 'Last Christmas' prägte er die Popmusik der 1980er-Jahre nachhaltig.",
+      "thema": "Wissen & Alltag",
+      "stimmung": "gut",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/kultur/george-michael-214.html"
+    },
+    {
+      "id": "harry-potter-serie",
+      "titel": "Neuauflage von Harry Potter startet als Serie",
+      "zusammenfassung": "Mehr als 25 Jahre nach dem ersten Buch wird die Geschichte des Zauberschülers als Serie neu verfilmt. Das Projekt wird von Diskussionen um die Autorin begleitet.",
+      "thema": "Wissen & Alltag",
+      "stimmung": "neutral",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/harry-potter-serie-hbo-max-100.html"
     }
   ],
-  "generiert_am": "2026-12-24T20:55:55.433109+00:00"
+  "generiert_am": "2026-12-25T11:59:43.462473+00:00"
 }
