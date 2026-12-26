@@ -1,223 +1,79 @@
 {
   "datum": "26.12.2026",
-  "ausgabe": "Morgen-Ausgabe",
+  "ausgabe": "Abend-Ausgabe",
   "meldungen": [
     {
-      "id": "reg-edelsteinboerse-idar-oberstein",
-      "titel": "Einstiges Wahrzeichen geräumt: Wie es mit der Edelsteinbörse weitergeht",
-      "zusammenfassung": "Nach der Räumung des bekannten Gebäudes in Idar-Oberstein gibt es Überlegungen für eine künftige Nutzung. Die Stadt prüft verschiedene Optionen zur städtebaulichen Neugestaltung.",
+      "id": "bbl-ulm-trier",
+      "titel": "Basketball-Bundesliga: Gladiators Trier unterliegen knapp in Ulm",
+      "zusammenfassung": "Die VET-CONCEPT Gladiators Trier haben ihr Auswärtsspiel in der Basketball-Bundesliga bei Ratiopharm Ulm mit 85:90 verloren. In einer umkämpften Partie mussten sich die Gäste in der Schlussphase geschlagen geben.",
       "thema": "Regional",
       "stimmung": "neutral",
-      "quelle": "SWR Aktuell RLP",
-      "url": "https://www.swr.de/swraktuell/rheinland-pfalz/trier/edelsteinboerse-idar-oberstein-raeumung-100.html"
+      "quelle": "Sportschau",
+      "url": "https://www.sportschau.de"
     },
     {
-      "id": "reg-feuerwehr-bad-kreuznach",
-      "titel": "Feuerwehr Bad Kreuznach besucht Kinderkrankenstation an Heiligabend",
-      "zusammenfassung": "Einsatzkräfte der Feuerwehr haben jungen Patienten in Bad Kreuznach eine Weihnachtsüberraschung bereitet. Die Aktion sorgte für Abwechslung und Freude im Krankenhausalltag.",
+      "id": "moselbruecke-fest",
+      "titel": "Moselbrücke erhält offizielles Fest",
+      "zusammenfassung": "Eine bekannte und historisch bedeutsame Moselbrücke, die oft als schönste der Region bezeichnet wird, soll mit einem eigenen Fest gewürdigt werden. Damit wird die touristische und kulturelle Bedeutung des Bauwerks hervorgehoben.",
       "thema": "Regional",
       "stimmung": "gut",
-      "quelle": "Antenne Bad Kreuznach",
-      "url": "https://www.antenne-bad-kreuznach.de/feuerwehr-besuch-kinderkrankenstation-heiligabend"
-    },
-    {
-      "id": "reg-drk-rhein-hunsrueck",
-      "titel": "Acht neue Sanitäter verstärken das DRK im Rhein-Hunsrück-Kreis",
-      "zusammenfassung": "Der DRK-Kreisverband im Rhein-Hunsrück-Kreis kann sich über personelle Verstärkung freuen. Acht neue Sanitäter haben ihre Ausbildung erfolgreich abgeschlossen.",
-      "thema": "Regional",
-      "stimmung": "gut",
-      "quelle": "Wochenspiegel",
-      "url": "https://www.wochenspiegellive.de/rhein-hunsrueck/acht-neue-sanitaeter-verstaerken-das-drk-100"
-    },
-    {
-      "id": "reg-tafel-bad-kreuznach",
-      "titel": "Tafel in Bad Kreuznach: Unterstützung für bedürftige Menschen",
-      "zusammenfassung": "Die ehrenamtlichen Helfer der Tafel in Bad Kreuznach leisten in diesen Wochen einen besonders wichtigen Beitrag. Sie versorgen Menschen mit geringem Einkommen mit Lebensmitteln.",
-      "thema": "Regional",
-      "stimmung": "neutral",
       "quelle": "Rhein-Zeitung",
-      "url": "https://www.rhein-zeitung.de/region/bad-kreuznach/tafel-bad-kreuznach-hilfe-fuer-beduerftige-100"
+      "url": "https://www.rhein-zeitung.de"
     },
     {
-      "id": "reg-demo-trier-demokratie",
-      "titel": "Demonstration für Demokratie und gegen Rechtsextremismus in Trier",
-      "zusammenfassung": "In Trier haben Menschen friedlich für demokratische Werte demonstriert. Die Kundgebung richtete sich gegen rechtsextremistische Bestrebungen in der Gesellschaft.",
+      "id": "weihnachtsgeschaeft-hunsrueck-trier",
+      "titel": "Händler ziehen Bilanz zum Last-Minute-Shopping",
+      "zusammenfassung": "Nach den Feiertagen blicken die Gewerbetreibenden im Raum Trier und Hunsrück auf das Weihnachtsgeschäft zurück. Insbesondere das späte Einkaufen sorgte mancherorts noch für Belebung.",
       "thema": "Regional",
       "stimmung": "neutral",
-      "quelle": "tagesschau.de",
-      "url": "https://www.tagesschau.de/inland/regional/rheinland-pfalz/demo-trier-demokratie-100.html"
+      "quelle": "SWR Aktuell",
+      "url": "https://www.swr.de"
     },
     {
-      "id": "reg-weihnachtswald-trier",
-      "titel": "Weihnachtswald auf Gut Avelsbach in Trier wieder geöffnet",
-      "zusammenfassung": "Der beliebte Weihnachtswald auf Gut Avelsbach lädt auch in diesem Jahr Besucher zu Spaziergängen ein. Das Konzept setzt auf eine ruhige und naturnahe Atmosphäre.",
-      "thema": "Regional",
-      "stimmung": "gut",
-      "quelle": "SOL.DE",
-      "url": "https://www.sol.de/trier/weihnachtswald-gut-avelsbach-geoeffnet-100"
-    },
-    {
-      "id": "reg-schweinepest- suedpfalz",
-      "titel": "Afrikanische Schweinepest breitet sich in der Südpfalz weiter aus",
-      "zusammenfassung": "Die Zahl der bestätigten Fälle der Afrikanischen Schweinepest ist in der Südpfalz gestiegen. Die zuständigen Behörden haben weitere Schutzmaßnahmen eingeleitet.",
-      "thema": "Regional",
-      "stimmung": "belastend",
-      "quelle": "SWR Aktuell RLP",
-      "url": "https://www.swr.de/swraktuell/rheinland-pfalz/schweinepest-suedpfalz-weitere-faelle-100.html"
-    },
-    {
-      "id": "reg-pannenhelfer-weihnachten",
-      "titel": "Einsatz an den Feiertagen: Warum Pannenhelfer unterwegs sind",
-      "zusammenfassung": "Während viele Menschen die Feiertage im Kreis der Familie verbringen, sind Pannenhelfer im Einsatz. Sie helfen Autofahrern bei liegengebliebenen Fahrzeugen weiter.",
-      "thema": "Regional",
-      "stimmung": "neutral",
-      "quelle": "SWR Aktuell RLP",
-      "url": "https://www.swr.de/swraktuell/rheinland-pfalz/pannenhelfer-weihnachten-einsatz-100.html"
-    },
-    {
-      "id": "pol-finnland-luftraum",
-      "titel": "Finnland meldet erneute Verletzung des Luftraums",
-      "zusammenfassung": "Ein russisches Flugzeug ist nach Angaben des finnischen Außenministeriums in den Luftraum des NATO-Staates eingedrungen. Der Vorfall wird derzeit von den Behörden untersucht.",
+      "id": "ukraine-angriffe-nach-waffenruhe",
+      "titel": "Ukraine meldet anhaltende Angriffe nach Ende der Waffenruhe",
+      "zusammenfassung": "Kurz nach dem offiziellen Ende der Waffenruhe verzeichnet die Ukraine erneute Angriffe. Präsident Selenskyj warnte vor weiteren massiven Luftschlägen zum Jahresende.",
       "thema": "Politik",
       "stimmung": "belastend",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html"
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html"
     },
     {
-      "id": "pol-ukraine-waffenruhe-ende",
-      "titel": "Weihnachts-Waffenruhe in der Ukraine offiziell beendet",
-      "zusammenfassung": "Die befristete Feuerpause im Ukraine-Krieg ist am Abend ausgelaufen. Kurz nach dem Ende wurden erneut Angriffe aus verschiedenen Regionen gemeldet.",
+      "id": "irak-miliz-drohung",
+      "titel": "Spannungen im Irak: Miliz droht mit Angriff auf US-Botschaft",
+      "zusammenfassung": "Die irakische Regierung treibt die Entwaffnung von Milizen voran, was zu massiven Konflikten führt. Die Gruppe Kataib Hisbollah reagierte darauf mit einer Drohung gegen die US-Botschaft.",
       "thema": "Politik",
       "stimmung": "belastend",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html"
+      "url": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html"
     },
     {
-      "id": "pol-eu-wahlen-ausblick",
-      "titel": "Brüssel blickt mit Sorge auf anstehende Wahlen in EU-Staaten",
-      "zusammenfassung": "In mehreren großen Mitgliedstaaten der Europäischen Union stehen im kommenden Jahr Wahlen an. In Brüssel wächst die Sorge vor einem Erstarken EU-kritischer Kräften.",
-      "thema": "Politik",
-      "stimmung": "neutral",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html"
-    },
-    {
-      "id": "pol-bundesrat-bamf-sprachempfehlung",
-      "titel": "BAMF zieht umstrittene Sprachempfehlungen für private Gespräche zurück",
-      "zusammenfassung": "Das Bundesamt für Migration und Flüchtlinge hat interne Empfehlungen zur Wortwahl in privaten Kontexten kassiert. Zuvor hatte es darüber kontroverse Debatten gegeben.",
-      "thema": "Politik",
-      "stimmung": "neutral",
-      "quelle": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/bamf-zieht-sprachempfehlungen-fuer-private-gespraeche-ueber-migration-zurueck-100.html"
-    },
-    {
-      "id": "wir-chile-kupfermine",
-      "titel": "Chile schließt große Kupfermine wegen Umweltauflagen",
-      "zusammenfassung": "Wegen des Austritts giftiger Flüssigkeiten hat die chilenische Justiz eine Kupfermine eines britischen Konzerns geschlossen. Die Staatsanwaltschaft ermittelt gegen den Vorstand.",
+      "id": "chile-kupfermine-geschlossen",
+      "titel": "Chile schließt große Kupfermine wegen Umweltschäden",
+      "zusammenfassung": "Wegen des Austritts giftiger Flüssigkeiten hat die chilenische Justiz eine wichtige Kupfermine vorerst geschlossen. Staatsanwaltschaftliche Ermittlungen gegen den Vorstand wurden eingeleitet.",
       "thema": "Wirtschaft",
       "stimmung": "belastend",
       "quelle": "Tagesschau",
       "url": "https://www.tagesschau.de/ausland/amerika/chile-umweltverschmutzung-kupfermine-100.html"
     },
     {
-      "id": "wir-japan-klimaresistenter-wein",
-      "titel": "Japanische Winzer experimentieren mit klimaresistenten Weinen",
-      "zusammenfassung": "Angesichts des globalen Wandels suchen Winzer in Japan nach neuen Wegen im Weinbau. Sie setzen verstärkt auf Rebsorten, die besser mit höheren Temperaturen zurechtkommen.",
-      "thema": "Wirtschaft",
+      "id": "yotpo-sicherheitsvorfall",
+      "titel": "Millionen Onlinekunden von Datenabfluss bei Dienstleister betroffen",
+      "zusammenfassung": "Ein Sicherheitsvorfall beim E-Commerce-Dienstleister Yotpo hat weltweit Daten von Kundinnen und Kunden zahlreicher Online-Shops offengelegt. Unternehmen und Betroffene prüfen nun die Auswirkungen.",
+      "thema": "Technik",
+      "stimmung": "belastend",
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html"
+    },
+    {
+      "id": "japan-klimaresistenter-wein",
+      "titel": "Japanische Winzer setzen auf klimaresistente Rebsorten",
+      "zusammenfassung": "Angesichts veränderter klimatischer Bedingungen experimentieren Winzer in Japan verstärkt mit neuen Rebsorten. Ziel ist es, auch künftig qualitativ hochwertigen Wein zu produzieren.",
+      "thema": "Wissen & Alltag",
       "stimmung": "gut",
       "quelle": "Tagesschau",
       "url": "https://www.tagesschau.de/wirtschaft/unternehmen/japanischer-wein-export-100.html"
-    },
-    {
-      "id": "wir-argentinien-fracking",
-      "titel": "Kritik an Umweltrisiken durch Fracking-Boom in Argentinien",
-      "zusammenfassung": "Argentinien treibt die Förderung von Flüssiggas voran, um den Export zu steigern. Umweltschützer warnen jedoch vor massiven Belastungen für sensible Naturgebiete.",
-      "thema": "Wirtschaft",
-      "stimmung": "belastend",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/amerika/argentinien-umwelt-fracking-lng-100.html"
-    },
-    {
-      "id": "wir-pflege-immobilienverkauf",
-      "titel": "Wirtschaftsweisen-Chefin hält Hausverkauf bei Pflegebedürftigkeit für zumutbar",
-      "zusammenfassung": "Angesichts steigender Kosten in der Pflege hat die Vorsitzende der Wirtschaftsweisen eine Beteiligung von Immobilienbesitz ins Gespräch gebracht. Dies wird politisch kontrovers diskutiert.",
-      "thema": "Wirtschaft",
-      "stimmung": "neutral",
-      "quelle": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de/schnitzer-fuer-schaerfere-pflegereform-haus-verkauf-ist-zumutbar-100.html"
-    },
-    {
-      "id": "tec-niederlande-meta-brillen",
-      "titel": "Niederlande verhängen Verkaufsverbot für Meta-Datenbrillen",
-      "zusammenfassung": "Die niederländischen Datenschutzbehörden haben den Verkauf bestimmter Datenbrillen von Meta untersagt. Grund sind Bedenken beim Umgang mit biometrischen Bilddaten.",
-      "thema": "Technik",
-      "stimmung": "belastend",
-      "quelle": "Heise Tech",
-      "url": "https://www.heise.de/news/Niederlande-Verkaufsverbot-fuer-Meta-Brillen-Verarbeitungsverbot-fuer-Bilddaten-11571571.html"
-    },
-    {
-      "id": "tec-govee-schwachstelle",
-      "titel": "Sicherheitslücke bei Smart-Home-Anbieter Govee behoben",
-      "zusammenfassung": "Eine kritische Schwachstelle bei dem Hersteller Govee hat potenziell den Zugriff auf zahlreiche Nutzerkonten ermöglicht. Das Unternehmen hat die Sicherheitsmängel inzwischen geschlossen.",
-      "thema": "Technik",
-      "stimmung": "belastend",
-      "quelle": "Heise Tech",
-      "url": "https://www.heise.de/news/Govee-Schwachstellen-erlaubten-Uebernahme-von-14-8-Millionen-Nutzerkonten-11569273.html"
-    },
-    {
-      "id": "tec-eu-nvidia-hugging-face",
-      "titel": "EU-Kommission prüft geplante Übernahme durch Nvidia",
-      "zusammenfassung": "Die Wettbewerbshüter der Europäischen Union nehmen eine geplante Milliardenübernahme im Tech-Bereich genauer unter die Lupe. Geprüft werden mögliche Marktverzerrungen.",
-      "thema": "Technik",
-      "stimmung": "neutral",
-      "quelle": "Heise Tech",
-      "url": "https://www.heise.de/news/Wettbewerb-EU-Kommission-prueft-Nvidias-Milliardenuebernahme-von-Hugging-Face-11568524.html"
-    },
-    {
-      "id": "tec-usa-fisa-verlaengerung",
-      "titel": "US-Senat verlängert umstrittenes Überwachungsgesetz",
-      "zusammenfassung": "Der US-Senat hat die umstrittene Paragrafenregelung für die geheimdienstliche Überwachung im Ausland verlängert. Datenschützer hatten zuvor heftige Kritik geübt.",
-      "thema": "Technik",
-      "stimmung": "belastend",
-      "quelle": "Heise Tech",
-      "url": "https://www.heise.de/news/FISA-Section-702-US-Senat-verlaengert-umstrittenes-NSA-Ueberwachungsgesetz-11568668.html"
-    },
-    {
-      "id": "wis-oesterreich-lawinengefahr",
-      "titel": "Starke Schneefälle in Österreich führen zu hoher Lawinengefahr",
-      "zusammenfassung": "Ergiebige Neuschneefälle haben in Teilen Österreichs zu Verkehrsbehinderungen und abgeschnittenen Orten geführt. Rettungskräfte mahnen zur Vorsicht im alpinen Gelände.",
-      "thema": "Wissen & Alltag",
-      "stimmung": "belastend",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html"
-    },
-    {
-      "id": "wis-ecuador-erdrutsche",
-      "titel": "Zahlreiche Tote nach schweren Erdrutschen in Ecuador",
-      "zusammenfassung": "Anhaltende Regenfälle haben in Ecuador verheerende Erdrutsche ausgelöst. Mehrere Menschen kamen ums Leben, Rettungsarbeiten in den betroffenen Regionen dauern an.",
-      "thema": "Wissen & Alltag",
-      "stimmung": "belastend",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html"
-    },
-    {
-      "id": "wis-kirchen-weihnachtsaufruf",
-      "titel": "Kirchen rufen zu mehr gesellschaftlichem Zusammenhalt auf",
-      "zusammenfassung": "In ihren Weihnachtsbotschaften haben Vertreter der großen Kirchen zu mehr Mitgefühl und Solidarität aufgerufen. Gleichzeitig wurde vor einer Verrohung im Umgang gewarnt.",
-      "thema": "Wissen & Alltag",
-      "stimmung": "neutral",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/weihnachtsbotschaften-kirchen-100.html"
-    },
-    {
-      "id": "wis-escooter-unfaelle",
-      "titel": "Statistik zeigt steigende Unfallzahlen mit E-Scootern in Rheinland-Pfalz",
-      "zusammenfassung": "Die Zahl der verzeichneten Unfälle mit E-Scootern ist in Rheinland-Pfalz im Jahresvergleich gestiegen. Experten appellieren an Verkehrsteilnehmer, Rücksicht zu nehmen.",
-      "thema": "Wissen & Alltag",
-      "stimmung": "belastend",
-      "quelle": "SWR Aktuell RLP",
-      "url": "https://www.swr.de/swraktuell/rheinland-pfalz/e-scooter-unfaelle-statistik-steigend-100.html"
     }
   ],
-  "generiert_am": "2026-12-26T11:30:49.146577+00:00"
+  "generiert_am": "2026-12-26T19:48:01.700275+00:00"
 }
