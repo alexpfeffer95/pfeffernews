@@ -1,79 +1,223 @@
 {
-  "datum": "25.12.2026",
-  "ausgabe": "Abend-Ausgabe",
+  "datum": "26.12.2026",
+  "ausgabe": "Morgen-Ausgabe",
   "meldungen": [
     {
-      "id": "trier-busfahrplan-kritik",
-      "titel": "Kritik am neuen Busfahrplan in Trier spitzt sich zu",
-      "zusammenfassung": "Nach Anpassungen im Nahverkehr steht vor allem die neue Linienführung der Linie 8 in der Kritik. Fahrgäste und Kommunalpolitiker fordern Nachbesserungen.",
-      "thema": "Regional",
-      "stimmung": "belastend",
-      "quelle": "Volksfreund",
-      "url": "https://www.volksfreund.de"
-    },
-    {
-      "id": "wittlich-elektrotanke-dieselstrasse",
-      "zusammenfassung": "In der Rudolf-Diesel-Straße in Wittlich ist eine neue Ladeinfrastruktur für Elektrofahrzeuge in Betrieb gegangen. Damit soll das Angebot für Pendler und Anwohner weiter ausgebaut werden.",
-      "titel": "Neue Elektrotanke in Wittlich erweitert Ladeangebot",
-      "thema": "Regional",
-      "stimmung": "gut",
-      "quelle": "Rhein-Zeitung",
-      "url": "https://www.rhein-zeitung.de"
-    },
-    {
-      "id": "trier-gladiators-kosovo",
-      "titel": "Gladiators Trier unterliegen bei KB Trepca",
-      "zusammenfassung": "Die Gladiators Trier haben ihr letztes Vorrundenduell im FIBA Europe Cup gegen KB Trepca im Kosovo verloren. Das Team trat dabei mit einem dezimierten Kader an.",
+      "id": "reg-edelsteinboerse-idar-oberstein",
+      "titel": "Einstiges Wahrzeichen geräumt: Wie es mit der Edelsteinbörse weitergeht",
+      "zusammenfassung": "Nach der Räumung des bekannten Gebäudes in Idar-Oberstein gibt es Überlegungen für eine künftige Nutzung. Die Stadt prüft verschiedene Optionen zur städtebaulichen Neugestaltung.",
       "thema": "Regional",
       "stimmung": "neutral",
-      "quelle": "Sportschau",
-      "url": "https://www.sportschau.de"
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://www.swr.de/swraktuell/rheinland-pfalz/trier/edelsteinboerse-idar-oberstein-raeumung-100.html"
     },
     {
-      "id": "finnland-marschflugkoerper-russland",
-      "titel": "Finnischer Grenzschutz bestätigt Abschuss eines russischen Marschflugkörpers",
-      "zusammenfassung": "Über Finnland ist ein Flugobjekt abgeschossen worden, bei dem es sich nach Behördenangaben um einen russischen Marschflugkörper handelte. Der finnische Präsident betonte, es habe keine unmittelbare militärische Bedrohung bestanden.",
+      "id": "reg-feuerwehr-bad-kreuznach",
+      "titel": "Feuerwehr Bad Kreuznach besucht Kinderkrankenstation an Heiligabend",
+      "zusammenfassung": "Einsatzkräfte der Feuerwehr haben jungen Patienten in Bad Kreuznach eine Weihnachtsüberraschung bereitet. Die Aktion sorgte für Abwechslung und Freude im Krankenhausalltag.",
+      "thema": "Regional",
+      "stimmung": "gut",
+      "quelle": "Antenne Bad Kreuznach",
+      "url": "https://www.antenne-bad-kreuznach.de/feuerwehr-besuch-kinderkrankenstation-heiligabend"
+    },
+    {
+      "id": "reg-drk-rhein-hunsrueck",
+      "titel": "Acht neue Sanitäter verstärken das DRK im Rhein-Hunsrück-Kreis",
+      "zusammenfassung": "Der DRK-Kreisverband im Rhein-Hunsrück-Kreis kann sich über personelle Verstärkung freuen. Acht neue Sanitäter haben ihre Ausbildung erfolgreich abgeschlossen.",
+      "thema": "Regional",
+      "stimmung": "gut",
+      "quelle": "Wochenspiegel",
+      "url": "https://www.wochenspiegellive.de/rhein-hunsrueck/acht-neue-sanitaeter-verstaerken-das-drk-100"
+    },
+    {
+      "id": "reg-tafel-bad-kreuznach",
+      "titel": "Tafel in Bad Kreuznach: Unterstützung für bedürftige Menschen",
+      "zusammenfassung": "Die ehrenamtlichen Helfer der Tafel in Bad Kreuznach leisten in diesen Wochen einen besonders wichtigen Beitrag. Sie versorgen Menschen mit geringem Einkommen mit Lebensmitteln.",
+      "thema": "Regional",
+      "stimmung": "neutral",
+      "quelle": "Rhein-Zeitung",
+      "url": "https://www.rhein-zeitung.de/region/bad-kreuznach/tafel-bad-kreuznach-hilfe-fuer-beduerftige-100"
+    },
+    {
+      "id": "reg-demo-trier-demokratie",
+      "titel": "Demonstration für Demokratie und gegen Rechtsextremismus in Trier",
+      "zusammenfassung": "In Trier haben Menschen friedlich für demokratische Werte demonstriert. Die Kundgebung richtete sich gegen rechtsextremistische Bestrebungen in der Gesellschaft.",
+      "thema": "Regional",
+      "stimmung": "neutral",
+      "quelle": "tagesschau.de",
+      "url": "https://www.tagesschau.de/inland/regional/rheinland-pfalz/demo-trier-demokratie-100.html"
+    },
+    {
+      "id": "reg-weihnachtswald-trier",
+      "titel": "Weihnachtswald auf Gut Avelsbach in Trier wieder geöffnet",
+      "zusammenfassung": "Der beliebte Weihnachtswald auf Gut Avelsbach lädt auch in diesem Jahr Besucher zu Spaziergängen ein. Das Konzept setzt auf eine ruhige und naturnahe Atmosphäre.",
+      "thema": "Regional",
+      "stimmung": "gut",
+      "quelle": "SOL.DE",
+      "url": "https://www.sol.de/trier/weihnachtswald-gut-avelsbach-geoeffnet-100"
+    },
+    {
+      "id": "reg-schweinepest- suedpfalz",
+      "titel": "Afrikanische Schweinepest breitet sich in der Südpfalz weiter aus",
+      "zusammenfassung": "Die Zahl der bestätigten Fälle der Afrikanischen Schweinepest ist in der Südpfalz gestiegen. Die zuständigen Behörden haben weitere Schutzmaßnahmen eingeleitet.",
+      "thema": "Regional",
+      "stimmung": "belastend",
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://www.swr.de/swraktuell/rheinland-pfalz/schweinepest-suedpfalz-weitere-faelle-100.html"
+    },
+    {
+      "id": "reg-pannenhelfer-weihnachten",
+      "titel": "Einsatz an den Feiertagen: Warum Pannenhelfer unterwegs sind",
+      "zusammenfassung": "Während viele Menschen die Feiertage im Kreis der Familie verbringen, sind Pannenhelfer im Einsatz. Sie helfen Autofahrern bei liegengebliebenen Fahrzeugen weiter.",
+      "thema": "Regional",
+      "stimmung": "neutral",
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://www.swr.de/swraktuell/rheinland-pfalz/pannenhelfer-weihnachten-einsatz-100.html"
+    },
+    {
+      "id": "pol-finnland-luftraum",
+      "titel": "Finnland meldet erneute Verletzung des Luftraums",
+      "zusammenfassung": "Ein russisches Flugzeug ist nach Angaben des finnischen Außenministeriums in den Luftraum des NATO-Staates eingedrungen. Der Vorfall wird derzeit von den Behörden untersucht.",
       "thema": "Politik",
       "stimmung": "belastend",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html"
+      "url": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html"
     },
     {
-      "id": "vatikan-papst-weihnachtspredigt",
-      "titel": "Papst Leo XIV. mahnt in Weihnachtsbotschaft zu Menschlichkeit",
-      "zusammenfassung": "In seiner Urbi-et-Orbi-Ansprache hat Papst Leo XIV. an das Leid von Kindern in Konfliktgebieten erinnert. Er forderte dazu auf, die Menschenwürde über technische Effizienz zu stellen.",
-      "thema": "Wissen & Alltag",
+      "id": "pol-ukraine-waffenruhe-ende",
+      "titel": "Weihnachts-Waffenruhe in der Ukraine offiziell beendet",
+      "zusammenfassung": "Die befristete Feuerpause im Ukraine-Krieg ist am Abend ausgelaufen. Kurz nach dem Ende wurden erneut Angriffe aus verschiedenen Regionen gemeldet.",
+      "thema": "Politik",
+      "stimmung": "belastend",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html"
+    },
+    {
+      "id": "pol-eu-wahlen-ausblick",
+      "titel": "Brüssel blickt mit Sorge auf anstehende Wahlen in EU-Staaten",
+      "zusammenfassung": "In mehreren großen Mitgliedstaaten der Europäischen Union stehen im kommenden Jahr Wahlen an. In Brüssel wächst die Sorge vor einem Erstarken EU-kritischer Kräften.",
+      "thema": "Politik",
       "stimmung": "neutral",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/vatikan-papst-weihnachtspredigt-100.html"
+      "url": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html"
     },
     {
-      "id": "niederlande-meta-verkaufsverbot",
-      "titel": "Niederlande verhängen Verkaufsverbot für Meta-Brillen",
-      "zusammenfassung": "Die zuständigen Behörden in den Niederlanden untersagen den Verkauf von Meta-Brillen. Grund sind datenschutzrechtliche Bedenken bezüglich der Verarbeitung von Bilddaten.",
-      "thema": "Technik",
+      "id": "pol-bundesrat-bamf-sprachempfehlung",
+      "titel": "BAMF zieht umstrittene Sprachempfehlungen für private Gespräche zurück",
+      "zusammenfassung": "Das Bundesamt für Migration und Flüchtlinge hat interne Empfehlungen zur Wortwahl in privaten Kontexten kassiert. Zuvor hatte es darüber kontroverse Debatten gegeben.",
+      "thema": "Politik",
       "stimmung": "neutral",
+      "quelle": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/bamf-zieht-sprachempfehlungen-fuer-private-gespraeche-ueber-migration-zurueck-100.html"
+    },
+    {
+      "id": "wir-chile-kupfermine",
+      "titel": "Chile schließt große Kupfermine wegen Umweltauflagen",
+      "zusammenfassung": "Wegen des Austritts giftiger Flüssigkeiten hat die chilenische Justiz eine Kupfermine eines britischen Konzerns geschlossen. Die Staatsanwaltschaft ermittelt gegen den Vorstand.",
+      "thema": "Wirtschaft",
+      "stimmung": "belastend",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/amerika/chile-umweltverschmutzung-kupfermine-100.html"
+    },
+    {
+      "id": "wir-japan-klimaresistenter-wein",
+      "titel": "Japanische Winzer experimentieren mit klimaresistenten Weinen",
+      "zusammenfassung": "Angesichts des globalen Wandels suchen Winzer in Japan nach neuen Wegen im Weinbau. Sie setzen verstärkt auf Rebsorten, die besser mit höheren Temperaturen zurechtkommen.",
+      "thema": "Wirtschaft",
+      "stimmung": "gut",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/japanischer-wein-export-100.html"
+    },
+    {
+      "id": "wir-argentinien-fracking",
+      "titel": "Kritik an Umweltrisiken durch Fracking-Boom in Argentinien",
+      "zusammenfassung": "Argentinien treibt die Förderung von Flüssiggas voran, um den Export zu steigern. Umweltschützer warnen jedoch vor massiven Belastungen für sensible Naturgebiete.",
+      "thema": "Wirtschaft",
+      "stimmung": "belastend",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/amerika/argentinien-umwelt-fracking-lng-100.html"
+    },
+    {
+      "id": "wir-pflege-immobilienverkauf",
+      "titel": "Wirtschaftsweisen-Chefin hält Hausverkauf bei Pflegebedürftigkeit für zumutbar",
+      "zusammenfassung": "Angesichts steigender Kosten in der Pflege hat die Vorsitzende der Wirtschaftsweisen eine Beteiligung von Immobilienbesitz ins Gespräch gebracht. Dies wird politisch kontrovers diskutiert.",
+      "thema": "Wirtschaft",
+      "stimmung": "neutral",
+      "quelle": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/schnitzer-fuer-schaerfere-pflegereform-haus-verkauf-ist-zumutbar-100.html"
+    },
+    {
+      "id": "tec-niederlande-meta-brillen",
+      "titel": "Niederlande verhängen Verkaufsverbot für Meta-Datenbrillen",
+      "zusammenfassung": "Die niederländischen Datenschutzbehörden haben den Verkauf bestimmter Datenbrillen von Meta untersagt. Grund sind Bedenken beim Umgang mit biometrischen Bilddaten.",
+      "thema": "Technik",
+      "stimmung": "belastend",
       "quelle": "Heise Tech",
       "url": "https://www.heise.de/news/Niederlande-Verkaufsverbot-fuer-Meta-Brillen-Verarbeitungsverbot-fuer-Bilddaten-11571571.html"
     },
     {
-      "id": "bundesnetzagentur-netzkosten",
-      "titel": "Bundesnetzagentur beteiligt Erzeuger ab 2029 an Netzkosten",
-      "zusammenfassung": "Künftig sollen auch Betreiber von Solaranlagen und weitere Stromerzeuger einen Beitrag zu den Netzkosten leisten. Die Bundesnetzagentur hat entsprechende Vorgaben ab 2029 angekündigt.",
-      "thema": "Wirtschaft",
-      "stimmung": "neutral",
-      "quelle": "Deutschlandfunk",
-      "url": "https://www.deutschlandfunk.de"
+      "id": "tec-govee-schwachstelle",
+      "titel": "Sicherheitslücke bei Smart-Home-Anbieter Govee behoben",
+      "zusammenfassung": "Eine kritische Schwachstelle bei dem Hersteller Govee hat potenziell den Zugriff auf zahlreiche Nutzerkonten ermöglicht. Das Unternehmen hat die Sicherheitsmängel inzwischen geschlossen.",
+      "thema": "Technik",
+      "stimmung": "belastend",
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/Govee-Schwachstellen-erlaubten-Uebernahme-von-14-8-Millionen-Nutzerkonten-11569273.html"
     },
     {
-      "id": "charles-weihnachtsansprache",
-      "titel": "König Charles III. hält fünfte Weihnachtsansprache",
-      "zusammenfassung": "In seiner traditionellen Ansprache sprach der britische Monarch über gesellschaftliche Entfremdung und den Einfluss neuer Technologien. Beobachter registrierten zudem das Fehlen von Prinz Harry in begleitenden Videosequenzen.",
+      "id": "tec-eu-nvidia-hugging-face",
+      "titel": "EU-Kommission prüft geplante Übernahme durch Nvidia",
+      "zusammenfassung": "Die Wettbewerbshüter der Europäischen Union nehmen eine geplante Milliardenübernahme im Tech-Bereich genauer unter die Lupe. Geprüft werden mögliche Marktverzerrungen.",
+      "thema": "Technik",
+      "stimmung": "neutral",
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/Wettbewerb-EU-Kommission-prueft-Nvidias-Milliardenuebernahme-von-Hugging-Face-11568524.html"
+    },
+    {
+      "id": "tec-usa-fisa-verlaengerung",
+      "titel": "US-Senat verlängert umstrittenes Überwachungsgesetz",
+      "zusammenfassung": "Der US-Senat hat die umstrittene Paragrafenregelung für die geheimdienstliche Überwachung im Ausland verlängert. Datenschützer hatten zuvor heftige Kritik geübt.",
+      "thema": "Technik",
+      "stimmung": "belastend",
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/FISA-Section-702-US-Senat-verlaengert-umstrittenes-NSA-Ueberwachungsgesetz-11568668.html"
+    },
+    {
+      "id": "wis-oesterreich-lawinengefahr",
+      "titel": "Starke Schneefälle in Österreich führen zu hoher Lawinengefahr",
+      "zusammenfassung": "Ergiebige Neuschneefälle haben in Teilen Österreichs zu Verkehrsbehinderungen und abgeschnittenen Orten geführt. Rettungskräfte mahnen zur Vorsicht im alpinen Gelände.",
+      "thema": "Wissen & Alltag",
+      "stimmung": "belastend",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html"
+    },
+    {
+      "id": "wis-ecuador-erdrutsche",
+      "titel": "Zahlreiche Tote nach schweren Erdrutschen in Ecuador",
+      "zusammenfassung": "Anhaltende Regenfälle haben in Ecuador verheerende Erdrutsche ausgelöst. Mehrere Menschen kamen ums Leben, Rettungsarbeiten in den betroffenen Regionen dauern an.",
+      "thema": "Wissen & Alltag",
+      "stimmung": "belastend",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html"
+    },
+    {
+      "id": "wis-kirchen-weihnachtsaufruf",
+      "titel": "Kirchen rufen zu mehr gesellschaftlichem Zusammenhalt auf",
+      "zusammenfassung": "In ihren Weihnachtsbotschaften haben Vertreter der großen Kirchen zu mehr Mitgefühl und Solidarität aufgerufen. Gleichzeitig wurde vor einer Verrohung im Umgang gewarnt.",
       "thema": "Wissen & Alltag",
       "stimmung": "neutral",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/charles-ansprache-106.html"
+      "url": "https://www.tagesschau.de/inland/weihnachtsbotschaften-kirchen-100.html"
+    },
+    {
+      "id": "wis-escooter-unfaelle",
+      "titel": "Statistik zeigt steigende Unfallzahlen mit E-Scootern in Rheinland-Pfalz",
+      "zusammenfassung": "Die Zahl der verzeichneten Unfälle mit E-Scootern ist in Rheinland-Pfalz im Jahresvergleich gestiegen. Experten appellieren an Verkehrsteilnehmer, Rücksicht zu nehmen.",
+      "thema": "Wissen & Alltag",
+      "stimmung": "belastend",
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://www.swr.de/swraktuell/rheinland-pfalz/e-scooter-unfaelle-statistik-steigend-100.html"
     }
   ],
-  "generiert_am": "2026-12-25T20:58:51.690082+00:00"
+  "generiert_am": "2026-12-26T11:30:49.146577+00:00"
 }
