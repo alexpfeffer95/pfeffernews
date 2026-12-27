@@ -1,223 +1,79 @@
 {
   "datum": "27.12.2026",
-  "ausgabe": "Morgen-Ausgabe",
+  "ausgabe": "Abend-Ausgabe",
   "meldungen": [
     {
-      "id": "biontech-idar-oberstein-abbau",
-      "titel": "Arbeitsplätze bei BioNTech in Idar-Oberstein fallen weg",
-      "zusammenfassung": "Am Standort Idar-Oberstein verlieren 440 Beschäftigte ihren Arbeitsplatz. Dies stellt einen schwerwiegenden Einschnitt für die regionale Wirtschaft dar.",
-      "thema": "Regional",
-      "stimmung": "belastend",
-      "quelle": "SWR Aktuell RLP",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMjVIZzdwTGF5U2tDdXJIRzBXSGVMM01FZS1wVGxmdGN3b2Y4czVJaExwbEwyVnNaOEdaUklOalFFbXFQZnJlVDh1WFlYdUtLbHNreWlKT2hoLXk4TEM4X3J2elRCVmZiTWxVNlRyQmVBdF9FRm83a2lCenZUdU1RYVlHLWhtYnZnZW1DX3hVQ3hiUk9kSHFLMmxRYl"
-    },
-    {
-      "id": "hunsrueck-bundesstrasse-unfall",
-      "titel": "Schwerverletzter bei Auffahrunfall auf Bundesstraße 327",
-      "zusammenfassung": "Auf der Bundesstraße im Hunsrück kam es zu einem schweren Verkehrsunfall. Eine Person wurde dabei schwer verletzt und in ein Krankenhaus gebracht.",
-      "thema": "Regional",
-      "stimmung": "belastend",
-      "quelle": "STERN.de",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMkVaZHZwWngwNnQxSTdOeEVTcjQ1aTczbU1QemI3bF82ejJWTkdEUWs4MFZIUEdoS2RMa1J6NHRWQnAzOUtIWV9wbzJnSXE4cHRmZzlKVmQzbFliS2xNRC1zYk9qc1BrVmhaWFdLZXZ2MlIyQ0h3ekxKeTU5dE1peTlzVlphV1ZfQjZPYjJwQ2lPTlpzM09aMGVobm"
-    },
-    {
-      "id": "bündelchestag-hunsrueck",
-      "zusammenfassung": "Traditionell am zweiten Weihnachtsfeiertag zieht es viele Menschen im Hunsrück hinaus in die Natur. Der Bündelchestag bietet Gelegenheit zum Wandern und Beisammensein.",
-      "titel": "Traditioneller Bündelchestag lockt Menschen nach draußen",
+      "id": "glaswerk-hunsrueck-investition",
+      "titel": "Millioneninvestition stärkt Glaswerk im Hunsrück",
+      "zusammenfassung": "Ein Unternehmer investiert zwölf Millionen Euro in ein Glaswerk im Hunsrück. Damit soll der Standort langfristig gesichert und modernisiert werden.",
       "thema": "Regional",
       "stimmung": "gut",
       "quelle": "SWR Aktuell RLP",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdTBpYVFlQ2x4dDVqNDNoWlowTDhyaHZ2M0prYVc2RlVUQk81LVNzdy1fNFhfNHFEbjZ4Q19CSjV4TmZkcm9DNjVLeVphalViUW5VVlJHQ3NuS2syVHBkMlJ1VDg2Qjhrem9pNldGVUd2N0pjaEgyYjZ4cm03ZUhLWGVNX2lTcTJQMHZqTlRCYm9SQVd2X2EybUVteF"
+      "url": "https://www.swr.de/swraktuell/rheinland-pfalz/hunsrueck/glaswerk-hunsrueck-investition-100.html"
     },
     {
-      "id": "trier-silvesterlauf-anmeldung",
-      "titel": "Silvesterlauf in Trier: Nur noch wenige Startplätze verfügbar",
-      "zusammenfassung": "Für den traditionsreichen Silvesterlauf in Trier sind kurz vor Jahresende nur noch in wenigen Disziplinen Startplätze frei. Die Organisatoren rechnen mit einem großen Teilnehmerfeld.",
+      "id": "wertstoffhoefe-bad-kreuznach-bargeld",
+      "titel": "Wertstoffhöfe in Bad Kreuznach stellen auf unbare Zahlung um",
+      "zusammenfassung": "Ab Januar akzeptieren die Wertstoffhöfe in Bad Kreuznach kein Bargeld mehr. Bürger müssen künftig mit Karte oder anderen elektronischen Zahlungsmitteln bezahlen.",
       "thema": "Regional",
       "stimmung": "neutral",
-      "quelle": "Wochenspiegel",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRnp5QVpRQ2xhOVpOb1A3V1NzWnpKTlFiNWlUdEZiTXo1ek91VWVPa003ZTZ2Nnc3VnU4M2p3Z2NIbmdxTzc0dDhJcUhCSm5DYm9nRXk1dzBVVGJ0LWZHQS00VDN2RlR6dVI3VUw2bU95NXpYYUlNdi1vY0RUQll5U1dqZHBSdllSU0IxVmp5SU5XQTF6RzhvWERkY1"
+      "quelle": "Netz Trends",
+      "url": "https://www.netztrends.de/wertstoffhoefe-bad-kreuznach-bargeldlos-100.html"
     },
     {
-      "id": "zivilcourage-preis-trier",
-      "titel": "Zivilcourage-Auszeichnung für zwei Frauen aus der Region Trier",
-      "zusammenfassung": "Zwei Frauen aus dem Raum Trier wurden für ihr beherztes Eingreifen geehrt. Sie hatten ein bekanntes Handzeichen für Notsituationen erkannt und Hilfe alarmiert.",
-      "thema": "Regional",
-      "stimmung": "gut",
-      "quelle": "SWR Aktuell RLP",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQanpEeFhNUTZyQnpEYmg1MktHbnVSTXBRWHBTcjFXX01hRU9qekVHVlZ4TFgtSVg3MzRnZ3VJYUFKTk5uOGpKYk52aVZKV1M2U29fRHhKRHZxdVowYjdOVVBIa0MxRVliZTJua0xsUGNjOTN1YkxOUlA3LTZ5NkxFSFhMeXAxVHp5XzNZZ3puR1FPeGcxZjRfdTBaYl"
-    },
-    {
-      "id": "fahrraddiebe-trier-flucht",
-      "titel": "Verfolgung von Fahrraddieben in Trier endet im Wasser",
-      "zusammenfassung": "Ein Fluchtversuch von mutmaßlichen Fahrraddieben an der Mosel endete unerwartet. Einer der Verdächtigen sprang bei der Verfolgung durch die Polizei in den Fluss.",
-      "thema": "Regional",
-      "stimmung": "neutral",
-      "quelle": "SWR Aktuell RLP",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaWZKNzJEcnEtUVVpY3Z4Mm92XzFYSHgxU05SRDgzR1NEcW16dDFOYlVOX2IyeXo1azFaVmZ3RzV5STJ3NEp2dmdmMGk0RTFBUVgzYXY4Z0VYa0pPV2xOSjRDVlhCVTJHN0Q3QVNmTjQ5ZUx5RWRPU21aSGlLX3czV3hnTFZFYmtnU3JkMVJfVkVBNTF3MXFMSG5mQ0"
-    },
-    {
-      "id": "wittlich-chefarzt-abschied",
-      "titel": "Chefarzt der Kinderklinik Wittlich verabschiedet sich in den Ruhestand",
-      "zusammenfassung": "Nach langjähriger Tätigkeit hat der Leiter der Kinder- und Jugendmedizin in Wittlich das Krankenhaus verlassen. Weggefährten und Verantwortliche dankten ihm für seinen Einsatz.",
-      "thema": "Regional",
-      "stimmung": "gut",
-      "quelle": "Volksfreund",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRkFYcjdvWG1fMHQ5TmFzRnMzWVlSODJKZTdvTmlXVHExZW95S3B5VmN0bDl2cXY3YlBYaDVQcmtxdkhzeFFfaGNwRmJGeXktcGVoYWlKbW5id0ZGVmFheTczQVNsR2J5MFVjMUE0ZDBMaDJiaV8tSE1GNDR4cXpDY09CVFNkSEVySVNsbXZTZEh3dWxCdWU3VmpWWT"
-    },
-    {
-      "id": "schweinepest-suedpfalz",
-      "titel": "Afrikanische Schweinepest breitet sich in der Südpfalz aus",
-      "zusammenfassung": "Die Zahl der nachgewiesenen Fälle der Afrikanischen Schweinepest in der Südpfalz ist gestiegen. Die zuständigen Behörden haben weitere Schutzmaßnahmen eingeleitet.",
+      "id": "dachstuhlbrand-planig",
+      "titel": "Dachstuhlbrand in Bad Kreuznach-Planig hinterlässt unbewohnbares Haus",
+      "zusammenfassung": "Bei einem Brand in einem Wohnteil im Stadtteil Planig ist erheblicher Schaden entstanden. Das Gebäude ist nach dem Feuer vorerst nicht mehr bewohnbar.",
       "thema": "Regional",
       "stimmung": "belastend",
-      "quelle": "SWR Aktuell RLP",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVDZIbDRQWVdoNnNxMHNyMlhmanphcU00cDBzdU5ZM2RyOVJ4VkJZTExlclA5TzR3SE5lalhPZUNWcS10eGRZM1BSRnhWa1lOS0dwaXZhWTd3Tjl3THRXRU45R3BOYW1yeno5Q3dqVlhMMFZSM1E3LWdJdTFPMzhGanVYVEFyTzJTcmNCbHJrc0JvUkRxZkR3UmxjLU"
+      "quelle": "Rhein-Zeitung",
+      "url": "https://www.rhein-zeitung.de/region/bad-kreuznach/dachstuhlbrand-planig-haus-unbewohnbar-100.html"
     },
     {
-      "id": "boellerverbot-debatte",
-      "titel": "Ärztepräsident fordert Möglichkeit für regionale Böllerverbote",
-      "zusammenfassung": "Angesichts der bevorstehenden Silvesternächte plädiert die Bundesärztekammer dafür, den Bundesländern eigene Verbote zu ermöglichen. Dafür wäre eine Anpassung des Sprengstoffrechts nötig.",
+      "id": "ukraine-angriffe-bilanz",
+      "titel": "Erneut Tote bei Luftangriffen in der Ukraine",
+      "zusammenfassung": "Bei neuen Angriffen in der Ukraine sind mindestens zwölf Menschen ums Leben gekommen. Die ukrainische Seite setzte nach eigenen Angaben erstmals eine selbst entwickelte ballistische Rakete ein.",
       "thema": "Politik",
-      "stimmung": "neutral",
+      "stimmung": "belastend",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/boellerverbot-bundesaerztekammer-100.html"
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html"
     },
     {
       "id": "serbien-praesidentschaftswahl",
-      "titel": "Präsidentschaftswahl in Serbien nach Regierungsrücktritt",
-      "zusammenfassung": "Nach dem Rücktritt von Aleksandar Vucic hält in Serbien eine neue politische Kraft Einzug in das Regierungsgeschehen. Heute stimmt das Land über die Nachfolge ab.",
+      "titel": "Präsidentschaftswahl in Serbien nach Regierungswechsel",
+      "zusammenfassung": "Nach dem Rücktritt von Aleksandar Vucic wählen die Bürger in Serbien heute ein neues Staatsoberhaupt. Als Favorit gilt der Kandidat der studentischen Reformbewegung.",
       "thema": "Politik",
       "stimmung": "neutral",
       "quelle": "Tagesschau",
       "url": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html"
     },
     {
-      "id": "usa-kuba-militaer",
-      "titel": "US-Regierung erhöht Druck auf Kuba durch Truppenverlegung",
-      "zusammenfassung": "Die USA haben Tankflugzeuge und ein Kriegsschrift in die Nähe von Kuba verlegt. Dieser Schritt sorgt international für Besorgnis und mahnende Worte aus den Reihen der Demokraten.",
-      "thema": "Politik",
-      "stimmung": "belastend",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html"
-    },
-    {
-      "id": "osze-vorsitz-einigung",
-      "titel": "OSZE verständigt sich auf Vorsitzstaaten für die nächsten Jahre",
-      "zusammenfassung": "Kurz vor Jahresende konnte die OSZE einen langwierigen Streit beilegen und sich auf vier künftige Vorsitzstaaten einigen. Die Einigung war zuvor durch Differenzen über den Ukraine-Krieg gefährdet.",
-      "thema": "Politik",
-      "stimmung": "gut",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/osze-vorsitz-102.html"
-    },
-    {
-      "id": "bahn-baustellen-kritik",
-      "titel": "Bundesnetzagentur kritisiert Baustellen-Management der Deutschen Bahn",
-      "zusammenfassung": "Die Bundesnetzagentur bemängelt die Koordination von Baustellen bei der Deutschen Bahn deutlich. Es herrsche spürbares Chaos bei der Planung von Streckensperrungen.",
+      "id": "dihk-konjunkturumfrage-industrie",
+      "titel": "Jeder vierte Industriebetrieb plant Stellenabbau",
+      "zusammenfassung": "Hohe Energiekosten und anhaltende Bürokratie belasten die deutsche Industrie schwer. Laut einer Umfrage erwägt jeder vierte Betrieb den Abbau von Arbeitsplätzen.",
       "thema": "Wirtschaft",
       "stimmung": "belastend",
-      "quelle": "Deutschlandfunk",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRlllbG5hYW9Ka2M3dTRJeGpZNndUTENyeVpkakNRbngtZnRDbEg0UkNRVDhTZzRVZi1DMk9qWTlJRlRsOHo5WHhsSVRYZ2JGWXpmbEs0YnloRUp4QWx4M0hmZjFlUWw5U3U4Tm1DdldEeGJxbmExVS1NOEFwQ2VHWkxhdE5oQVptSVBobTJLV2ZsY1Y2elhpQ3lOWU"
-    },
-    {
-      "id": "krankenkassen-facharzt-termine",
-      "titel": "Krankenkassen fordern Nachbesserung bei Facharzttermin-Garantie",
-      "zusammenfassung": "Die geplanten Fristen für Kassenpatienten zur Vermittlung von Facharztterminen gehen den gesetzlichen Kassen nicht weit genug. Der Spitzenverband bringt eigene Vorschläge ein.",
-      "thema": "Wirtschaft",
-      "stimmung": "neutral",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/facharzt-termin-debatte-100.html"
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/dihk-stellenabbau-2027-100.html"
     },
     {
-      "id": "arbeitsmarkt-ostdeutschland",
-      "titel": "Arbeitsagentur sieht weiterhin Bedarf an Zuwanderung im Osten",
-      "zusammenfassung": "Laut Einschätzung der Bundesagentur für Arbeit bleibt der Fachkräftebedarf in Ostdeutschland hoch. Ohne Zuwanderung lasse sich der Arbeitskräftebedarf künftig nicht decken.",
-      "thema": "Wirtschaft",
-      "stimmung": "neutral",
-      "quelle": "Deutschlandfunk",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSzNUM3FmRTJuUWN2blpGWGZwR1hIVGZ5NFhxM1BWVGNWNTdqMk9KOWxQOEdkbjNIYjlsSk43R2dnN1hSMmQ4WEpJUTBVVVdhaFk4REF1aHZmaHFlMEUzM2wwd0hqeVAtX3FaQ295R2RDSWtSM1JxN0xBSFRKdlF0OXNhX2FPRkdZQl85SzR3TXpMYUtFZGZVYURR"
-    },
-    {
-      "id": "gesundheit-aenderungen-2027",
-      "titel": "Das ändert sich im kommenden Jahr für gesetzlich Versicherte",
-      "zusammenfassung": "Zum Jahreswechsel treten im Gesundheitswesen neue Regelungen in Kraft. Eine Übersicht zeigt, welche finanziellen Belastungen und Anpassungen auf Versicherte zukommen.",
-      "thema": "Wirtschaft",
-      "stimmung": "neutral",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/gesundheit-was-aendert-sich-2027-100.html"
-    },
-    {
-      "id": "yotpo-sicherheitsvorfall",
-      "titel": "Datenabfluss bei Dienstleister Yotpo betrifft zahlreiche Onlinekunden",
-      "zusammenfassung": "Ein Sicherheitsvorfall beim E-Commerce-Dienstleister Yotpo hat weltweit Daten von Kundinnen und Kunden bekannter Unternehmen offengelegt. Betroffene Firmen informieren derzeit ihre Nutzer.",
-      "thema": "Technik",
-      "stimmung": "belastend",
-      "quelle": "Heise Tech",
-      "url": "https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
-    },
-    {
-      "id": "meta-brillen-niederlande",
-      "titel": "Niederlande verhängen Verkaufsverbot für bestimmte Meta-Brillen",
-      "zusammenfassung": "Die niederländischen Behörden untersagen den Verkauf ausgewählter Datenbrillen von Meta. Zudem wurde die Verarbeitung dort erfasster Bilddaten vorerst untersagt.",
+      "id": "iss-reparatur-kuehlsystem",
+      "titel": "Astronauten starten neuen Reparaturversuch an der ISS",
+      "zusammenfassung": "Nach einem gescheiterten Anlauf an Heiligabend haben Astronauten auf der Raumstation einen neuen Versuch zur Reparatur eines defekten Kühlsystems begonnen. Die Arbeiten dauern an.",
       "thema": "Technik",
       "stimmung": "neutral",
-      "quelle": "Heise Tech",
-      "url": "https://www.heise.de/news/Niederlande-Verkaufsverbot-fuer-Meta-Brillen-Verarbeitungsverbot-fuer-Bilddaten-11571571.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-100.html"
     },
     {
-      "id": "govee-schwachstellen",
-      "titel": "Schwachstellen bei Smart-Home-Anbieter Govee gefährdeten Konten",
-      "zusammenfassung": "Sicherheitsforscher haben gravierende Mängel bei Govee aufgedeckt, die potenziell den Zugriff auf Millionen Nutzerkonten erlaubten. Der Hersteller wurde zur Behebung aufgefordert.",
-      "thema": "Technik",
-      "stimmung": "belastend",
-      "quelle": "Heise Tech",
-      "url": "https://www.heise.de/news/Govee-Schwachstellen-erlaubten-Uebernahme-of-14-8-Millionen-Nutzerkonten-11569273.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
-    },
-    {
-      "id": "signal-iduna-systeme-abgeschaltet",
-      "titel": "Signal Iduna schaltet Systeme zum Schutz vor KI-Angriffen ab",
-      "zusammenfassung": "Als Reaktion auf neue Angriffsvektoren durch Künstliche Intelligenz hat das Unternehmen Signal Iduna vorübergehend nicht benötigte IT-Systeme vom Netz genommen.",
-      "thema": "Technik",
+      "id": "weihnachtsgeschenke-umtausch-regeln",
+      "titel": "Umgang mit unpassenden Weihnachtsgeschenken",
+      "zusammenfassung": "Nicht jedes Weihnachtsgeschenk trifft den Geschmack des Beschenkten. Verbraucherschützer informieren über die gesetzlichen Regelungen und Kulanzen beim Umtausch im Handel.",
+      "thema": "Wissen & Alltag",
       "stimmung": "neutral",
-      "quelle": "Heise Tech",
-      "url": "https://www.heise.de/news/Schutz-vor-Cyberangriffen-Unnoetige-Systeme-aus-Signal-Iduna-machts-vor-11568962.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
-    },
-    {
-      "id": "endometriose-modellregion-saarland",
-      "titel": "Saarland plant Modellregion für bessere Versorgung bei Endometriose",
-      "zusammenfassung": "Die chronische Erkrankung Endometriose soll im Saarland künftig durch spezialisierte Strukturen besser versorgt werden. Das Bundesland strebt hierfür den Status einer Modellregion an.",
-      "thema": "Wissen & Alltag",
-      "stimmung": "gut",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/endometriose-pilotregion-saarland-100.html"
-    },
-    {
-      "id": "el-nino-suedamerika",
-      "titel": "Klimaphänomen El Niño führt zu Extremwetter in Südamerika",
-      "zusammenfassung": "Heftige Hitzewellen und schwere Überschwemmungen belasten derzeit mehrere Länder in Südamerika. Verantwortlich dafür sind die besonders starken Auswirkungen von El Niño.",
-      "thema": "Wissen & Alltag",
-      "stimmung": "belastend",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/amerika/suedamerika-el-nino-100.html"
-    },
-    {
-      "id": "escooter-unfaelle-rlp",
-      "titel": "Zahl der E-Scooter-Unfälle in Rheinland-Pfalz gestiegen",
-      "zusammenfassung": "Statistiken zeigen einen kontinuierlichen Anstieg von Verletzungen im Zusammenhang mit E-Scootern in Rheinland-Pfalz. Experten mahnen zu erhöhter Vorsicht im Straßenverkehr.",
-      "thema": "Wissen & Alltag",
-      "stimmung": "belastend",
-      "quelle": "SWR Aktuell RLP",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcDlXTTRDZ0JsaVdtM1lLemJEM1ZpdmwycFRZTnlmQW15RmtIaE5fVGdOT1o3Z0JiUU1PeDh4T2VLX29YTVR1ZE9QN1Q0UzhYbWNiYWNwSU9DUHZNcncyODRYb1FTcHF3WEIzWjZqV2sxX2xIWkVFZWN5dmswWVl4VFlLTnBXSFlGc2lUb0d2aV9GYjJucWJZ"
-    },
-    {
-      "id": "dali-ausstellung-mosel",
-      "titel": "Salvador-Dalí-Ausstellung macht Moselort erneut zum Kunst-Hotspot",
-      "zusammenfassung": "Eine neue Kunstausstellung mit Werken von Salvador Dalí zieht in der kommenden Saison wieder zahlreiche Besucher an die Mosel und stärkt die kulturelle Präsenz der Region.",
-      "thema": "Wissen & Alltag",
-      "stimmung": "gut",
-      "quelle": "Volksfreund",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZlVkcU95NkpTaFRsTW5RNkM0bmdrM0VIOUFsaUg3dFhseVJwa0JmTEJIaldITVRhVmxBd05pOThiUWZWZXR2alUwMzkyeGo3Z3V4SFFvOUVoUWZ3RTludGhiZzJQTG9VcEVqUm13VHhXTFl2cDFjMXdzY0V0cFRRalF2ZzhJSk1sbUZjNWlRRnlEc1owMkxqZ2J2S3"
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/weihnachten-geschenke-umtausch-rueckgabe-weiterverkauf-100.html"
     }
   ],
-  "generiert_am": "2026-12-27T11:39:15.925212+00:00"
+  "generiert_am": "2026-12-27T20:15:30.029124+00:00"
 }
