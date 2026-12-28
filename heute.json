@@ -1,79 +1,88 @@
 {
-  "datum": "27.12.2026",
+  "datum": "28.12.2026",
   "ausgabe": "Abend-Ausgabe",
   "meldungen": [
     {
-      "id": "glaswerk-hunsrueck-investition",
-      "titel": "Millioneninvestition stärkt Glaswerk im Hunsrück",
-      "zusammenfassung": "Ein Unternehmer investiert zwölf Millionen Euro in ein Glaswerk im Hunsrück. Damit soll der Standort langfristig gesichert und modernisiert werden.",
-      "thema": "Regional",
-      "stimmung": "gut",
-      "quelle": "SWR Aktuell RLP",
-      "url": "https://www.swr.de/swraktuell/rheinland-pfalz/hunsrueck/glaswerk-hunsrueck-investition-100.html"
-    },
-    {
-      "id": "wertstoffhoefe-bad-kreuznach-bargeld",
-      "titel": "Wertstoffhöfe in Bad Kreuznach stellen auf unbare Zahlung um",
-      "zusammenfassung": "Ab Januar akzeptieren die Wertstoffhöfe in Bad Kreuznach kein Bargeld mehr. Bürger müssen künftig mit Karte oder anderen elektronischen Zahlungsmitteln bezahlen.",
-      "thema": "Regional",
-      "stimmung": "neutral",
-      "quelle": "Netz Trends",
-      "url": "https://www.netztrends.de/wertstoffhoefe-bad-kreuznach-bargeldlos-100.html"
-    },
-    {
-      "id": "dachstuhlbrand-planig",
-      "titel": "Dachstuhlbrand in Bad Kreuznach-Planig hinterlässt unbewohnbares Haus",
-      "zusammenfassung": "Bei einem Brand in einem Wohnteil im Stadtteil Planig ist erheblicher Schaden entstanden. Das Gebäude ist nach dem Feuer vorerst nicht mehr bewohnbar.",
-      "thema": "Regional",
-      "stimmung": "belastend",
-      "quelle": "Rhein-Zeitung",
-      "url": "https://www.rhein-zeitung.de/region/bad-kreuznach/dachstuhlbrand-planig-haus-unbewohnbar-100.html"
-    },
-    {
-      "id": "ukraine-angriffe-bilanz",
-      "titel": "Erneut Tote bei Luftangriffen in der Ukraine",
-      "zusammenfassung": "Bei neuen Angriffen in der Ukraine sind mindestens zwölf Menschen ums Leben gekommen. Die ukrainische Seite setzte nach eigenen Angaben erstmals eine selbst entwickelte ballistische Rakete ein.",
+      "id": "us-angriff-kuba-voelkerrecht",
+      "titel": "Bundesregierung bezweifelt Völkerrechtstreue bei US-Angriff auf Kuba",
+      "zusammenfassung": "Die Bundesregierung sieht in dem militärischen Schlag der USA gegen Kuba einen möglichen Verstoß gegen das Völkerrecht. Insbesondere wird auf das in der UN-Charta verankerte Gewaltverbot verwiesen.",
       "thema": "Politik",
       "stimmung": "belastend",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html"
+      "url": "https://www.tagesschau.de/ausland/amerika/us-angriff-kuba-reaktionen-100.html"
     },
     {
-      "id": "serbien-praesidentschaftswahl",
-      "titel": "Präsidentschaftswahl in Serbien nach Regierungswechsel",
-      "zusammenfassung": "Nach dem Rücktritt von Aleksandar Vucic wählen die Bürger in Serbien heute ein neues Staatsoberhaupt. Als Favorit gilt der Kandidat der studentischen Reformbewegung.",
-      "thema": "Politik",
-      "stimmung": "neutral",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html"
-    },
-    {
-      "id": "dihk-konjunkturumfrage-industrie",
-      "titel": "Jeder vierte Industriebetrieb plant Stellenabbau",
-      "zusammenfassung": "Hohe Energiekosten und anhaltende Bürokratie belasten die deutsche Industrie schwer. Laut einer Umfrage erwägt jeder vierte Betrieb den Abbau von Arbeitsplätzen.",
+      "id": "arbeitsmarkt-prognose-2027",
+      "titel": "Bundesagentur für Arbeit rechnet 2027 mit angespanntem Arbeitsmarkt",
+      "zusammenfassung": "Wegen anhaltenden Stellenabbaus in der Industrie und zu wenigen Ausbildungsplätzen blickt die Bundesagentur auf einen schwierigen Arbeitsmarkt. Es wird mit rund drei Millionen Arbeitssuchenden gerechnet.",
       "thema": "Wirtschaft",
       "stimmung": "belastend",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/dihk-stellenabbau-2027-100.html"
+      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/arbeitsmarkt-2027-angespannt-nahles-100.html"
     },
     {
-      "id": "iss-reparatur-kuehlsystem",
-      "titel": "Astronauten starten neuen Reparaturversuch an der ISS",
-      "zusammenfassung": "Nach einem gescheiterten Anlauf an Heiligabend haben Astronauten auf der Raumstation einen neuen Versuch zur Reparatur eines defekten Kühlsystems begonnen. Die Arbeiten dauern an.",
-      "thema": "Technik",
+      "id": "ruestungsexporte-rekord-2026",
+      "titel": "Deutschland genehmigt 2026 Rüstungsexporte in Rekordsumme",
+      "zusammenfassung": "Mit Genehmigungen im Wert von rund 20,71 Milliarden Euro verzeichnet die Bundesregierung einen Höchststand bei Rüstungsausfuhren. Größter Empfänger bleibt die Ukraine.",
+      "thema": "Politik",
       "stimmung": "neutral",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-100.html"
+      "url": "https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html"
     },
     {
-      "id": "weihnachtsgeschenke-umtausch-regeln",
-      "titel": "Umgang mit unpassenden Weihnachtsgeschenken",
-      "zusammenfassung": "Nicht jedes Weihnachtsgeschenk trifft den Geschmack des Beschenkten. Verbraucherschützer informieren über die gesetzlichen Regelungen und Kulanzen beim Umtausch im Handel.",
+      "id": "ki-chatbots-fake-science",
+      "titel": "Recherche zeigt Verbreitung gefälschter Forschung in KI-Chatbots",
+      "zusammenfassung": "Journalistische Untersuchungen belegen, wie leicht erfundene Studien und fiktive Wissenschaftler in die Ausgaben von KI-Systemen gelangen. Dies wirft Fragen zur Verlässlichkeit von Sprachmodellen auf.",
+      "thema": "Technik",
+      "stimmung": "belastend",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/investigativ/ndr/fake-science-ki-chatbots-100.html"
+    },
+    {
+      "id": "bahn-baustellen-kritik",
+      "titel": "Bundesnetzagentur kritisiert Baustellen-Management der Deutschen Bahn",
+      "zusammenfassung": "Die Koordination von Gleisbaustellen sorgt nach Ansicht der Bundesnetzagentur für erhebliche Mängel im Betriebsablauf. Fahrgäste müssen sich weiterhin auf spürbare Einschränkungen einstellen.",
+      "thema": "Wirtschaft",
+      "stimmung": "belastend",
+      "quelle": "Deutschlandfunk",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeGtLcXRLaDVmV2k5TVEyY3MzYWtyVldPZWtVRV9ER1BTcG5TVTBRZDF0UzIwczF4cEMwdGIxekJhY1BKZHF6VW5vdGF2Z2p0THpOZ3ZfNkxqS2dvWG5FSENyaXI2Zi10MXB3cGl2RHpiZmlJOVJIY3VYZl9JWEMxTjQwd0pjdmtza0g0a2dqekhETnUyTHhackVSRHRvYlA5WklYV3Zpa19Hb1JIV3c?oc=5"
+    },
+    {
+      "id": "silvester-feuerwerk-regeln",
+      "titel": "Überblick zu rechtlichen Vorgaben für Silvester-Pyrotechnik",
+      "zusammenfassung": "Vor dem offiziellen Verkaufsstart von Feuerwerk für den Privatgebrauch erinnert die Politik an geltende Bestimmungen. Dabei geht es vor allem um Verbotszonen und Sicherheitsregeln.",
       "thema": "Wissen & Alltag",
       "stimmung": "neutral",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/weihnachten-geschenke-umtausch-rueckgabe-weiterverkauf-100.html"
+      "url": "https://www.tagesschau.de/inland/innenpolitik/boellern-feuerwerk-silvester-was-ist-erlaubt-100.html"
+    },
+    {
+      "id": "buendelchestag-hunsrueck",
+      "titel": "Traditioneller Bündelchestag lockt Menschen im Hunsrück an die frische Luft",
+      "zusammenfassung": "Zahlreiche Wanderer nutzen den Feiertag in der Region für organisierte Touren und Treffen. Die traditionellen Veranstaltungen bieten Raum für Geselligkeit zwischen den Jahren.",
+      "thema": "Regional",
+      "stimmung": "gut",
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdTBpYVFlQ2x4dDVqNDNoWlowTDhyaHZ2M0prYVc2RlVUQk81LVNzdy1fNFhfNHFEbjZ4Q19CSjV4TmZkcm9DNjVLeVphalViUW5VVlJHQ3NuS2syVHBkMlJ1VDg2Qjhrem9pNldGVUd2N0pjaEgyYjZ4cm03ZUhLWGVNX2lTcTJQMHZqTlRCYm9SQVd2X2EybUVteFVJYXNUWUtPR3RRM1VKSjFqcmc?oc=5"
+    },
+    {
+      "id": "landwirtschaftsmesse-trier-2027",
+      "titel": "Landwirtschaftsmesse Trier 2027 vermeldet vollständige Platzvergabe",
+      "zusammenfassung": "Alle verfügbaren Standflächen für die kommende Fachmesse in Trier sind bereits vergeben. Veranstalter werten das große Interesse als Zeichen einer stabilen Planungsphase in der Branche.",
+      "thema": "Regional",
+      "stimmung": "gut",
+      "quelle": "Wochenspiegel",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTjUzeW9QUEFNdDQzZ204RzR1dDQ3c28wNzNOSWJJVEZwMVI1c0FHbTkxSUxQVkpkMnlpU2tIaFoxSjZzeEp5enVUWHhCOTZLSWJlTnlBb1BadUNhMFU4ekxpajk5RmxlUk1FMW5TOUNqS1B5N1RHVWJtbzliYWdwaEdFeGZtemt0dHpYUk52MjR3TS0yUEFxSkRTUGlSQXo0Vjl4QTdmcVdKU2g0b0sxV2lIaVZtTzlZWEV6Tw?oc=5"
+    },
+    {
+      "id": "sirenen-regelung-trier-saarburg",
+      "titel": "Kreis Trier-Saarburg kündigt neue Regelung für Sirenenalarm an",
+      "zusammenfassung": "Ab dem kommenden Jahr greift im Landkreis eine überarbeitete Alarmierungsordnung für die Sirenenanlagen. Damit sollen Abläufe im Katastrophenschutz vereinheitlicht und modernisiert werden.",
+      "thema": "Regional",
+      "stimmung": "neutral",
+      "quelle": "Wochenspiegel",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONEpETnFTYmh3aWEyeUUxeEJ0dkdwbk5mS0l6NE0xZ1l5MFVoN0tPekIyQXJPLURrSnpVTDRXbWlYbmZtT0ZTTHEtQ2RidHd2ZC1zVlFnQk9NV0FpN0NOaDJodnBGeTVJTlJtMk1sX1NGQzhVRGhMaFlZUmd0X3paaGNCU0pzUl8zWXljbzRwdkRXaGw4elVuWGNYZUhEaDJWdlVuZXota2cxZFpCVl93MUhmZE5JS3lSU1ZLWlhLOA?oc=5"
     }
   ],
-  "generiert_am": "2026-12-27T20:15:30.029124+00:00"
+  "generiert_am": "2026-12-28T13:59:08.909524+00:00"
 }
