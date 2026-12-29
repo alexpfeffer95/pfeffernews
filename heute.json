@@ -1,223 +1,97 @@
 {
   "datum": "29.12.2026",
-  "ausgabe": "Morgen-Ausgabe",
+  "ausgabe": "Abend-Ausgabe",
   "meldungen": [
     {
-      "id": "hahn-investitionen-2026",
-      "titel": "Flughafen Hahn: Eigentümer Triwo halbiert Verluste und investiert weiter",
-      "zusammenfassung": "Die Triwo AG konnte die Verluste am Flughafen Hahn im abgelaufenen Geschäftsjahr deutlich reduzieren. Das Unternehmen kündigte an, trotz schwieriger Rahmenbedingungen weiter in den Standort investieren zu wollen.",
-      "thema": "Regional",
-      "stimmung": "neutral",
-      "quelle": "SWR Aktuell RLP",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPLXlvVFNBYm1abS1RNVJRSTR0ak1VNUV0SXN2bXRVWnVQSFVveml3MTU4eDctN291WnJmTGxBUEc5Z01MU3UtZ1Q0T29fZ0tIdmNQdnZMSjhmcnBxckNOTGtWS0dWOHhBSGJ6OFYxeTNTYmJkeTBKNVZ1MFZ0NnBDRWpzbE9BTE5iVklCR1BVSFp6MEJxUjMtQWNiX3NqZ0hiWFoxVS1xR2pFc3V2Um1kenRUU055X0ZHY3otR2dHRmd6NDZjSXhmT1lOTXpUWjhIaXJuTW5kcmh5UQ?oc=5"
-    },
-    {
-      "id": "bundeswehr-sammlung-landrat",
-      "titel": "Volksbund-Sammlung: Landrat würdigt große Spendenbereitschaft",
-      "zusammenfassung": "Zum Abschluss der diesjährigen Haussammlung des Volksbundes Deutsche Kriegsgräberfürsorge hat der zuständige Landrat die Solidarität der Bürger hervorgehoben. Die gesammelten Mittel fließen direkt in die Pflege und den Erhalt von Gedenkstätten.",
-      "thema": "Regional",
-      "stimmung": "gut",
-      "quelle": "Wochenspiegel",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNGNkaVBMMTNjZ0k5c1ItcW9NRFRlTzlLVVZjcDJHOXZGeV9ud3lZR3hiSWU4VFpVLUhTWmpydzByS19KLXdOWVZXc3RrdGFFYUhZN0NSaHdnWFhVU2l5XzNpU2lVYl9oX29TcHQ5ZEQzdE1fakZKdGVxUFJoZDVLVlJ0Ym5jRF8xSFhBSWpWNl9TNDlvbVhQOGlReDA4Yi1SbXRiaGY5bFR5eWpSdzJTYUVMa1ZOQlNwWXYxd3R4LTd4Nm8?oc=5"
-    },
-    {
-      "id": "sirenen-trier-saarburg",
-      "titel": "Kreis Trier-Saarburg: Neue Regelung für Sirenenalarm ab 2027",
-      "zusammenfassung": "Ab dem kommenden Jahr tritt im Kreis Trier-Saarburg ein überarbeitetes Konzept für den Zivilschutz und die Warnung der Bevölkerung in Kraft. Damit sollen die Abläufe bei Großeinsätzen und Gefahrenlagen weiter vereinheitlicht werden.",
-      "thema": "Regional",
-      "stimmung": "neutral",
-      "quelle": "Wochenspiegel",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONEpETnFTYmh3aWEyeUUxeEJ0dkdwbk5mS0l6NE0xZ1l5MFVoN0tPekIyQXJPLURrSnpVTDRXbWlYbmZtT0ZTTHEtQ2RidHd2ZC1zVlFnQk9NV0FpN0NOaDJodnBGeTVJTlJtMk1sX1NGQzhVRGhMaFlZUmd0X3paaGNCU0pzUl8zWXljbzRwdkRXaGw4elVuWGNYZUhEaDJWdlVuZXota2cxZFpCVl93MUhmZE5JS3lSU1ZLWlhLOA?oc=5"
-    },
-    {
-      "id": "ki-chatbot-stadtverwaltung",
-      "titel": "Neuer KI-Chatbot unterstützt auf der Website der Stadtverwaltung",
-      "zusammenfassung": "Ein digitaler Assistent soll künftig Fragen von Bürgerinnen und Bürgern rund um die Uhr beantworten. Das System wurde integriert, um den Zugang zu Verwaltungsinformationen zu erleichtern.",
-      "thema": "Regional",
-      "stimmung": "gut",
-      "quelle": "Wochenspiegel",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNl9QRFdaTVBlVmlQU2N0UGJxSFdoR3RRaUhwYU1RVFdxZlhINVFhTjl6a3pHRUlPSUhnNV9lRFdNY3IwTy1OQTNXRk8tM2lQa0VjM2piUzg3ZHhGYWxYam9tX0xTeHpSRmxhU0Q5d2RVdnN5T0RKV3hDUllySW9kcWQxeENHZndNX2dXaGtLNmh5V29YRWFQTk16YlBOeUJWenZkY1l1bEFidkhEZ0VIRnF0M1k?oc=5"
-    },
-    {
-      "id": "landwirtschaftsmesse-trier-2027",
-      "titel": "Landwirtschaftsmesse Trier 2027: Alle Standflächen bereits vergeben",
-      "zusammenfassung": "Die kommende Landwirtschaftsmesse in Trier stößt in der Branche auf ein enorm hohes Interesse. Sämtliche Ausstellungsflächen sind nach Angaben der Veranstalter bereits Monate im Voraus vollständig ausgebucht.",
-      "thema": "Regional",
-      "stimmung": "gut",
-      "quelle": "Wochenspiegel",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTjUzeW9QUEFNdDQzZ204RzR1dDQ3c28wNzNOSWJJVEZwMVI1c0FHbTkxSUxQVkpkMnlpU2tIaFoxSjZzeEp5enVUWHhCOTZLSWJlTnlBb1BadUNhMFU4ekxpajk5RmxlUk1FMW5TOUNqS1B5N1RHVWJtbzliYWdwaEdFeGZtemt0dHpYUk52MjR3TS0yUEFxSkRTUGlSQXo0Vjl4QTdmcVdKU2g0b0sxV2lIaVZtTzlZWEV6Tw?oc=5"
-    },
-    {
-      "id": "bundesligaspiel-ulm-trier",
-      "titel": "Ratiopharm Ulm entscheidet BBL-Partie gegen Gladiators Trier knapp für sich",
-      "zusammenfassung": "Die VET-CONCEPT Gladiators Trier haben sich am 13. Spieltag der Basketball-Bundesliga geschlagen geben müssen. Nach einer umkämpften Partie hieß es am Ende 90:85 für die Gastgeber aus Ulm.",
-      "thema": "Regional",
-      "stimmung": "neutral",
-      "quelle": "sport.de",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOU12dzRyQkg3OTR2QXdYeXNfSDNyV0lMWWpVT0FVYm5aaUtQMUU4UW40bXhhZFRjOTlObXRmMWpPWUVHLWxzUXVoeXNmUXRQTnAxUzk2S2VWbHVEV2JaUng4UmhicVAwalBkS0pkTVNHZm5STGFPMHdORno4cW1GWkkyOXF0cDY0RjV1MF81aW5iREY1Y1NDem5nUXhQWVd4XzBJODdyM1hmT2l4djBkZUFjUGY?oc=5"
-    },
-    {
-      "id": "brand-muelheim-kaerlich",
-      "titel": "Modegeschäft in Mülheim-Kärlich nach Großbrand vollständig zerstört",
-      "zusammenfassung": "Ein Gebäude im Gewerbegebiet von Mülheim-Kärlich ist durch ein heftiges Feuer komplett ausgebrannt. Die Feuerwehr war im Großeinsatz, um ein Übergreifen der Flammen auf Nachbargebäude zu verhindern.",
-      "thema": "Regional",
-      "stimmung": "belastend",
-      "quelle": "SWR Aktuell RLP",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaU1CNERQUE91emtnZlpiX0VVZzczSzdVcDB3Y0lydFNIOS1uUlNzalFnVldNTWREOEtnT0JUZU1ZLUN3cUtYNFlrYVJPNFNfV2k3ZG0xbHZUWVdnYlFDeWJmSW01cGpWa0lIRFFFaXM0dFUxbkYzVGlLa3JqRTd4OV9JSFA1Y2NOOEtRVE1JUXZnMEVzNWtTTEpEWEdldTZZd2lNTkhISXdBaHo4dlR5UDVVVVNYNGI3b29v?oc=5"
-    },
-    {
-      "id": "weihnachtsbaum-entsorgung-region",
-      "titel": "Nach den Feiertagen: Kommunen organisieren Abholung von Weihnachtsbäumen",
-      "zusammenfassung": "In vielen Städten und Gemeinden der Region laufen die Vorbereitungen für die Entsorgung der ausgedienten Weihnachtsbäume. Die örtlichen Entsorger haben dazu Sammelstellen eingerichtet oder feste Abholtermine bekannt gegeben.",
-      "thema": "Regional",
-      "stimmung": "neutral",
-      "quelle": "Volksfreund",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbnF0SGs4YUtoX0xOeWIxamo4OHBqYnlrQXFMMDFVd25VeU9nQ25uVXBtek1TWm5qT1J6aU9oQTNlRmIzZXluU2k4Z2M0REp4aUlxbk45RmFXWTl6enkyZWdRdWxWY1ZVN2w0S25EbTJGNkN5bW9GRzhYeVdtQVlibVdJWlhyXzFXOHhQekl6eWVhaWtVWWZHbDc2enzwZl9kZ0NjSG5MUThLRWZzX2JXY0YwS21DNjFsYVZTOG1zZ2pRZ2JmTFBEdTVMejBMUQ?oc=5"
-    },
-    {
-      "id": "usa-kuba-angriff-reaktionen",
-      "titel": "Bundesregierung fordert Aufklärung nach US-Militärschlag gegen Kuba",
-      "zusammenfassung": "Nach den US-Angriffen auf Ziele in Kuba hat die Bundesregierung eine diplomatische Klärung gefordert. Mehrere Politiker äußerten zudem Bedenken hinsichtlich der Vereinbarkeit mit dem Völkerrecht.",
+      "id": "kuba-krise-uno",
+      "titel": "Sondersitzung des UN-Sicherheitsrats nach US-Militärschlag gegen Kuba",
+      "zusammenfassung": "Nach dem US-Angriff auf Kuba hat der UN-Sicherheitsrat eine Dringlichkeitssitzung abgehalten. Während Washington von einer notwendigen Maßnahme spricht, hagelt es international Kritik und Zweifel an der offiziellen Bedrohungslage.",
       "thema": "Politik",
       "stimmung": "belastend",
-      "quelle": "Tagesschau",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeURTM3BXTnBQTTlVbEFxRGM1TjRKSC1wajlEbUprNzhCLTNqRmRFVmpoN251dDJFVXJoaGJ1V0RGaWRrZ2gtelhRV3lhcWQ4VjVKYk9sclpWbWhqNjdOZi1aMmxHYUg3OE1DajRSYS1NQ1FzSVV4T1Z5MXpXbWlkSlpkajlwZkZIdnN3MW1ZRzdxejhITktaS2p0d00tbm5NVTAydjZOd0lDVkZOQWdJZXVKS0JoZDVM?oc=5"
+      "quelle": "Deutschlandfunk",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZ1h6MURCRmxnbllqRkt4TGdMYnFqUVUxV0Yzb3hqR2NpVnNQVzRKSVRWZ3RBZWo5SW00R1doQVhueTltY0ttYlJjMzhqNG5Wdk1nQThqeGc1MFNMY3JnbFFtSUUwWkZhNmItWG1naXdQVjJ1NDBURTJwck9zSFhnbGhEWkpVQnpoUUxPanZtRmNmamxyVDRESzBRN3"
     },
     {
-      "id": "putin-stubb-telefonat-flugkoerper",
-      "titel": "Russischer Präsident Putin spricht im Fall finnischen Luftraums von Störung",
-      "zusammenfassung": "Nach dem Eindringen eines Marschflugkörpers in den finnischen Luftraum hat Wladimir Putin in einem Gespräch mit dem finnischen Staatschef Bedauern geübt. Als Ursache wurde ein technisches Problem genannt.",
+      "id": "gefangeneraustausch-ukraine",
+      "titel": "Ukraine und Russland kündigen weiteren Gefangenenaustausch an",
+      "zusammenfassung": "Bis zum Jahreswechsel sollen im Rahmen einer neuen Vereinbarung rund 1.400 Soldaten in ihre Heimat zurückkehren können. Der Austausch wurde erneut durch die USA vermittelt.",
       "thema": "Politik",
-      "stimmung": "neutral",
-      "quelle": "Tagesschau",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZGt6NXJpdEs5NnVoczZuSHBnRVNtaWJFWmhSalN6ZVc1SUFsT28ycVRkeWo3aHRPdVBvOFpWUS1KM2JJaUh4dC1Wa0U3cHkxbHlxSlFvdlNqdHVBNGZpQ3ZVYjd1bmhpWFpXWklvZzBwZmhEZXgwLWR1ZE5EZGpld2Fodm5NdDBVN2xTbTdUMGl2UlRyd2NuaXc5TFBPdnZ4R2kzcnF6dlU4d1pXZ3YxMUVhUUVRbjM1?oc=5"
-    },
-    {
-      "id": "fico-besuch-moskau",
-      "titel": "Slowakischer Regierungschef Fico reist zu Gesprächen nach Moskau",
-      "zusammenfassung": "Der slowakische Ministerpräsident Fico ist zu einem Treffen mit dem russischen Präsidenten Putin zusammengekommen. Dabei ging es um bilaterale Beziehungen und die geltenden EU-Sanktionen.",
-      "thema": "Politik",
-      "stimmung": "neutral",
-      "quelle": "Tagesschau",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQTlFTkE1OC1RU0hSc1AzZ2lFSWhBb0lmSldLX3VVSUpyMXplYjdXdDhNWGlGc2p6bXhYNmJaNnZseEFzczRzVjJxSWF0OGJ5VGtxNWxxQVFLMXZxamYtNVFIOVBrUjhaYVZicnRuWTRrUjQ3dEhLU1Rqc2lIX0JDQl9FcXZoUXg2V2Y2Q3pxekFRWExYa0twc2dJQ011eEpxQkJ3NzIwbU8tYlJHM0ZQNw?oc=5"
-    },
-    {
-      "id": "israel-proteste-kommission",
-      "titel": "Israelische Regierung kündigt Untersuchungskommission zu Ausschreitungen an",
-      "zusammenfassung": "Angesichts wiederkehrender gewaltsamer Auseinandersetzungen bei politischen Protesten will die Regierung in Israel eine Untersuchungskommission einsetzen. Ziel ist die Aufarbeitung der Vorkommnisse.",
-      "thema": "Politik",
-      "stimmung": "belastend",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-212.html"
-    },
-    {
-      "id": "dax-trotz-kuba-krise",
-      "titel": "Deutscher Aktienindex zeigt sich von geopolitischen Spannungen unbeeindruckt",
-      "zusammenfassung": "Trotz der Eskalation um Kuba und neuer Handelsunsicherheiten hat der DAX seinen Aufwärtstrend fortgesetzt. Börsianer werteten die Widerstandskraft als Zeichen stabiler Markterwartungen.",
-      "thema": "Wirtschaft",
       "stimmung": "gut",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-kuba-100.html"
+      "url": "https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html"
     },
     {
-      "id": "lufthansa-tarifkompromiss-abgelehnt",
-      "titel": "Flugbegleiter stimmen gegen aktuellen Lufthansa-Tarifkompromiss",
-      "zusammenfassung": "Die Mitglieder der Gewerkschaft UFO haben das ausgehandelte Tarifergebnis mit der Lufthansa mehrheitlich abgelehnt. Damit stehen die Verhandlungen vor einer neuen Runde.",
-      "thema": "Wirtschaft",
-      "stimmung": "belastend",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/lufthansa-ufo-tarifstreit-flugbegleiter-100.html"
-    },
-    {
-      "id": "biontech-umbau-krebsforschung",
-      "titel": "BioNTech fokussiert sich stärker auf Onkologie und personelle Neuausrichtung",
-      "zusammenfassung": "Das Mainzer Biotech-Unternehmen treibt seinen strategischen Wandel voran. Neben veränderten Nachfragemengen bei Impfstoffen liegt der Schwerpunkt künftig verstärkt auf der Erforschung von Krebstherapien.",
-      "thema": "Wirtschaft",
-      "stimmung": "neutral",
-      "quelle": "SWR Aktuell RLP",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObXBNeXhyRHNwX056RmxTeS1rRzExWFY5Yk1ZYnNlT0hpOFlobmNfZlNNZ1kydVoxNDFPREo2Qk1ITzdJQVE4VDYydkhoLUd5VXlKQlMtVFZPaFZCbUdIYUdINm5ZcjkzaXByX3g5NXZDNmV1ckQwLTExVWFocUFtRnZ1ZmRFQTR2OEtTYjhwWWcwWmFyaTBqMVh2M1dGUmVHTUFSUWxqdi1BLXJSQVE?oc=5"
-    },
-    {
-      "id": "wirtschaftswachstum-stimmung",
-      "titel": "Leichtes Wirtschaftswachstum in Deutschland sorgt noch für wenig Optimismus",
-      "zusammenfassung": "Die deutsche Wirtschaft verzeichnet nach einer längeren Phase der Stagnation wieder ein moderates Plus. Eine spürbare Aufbruchsstimmung bei Unternehmen und Verbrauchern bleibt jedoch vorerst aus.",
+      "id": "altersvorsorgedepot-2027",
+      "titel": "Staatliche Förderung für Aktiensparen startet im kommenden Jahr",
+      "zusammenfassung": "Ab Januar unterstützt der Staat den Aufbau von Wertpapiersparplänen als neue Säule der Altersvorsorge. Das Modell soll langfristig die bisherige Riester-Rente ablösen.",
       "thema": "Wirtschaft",
       "stimmung": "neutral",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/wirtschaftswachstum-optimismus-100.html"
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/altersvorsortedepot-rente-aktienmarkt-100.html"
     },
     {
-      "id": "coinbase-cyberangriff",
-      "titel": "Kryptobörse Coinbase meldet Sicherheitsvorfall über die Feiertage",
-      "zusammenfassung": "Die Handelsplattform Coinbase ist nach eigenen Angaben Ziel eines Cyberangriffs geworden. Technische Teams arbeiteten umgehend daran, die Systeme zu sichern und das Ausmaß zu analysieren.",
-      "thema": "Technik",
-      "stimmung": "belastend",
-      "quelle": "Heise Tech",
-      "url": "https://www.heise.de/news/Waehrend-der-Weihnachtstage-Kryptoboerse-Coinbase-erleidet-Cyberangriff-11572151.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
-    },
-    {
-      "id": "yotpo-datenabfluss-kunden",
-      "titel": "Sicherheitsvorfall beim Dienstleister Yotpo betrifft weltweite Online-Kunden",
-      "zusammenfassung": "Ein Datenleck bei dem Dienstleister hat auch Kundendaten bekannter Marken wie IKEA und Flaconi offengelegt. Betroffene Unternehmen wurden informiert, um entsprechende Schutzmaßnahmen einzuleiten.",
-      "thema": "Technik",
-      "stimmung": "belastend",
-      "quelle": "Heise Tech",
-      "url": "https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
-    },
-    {
-      "id": "niederlande-meta-brillen",
-      "titel": "Niederlande verhängen Verkaufsverbot für bestimmte Meta-Datenbrillen",
-      "zusammenfassung": "Die Datenschutzbehörden in den Niederlanden untersagen den Verkauf und die Bilddatenverarbeitung von ausgewählten Meta-Brillen. Begründet wird der Schritt mit unzureichendem Schutz der Privatsphäre.",
-      "thema": "Technik",
-      "stimmung": "neutral",
-      "quelle": "Heise Tech",
-      "url": "https://www.heise.de/news/Niederlande-Verkaufsverbot-fuer-Meta-Brillen-Verarbeitungsverbot-fuer-Bilddaten-11571571.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
-    },
-    {
-      "id": "govee-schwachstelle-konten",
-      "titel": "Schwachstellen bei Smart-Home-Anbieter Govee gefährdeten Millionen Konten",
-      "zusammenfassung": "Sicherheitsforscher haben erhebliche Mängel in der Infrastruktur des Herstellers Govee entdeckt. Die Lücken hätten potenziell den Zugriff auf zahlreiche Nutzerkonten ermöglichen können.",
-      "thema": "Technik",
-      "stimmung": "belastend",
-      "quelle": "Heise Tech",
-      "url": "https://www.heise.de/news/Govee-Schwachstellen-erlaubten-Uebernahme-von-14-8-Millionen-Nutzerkonten-11569273.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
-    },
-    {
-      "id": "silvester-boellern-regeln",
-      "titel": "Verkauf von Silvesterfeuerwerk startet: Bundweiter Überblick zu Vorschriften",
-      "zusammenfassung": "Mit dem Beginn des offiziellen Verkaufs von Pyrotechnik erinnert das Innenministerium an die geltenden Sicherheitsregeln. In bestimmten Bereichen wie historischen Altstädten gilt ein generelles Abbrennverbot.",
-      "thema": "Wissen & Alltag",
+      "id": "bsw-bundespraesident-kujat",
+      "titel": "BSW nominiert Ex-General Harald Kujat für Bundespräsidentenwahl",
+      "zusammenfassung": "Das Bündnis Sahra Wagenknecht schickt den ehemaligen Generalinspekteur der Bundeswehr ins Rennen um das Amt des Bundespräsidenten. Die Wahl findet im Februar statt.",
+      "thema": "Politik",
       "stimmung": "neutral",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/boellern-feuerwerk-silvester-was-ist-erlaubt-100.html"
+      "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-kujat-bundespraesident-100.html"
     },
     {
-      "id": "winterausfluege-zwischen-den-jahren",
-      "titel": "Wanderwege und Ausflugsziele in Rheinland-Pfalz laden zu Spaziergängen ein",
-      "zusammenfassung": "Die Tage zwischen den Feiertagen nutzen viele Menschen für Ausflüge in die Natur. Regionale Tourismusverbände verzeichnen einen guten Zuspruch auf winterlichen Wanderwegen.",
+      "id": "vornamen-ranking-2026",
+      "titel": "Noah und Sophia bleiben Deutschlands beliebteste Vornamen",
+      "zusammenfassung": "Im bundesweiten Namensranking für das Jahr 2026 belegen Noah und Sophia erneut die ersten Plätze. Während sich an der Spitze wenig ändert, zeigen die Bundesländer deutlich mehr Vielfalt.",
       "thema": "Wissen & Alltag",
       "stimmung": "gut",
-      "quelle": "SWR Aktuell RLP",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMm5USE9NaXBDSVEzaVhmLVZXMllwdGdremhzU040b1BjeUwwbmVGVXhHbVRMYjlXVWhxZEVtamUySHVFcUNLdTg1Rk9SUS1BX1V2NTJycjBMRFBrT3lITHN2d2draC13T2kyLXZ5UHZWWVN2dllEcVdFajU5d2ZNYm9VSDhTc0UwNy1OLTBtN2RjblVINWJtS0E2RmRESGxEVXR1dlBxaldRZGM?oc=5"
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/beliebte-vornamen-ranking-2026-100.html"
     },
     {
-      "id": "fuehrerschein-senioren-faq",
-      "titel": "Sicher im Straßenverkehr: Fragen und Antworten zum Thema Fahrtauglichkeit im Alter",
-      "zusammenfassung": "Angesichts der demografischen Entwicklung rückt die Fahrtauglichkeit älterer Verkehrsteilnehmer stärker in den Fokus. Experten geben Rat zu freiwilligen Checks, Präventionsangeboten und gesetzlichen Regelungen.",
-      "thema": "Wissen & Alltag",
-      "stimmung": "neutral",
-      "quelle": "SWR Aktuell RLP",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNb0xlSnlFSUxkQ3RnRXNCdEtVbDduN2tRS3FoeFk4XzVQckdvajBJclF3M3JOY2tVVnF5RlVzYWlFS0R3c1VReXg3WS1PdGYxSXdTOUt2R1hRbGR0MFk3MFJFdjFDelBjb1AyMFdEUjlPOUs1N3ZRM0FsUWFRLUZRdFUzbVFLRkFPSlpjWW1JckZ5OFhRMzVEZTF1Q08zOTVycXJ1d3RxNnlXM3VvVFlSajFyVm5vZVRnbTlhY2k5eGxlaHJtMXMyUjdlc1UxNnB2dENjaHpRYUpJTjJENngtUw?oc=5"
-    },
-    {
-      "id": "klimawandel-studie-alltag",
-      "titel": "Wissenschaftler mahnen konzertiertes Handeln beim Klimaschutz an",
-      "zusammenfassung": "Forschende betonen in aktuellen Analysen, dass langfristige Maßnahmen gegen die Erderwärmung trotz politischer Hürden notwendig bleiben. Der Fokus müsse verstärkt auf konkreter Umsetzung liegen.",
-      "thema": "Wissen & Alltag",
+      "id": "whatsapp-alternative-elterngruppen",
+      "titel": "Chaos Computer Club empfiehlt Alternativen zu WhatsApp für Elterngruppen",
+      "zusammenfassung": "Angesichts datenschutzrechtlicher Bedenken rät der Chaos Computer Club dazu, in schulischen und privaten Elterngruppen auf sicherere Messengerdienste umzusteigen.",
+      "thema": "Technik",
       "stimmung": "neutral",
       "quelle": "Deutschlandfunk",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdERtNHFkS0RLQ1R5c25mQmpZbXU3MjRRckxfc1lPNWVrU0JnaGRtNkRrTEhYTVgtaVFJUXhYLTFtRTd0TERuaFpmcVVZSkdwUGh3bG1iMThkMTBnbGFfVHgwdmNvYmFnTlc0ZkdkMTgzV2ZsT3Z1M3NleHZRaFR6N2ROQ1FmTEFNXzVYMlN4U3JDMWF4SzZ3WTNPem5YcmVn?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTVAwRGdlTERCVnlkOGFFU0tGaG5TX3I4Tll3WHZNTHZXLXYtbkdLb2VPTWxOdzE3a1V5N21UdVlSWFRZRG1ZRk5zVEVaNjBjaEcyeWNQR202YXNPOFRFc0xQQ1phUV9Sa05oY3IwUE83VE4tbGh6Z1MwZnhrSW9HQTVtUGI3cTVIcmR2c1dPYXpfd2ZGMHRxLUMzX2"
+    },
+    {
+      "id": "leverkusen-hauseinsturz",
+      "titel": "Zwei Tote nach Hauseinsturz in Leverkusen – Rettungskräfte im Einsatz",
+      "zusammenfassung": "Nach dem Einsturz eines Wohnhauses in Leverkusen wurden zwei Menschen tot geborgen. Die Suche nach weiteren möglichen Vermissten dauert an.",
+      "thema": "Wissen & Alltag",
+      "stimmung": "belastend",
+      "quelle": "Deutschlandfunk",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYTFyMm1ROF9RNzIwNnY2WHlTQmV0R2VESTBEMC1vOWlBNGJ0R3ZBeGpiT3RoQnA0SnJMMGY1ZkIzUzJkNzhudHBOTE1KRHBrUERVRnlkQVZ0d3JTWHlQWGwxRVhMa21WRzFsa1VGN2xTYmtPaV9pSzFBUFVpdnRGaTFnaDlYVjducnpiWHVnQkVmd1RNQWQ1RkVWQ1"
+    },
+    {
+      "id": "wittlich-netto-neubau",
+      "titel": "Discounter plant Neubau in der Wittlicher Friedrichstraße",
+      "zusammenfassung": "In Wittlich prüft das Unternehmen Netto konkrete Pläne für ein größeres Bauvorhaben in der Innenstadt. Bislang ist unklar, ob ein Umbau oder ein kompletter Neubau realisiert wird.",
+      "thema": "Regional",
+      "stimmung": "neutral",
+      "quelle": "Regional Hunsrück & Trier",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRzdhRGJWRUFXV0NhVVI0S05Pb0xNc25VZV9CdHNaa3VQUGVFY1BHbVBFY24ydjJIWnlrdTRKMktjdll0NlpBMHRfdno4LVZuTmtacVIzNEdQUVRxaXAxcTE4cjBKNmNUSl9yZ0dnV19xQ1VtNHRvaDNEYTZSUzNWWFJ6TGJiUWUxV0IxQnNWSkFMZGw1cG9ZYVczS0"
+    },
+    {
+      "id": "bad-kreuznach-notschlafstelle",
+      "titel": "Bad Kreuznach eröffnet neue Notschlafstelle für Obdachlose",
+      "zusammenfassung": "Um Menschen ohne festen Wohnsitz vor den niedrigen Temperaturen zu schützen, hat Bad Kreuznach eine Kälte-Notschlafstelle eingerichtet. Das Angebot soll während der Wintermonate unkomplizierte Hilfe bieten.",
+      "thema": "Regional",
+      "stimmung": "gut",
+      "quelle": "Regional Hunsrück & Trier",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRDRxZFRHM0ZvWlNzcHA0cFB1ZlRsNmlkX0U5MkNvTklYVV9Zalh4OW5ONF93TEZKMGdueVZ1ckpfa0I4ZURZRnFWV2lONTc4TXlZVFpXQlB6OVdjbDNHdExRZVRBU243WXIxWnp3R3dRYlI0MC1JbG8tVjgxZV9nNDExNnllWWp6OUhHWFhfaHlUaXB6ME9ybmxfel"
+    },
+    {
+      "id": "bundesgartenschau-hunsrück",
+      "titel": "Millionenförderung für BUGA29-Projekte im Rhein-Hunsrück-Kreis",
+      "zusammenfassung": "Für Vorbereitungen und Maßnahmen im Zusammenhang mit der Bundesgartenschau 2029 fließen rund 14,4 Millionen Euro in den Rhein-Hunsrück-Kreis. Damit sollen regionale Infrastrukturprojekte gestärkt werden.",
+      "thema": "Regional",
+      "stimmung": "gut",
+      "quelle": "Regional Hunsrück & Trier",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcVhJNlJmcU54T1NhSUVTSzZzbWxCSG9tMklsWFhyejFjS3RuUE9rZ29GbTlZWnRrOVQtU05ydlI5elFBbFN2WmtLdGlCTTZCRTdJZ0ZjaHpzX1BsSERzbjBnSXNoSEhNbXBBV0dyYjBnbUFVNFF2RmdFTzlnLU1vd2JXRDZLajlZOWZrOHhxR01DWUVkOVdha3lzSH"
     }
   ],
-  "generiert_am": "2026-12-29T00:20:45.058804+00:00"
+  "generiert_am": "2026-12-29T13:23:22.310859+00:00"
 }
