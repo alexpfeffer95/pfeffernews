@@ -3,95 +3,86 @@
   "ausgabe": "Abend-Ausgabe",
   "meldungen": [
     {
-      "id": "kuba-krise-uno",
-      "titel": "Sondersitzung des UN-Sicherheitsrats nach US-Militärschlag gegen Kuba",
-      "zusammenfassung": "Nach dem US-Angriff auf Kuba hat der UN-Sicherheitsrat eine Dringlichkeitssitzung abgehalten. Während Washington von einer notwendigen Maßnahme spricht, hagelt es international Kritik und Zweifel an der offiziellen Bedrohungslage.",
-      "thema": "Politik",
-      "stimmung": "belastend",
-      "quelle": "Deutschlandfunk",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZ1h6MURCRmxnbllqRkt4TGdMYnFqUVUxV0Yzb3hqR2NpVnNQVzRKSVRWZ3RBZWo5SW00R1doQVhueTltY0ttYlJjMzhqNG5Wdk1nQThqeGc1MFNMY3JnbFFtSUUwWkZhNmItWG1naXdQVjJ1NDBURTJwck9zSFhnbGhEWkpVQnpoUUxPanZtRmNmamxyVDRESzBRN3"
-    },
-    {
-      "id": "gefangeneraustausch-ukraine",
-      "titel": "Ukraine und Russland kündigen weiteren Gefangenenaustausch an",
-      "zusammenfassung": "Bis zum Jahreswechsel sollen im Rahmen einer neuen Vereinbarung rund 1.400 Soldaten in ihre Heimat zurückkehren können. Der Austausch wurde erneut durch die USA vermittelt.",
-      "thema": "Politik",
+      "id": "iss-kuehlpumpe-reparatur",
+      "titel": "Erfolgreicher Außeneinsatz: ISS-Astronauten reparieren Kühlpumpe",
+      "zusammenfassung": "Nach dem Ausfall eines Kühlkreislaufs an der Internationalen Raumstation haben Astronauten den Schaden bei drei Außeneinsätzen behoben. Beide Kreisläufe funktionieren nun wieder einwandfrei.",
+      "thema": "Wissen & Alltag",
       "stimmung": "gut",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html"
+      "url": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-104.html"
     },
     {
-      "id": "altersvorsorgedepot-2027",
-      "titel": "Staatliche Förderung für Aktiensparen startet im kommenden Jahr",
-      "zusammenfassung": "Ab Januar unterstützt der Staat den Aufbau von Wertpapiersparplänen als neue Säule der Altersvorsorge. Das Modell soll langfristig die bisherige Riester-Rente ablösen.",
+      "id": "kuba-un-kritik-reaktionen",
+      "titel": "Kuba-Angriff: Scharfe Kritik an den USA im UN-Sicherheitsrat",
+      "zusammenfassung": "Bei einer Sondersitzung des UN-Sicherheitsrats haben China und Russland das Vorgehen der USA gegen Kuba scharf verurteilt. Die US-Regierung verteidigte den Militärschlag indes weiterhin.",
+      "thema": "Politik",
+      "stimmung": "belastend",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-104.html"
+    },
+    {
+      "id": "altersarmut-hoehepunkt",
+      "titel": "Altersarmut in Deutschland auf neuem Höchststand",
+      "zusammenfassung": "Mehr als 773.000 Seniorinnen und Senioren in Deutschland sind mittlerweile auf Sozialhilfe angewiesen. Das ist der höchste jemals gemessene Wert in diesem Bereich.",
+      "thema": "Wirtschaft",
+      "stimmung": "belastend",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/rente-altersarmut-deutschland-100.html"
+    },
+    {
+      "id": "spanien-regierungsbildung-feijoo",
+      "titel": "Spaniens König beauftragt Konservativen Feijóo mit Regierungsbildung",
+      "zusammenfassung": "In Spanien steht ein politischer Machtwechsel bevor, nachdem König Felipe VI. den Chef der Volkspartei mit der Regierungsbildung betraut hat. Offen ist noch die Rolle der rechten Vox-Partei.",
+      "thema": "Politik",
+      "stimmung": "neutral",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/europa/spanien-regierungsbildung-fejioo-100.html"
+    },
+    {
+      "id": "galeria-insolvenzverfahren-januar",
+      "titel": "Insolvenzverfahren für Warenhauskette Galeria startet im Januar",
+      "zusammenfassung": "Die Entscheidung über die Zukunft der verbliebenen Galeria-Standorte fällt im kommenden Januar. Der Insolvenzverwalter prüft derzeit erste Angebote potenzieller Investoren.",
       "thema": "Wirtschaft",
       "stimmung": "neutral",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/altersvorsortedepot-rente-aktienmarkt-100.html"
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/galeria-insolvenz-106.html"
     },
     {
-      "id": "bsw-bundespraesident-kujat",
-      "titel": "BSW nominiert Ex-General Harald Kujat für Bundespräsidentenwahl",
-      "zusammenfassung": "Das Bündnis Sahra Wagenknecht schickt den ehemaligen Generalinspekteur der Bundeswehr ins Rennen um das Amt des Bundespräsidenten. Die Wahl findet im Februar statt.",
-      "thema": "Politik",
-      "stimmung": "neutral",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-kujat-bundespraesident-100.html"
-    },
-    {
-      "id": "vornamen-ranking-2026",
-      "titel": "Noah und Sophia bleiben Deutschlands beliebteste Vornamen",
-      "zusammenfassung": "Im bundesweiten Namensranking für das Jahr 2026 belegen Noah und Sophia erneut die ersten Plätze. Während sich an der Spitze wenig ändert, zeigen die Bundesländer deutlich mehr Vielfalt.",
-      "thema": "Wissen & Alltag",
-      "stimmung": "gut",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/beliebte-vornamen-ranking-2026-100.html"
-    },
-    {
-      "id": "whatsapp-alternative-elterngruppen",
-      "titel": "Chaos Computer Club empfiehlt Alternativen zu WhatsApp für Elterngruppen",
-      "zusammenfassung": "Angesichts datenschutzrechtlicher Bedenken rät der Chaos Computer Club dazu, in schulischen und privaten Elterngruppen auf sicherere Messengerdienste umzusteigen.",
+      "id": "anthropic-claude-ueberwachung",
+      "titel": "Anthropic zieht umstrittene Überwachungsfunktion zurück",
+      "zusammenfassung": "Nach Vorwürfen bezüglich möglicher Spyware-Funktionen hat das KI-Unternehmen Anthropic eine geplante Funktion für seinen KI-Assistenten Claude vorerst gestoppt.",
       "thema": "Technik",
       "stimmung": "neutral",
-      "quelle": "Deutschlandfunk",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTVAwRGdlTERCVnlkOGFFU0tGaG5TX3I4Tll3WHZNTHZXLXYtbkdLb2VPTWxOdzE3a1V5N21UdVlSWFRZRG1ZRk5zVEVaNjBjaEcyeWNQR202YXNPOFRFc0xQQ1phUV9Sa05oY3IwUE83VE4tbGh6Z1MwZnhrSW9HQTVtUGI3cTVIcmR2c1dPYXpfd2ZGMHRxLUMzX2"
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
     },
     {
-      "id": "leverkusen-hauseinsturz",
-      "titel": "Zwei Tote nach Hauseinsturz in Leverkusen – Rettungskräfte im Einsatz",
-      "zusammenfassung": "Nach dem Einsturz eines Wohnhauses in Leverkusen wurden zwei Menschen tot geborgen. Die Suche nach weiteren möglichen Vermissten dauert an.",
-      "thema": "Wissen & Alltag",
+      "id": "gladiators-trier-bbl-sieg",
+      "titel": "Basketball-Bundesliga: Gladiators Trier besiegen Mitteldeutschen BC",
+      "zusammenfassung": "Mit einer starken Mannschaftsleistung und Rückkehrer Clay Guillozet haben die Gladiators Trier einen klaren Heimsieg in der BBL gefeiert und ihre Mini-Krise beendet.",
+      "thema": "Regional",
+      "stimmung": "gut",
+      "quelle": "Sportschau",
+      "url": "https://www.sportschau.de/regional/swr/swr-gladiators-trier-ueberrennen-den-mitteldeuetschen-bc-100.html"
+    },
+    {
+      "id": "biontech-idar-oberstein-abbau",
+      "titel": "Hunderte Jobverluste bei BioNTech in Idar-Oberstein",
+      "zusammenfassung": "Am Standort Idar-Oberstein verlieren rund 440 Mitarbeiterinnen und Mitarbeiter im Zuge von Umstrukturierungen ihre Arbeitsplätze. Gewerkschaften sprechen von einem schweren Schlag für die Region.",
+      "thema": "Regional",
       "stimmung": "belastend",
-      "quelle": "Deutschlandfunk",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYTFyMm1ROF9RNzIwNnY2WHlTQmV0R2VESTBEMC1vOWlBNGJ0R3ZBeGpiT3RoQnA0SnJMMGY1ZkIzUzJkNzhudHBOTE1KRHBrUERVRnlkQVZ0d3JTWHlQWGwxRVhMa21WRzFsa1VGN2xTYmtPaV9pSzFBUFVpdnRGaTFnaDlYVjducnpiWHVnQkVmd1RNQWQ1RkVWQ1"
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://www.swr.de/swraktuell/rheinland-pfalz/trier/biontech-arbeitsplaetze-abbau-idar-oberstein-100.html"
     },
     {
-      "id": "wittlich-netto-neubau",
-      "titel": "Discounter plant Neubau in der Wittlicher Friedrichstraße",
-      "zusammenfassung": "In Wittlich prüft das Unternehmen Netto konkrete Pläne für ein größeres Bauvorhaben in der Innenstadt. Bislang ist unklar, ob ein Umbau oder ein kompletter Neubau realisiert wird.",
+      "id": "bistum-trier-studie-missbrauch",
+      "titel": "Neue Studie zu sexuellem Missbrauch im Bistum Trier vorgestellt",
+      "zusammenfassung": "Eine wissenschaftliche Untersuchung arbeitet langjähriges Vertuschen und Schweigen bei Missbrauchsfällen im Bistum Trier auf. Betroffene fordern Konsequenzen und eine transparente Aufarbeitung.",
       "thema": "Regional",
-      "stimmung": "neutral",
-      "quelle": "Regional Hunsrück & Trier",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRzdhRGJWRUFXV0NhVVI0S05Pb0xNc25VZV9CdHNaa3VQUGVFY1BHbVBFY24ydjJIWnlrdTRKMktjdll0NlpBMHRfdno4LVZuTmtacVIzNEdQUVRxaXAxcTE4cjBKNmNUSl9yZ0dnV19xQ1VtNHRvaDNEYTZSUzNWWFJ6TGJiUWUxV0IxQnNWSkFMZGw1cG9ZYVczS0"
-    },
-    {
-      "id": "bad-kreuznach-notschlafstelle",
-      "titel": "Bad Kreuznach eröffnet neue Notschlafstelle für Obdachlose",
-      "zusammenfassung": "Um Menschen ohne festen Wohnsitz vor den niedrigen Temperaturen zu schützen, hat Bad Kreuznach eine Kälte-Notschlafstelle eingerichtet. Das Angebot soll während der Wintermonate unkomplizierte Hilfe bieten.",
-      "thema": "Regional",
-      "stimmung": "gut",
-      "quelle": "Regional Hunsrück & Trier",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRDRxZFRHM0ZvWlNzcHA0cFB1ZlRsNmlkX0U5MkNvTklYVV9Zalh4OW5ONF93TEZKMGdueVZ1ckpfa0I4ZURZRnFWV2lONTc4TXlZVFpXQlB6OVdjbDNHdExRZVRBU243WXIxWnp3R3dRYlI0MC1JbG8tVjgxZV9nNDExNnllWWp6OUhHWFhfaHlUaXB6ME9ybmxfel"
-    },
-    {
-      "id": "bundesgartenschau-hunsrück",
-      "titel": "Millionenförderung für BUGA29-Projekte im Rhein-Hunsrück-Kreis",
-      "zusammenfassung": "Für Vorbereitungen und Maßnahmen im Zusammenhang mit der Bundesgartenschau 2029 fließen rund 14,4 Millionen Euro in den Rhein-Hunsrück-Kreis. Damit sollen regionale Infrastrukturprojekte gestärkt werden.",
-      "thema": "Regional",
-      "stimmung": "gut",
-      "quelle": "Regional Hunsrück & Trier",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcVhJNlJmcU54T1NhSUVTSzZzbWxCSG9tMklsWFhyejFjS3RuUE9rZ29GbTlZWnRrOVQtU05ydlI5elFBbFN2WmtLdGlCTTZCRTdJZ0ZjaHpzX1BsSERzbjBnSXNoSEhNbXBBV0dyYjBnbUFVNFF2RmdFTzlnLU1vd2JXRDZLajlZOWZrOHhxR01DWUVkOVdha3lzSH"
+      "stimmung": "belastend",
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://www.swr.de/swraktuell/rheinland-pfalz/trier/studie-sexueller-missbrauch-bistum-trier-aufarbeitung-100.html"
     }
   ],
-  "generiert_am": "2026-12-29T13:23:22.310859+00:00"
+  "generiert_am": "2026-12-29T21:57:49.519624+00:00"
 }
