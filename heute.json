@@ -1,88 +1,223 @@
 {
-  "datum": "29.12.2026",
-  "ausgabe": "Abend-Ausgabe",
+  "datum": "30.12.2026",
+  "ausgabe": "Morgen-Ausgabe",
   "meldungen": [
     {
-      "id": "iss-kuehlpumpe-reparatur",
-      "titel": "Erfolgreicher Außeneinsatz: ISS-Astronauten reparieren Kühlpumpe",
-      "zusammenfassung": "Nach dem Ausfall eines Kühlkreislaufs an der Internationalen Raumstation haben Astronauten den Schaden bei drei Außeneinsätzen behoben. Beide Kreisläufe funktionieren nun wieder einwandfrei.",
-      "thema": "Wissen & Alltag",
+      "id": "reg-trier-boellerverbot",
+      "titel": "Silvester in Trier: Böllerverbot am Hauptmarkt",
+      "zusammenfassung": "Die Stadt Trier hat für den Hauptmarkt ein Böllerverbot erlassen. Die Einsatzkräfte wurden für den Jahreswechsel zusätzlich verstärkt.",
+      "thema": "Regional",
+      "stimmung": "neutral",
+      "quelle": "Wochenspiegel",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZU5SenVKdlNPRE11bmRTME5YMzIyR1ZRc2hneG9oZ2g3Sllpa0pCbXNoSWNlZGk5OXpCUlVsSWNsWDdtVDd0RmNQX3BZNFZkYmJ5VnlYdjljSmNOUDhWVHBzTGFWUFpGRmZlQkxqMU1Vd2dVd1FBNXdtYWNZYmdvaHdtc2p0bU5jSEVIbEgxMFdmcjd6RzM1X0IzWk1MQXJ6U1pXQWZKR3ltZHE4THFDOUVNVG4zcVowcEhTanViNDRTWGp3Wk5tQ2ZaWFVwcFg3SzhZb2xGVQ?oc=5"
+    },
+    {
+      "id": "reg-hunsrueck-universitaet",
+      "titel": "Chinesische Universität prüft Büro im Hunsrück",
+      "zusammenfassung": "Eine Hochschule aus China erwägt die Eröffnung eines Standorts im Hunsrück. In der Region wird das Vorhaben kontrovers diskutiert.",
+      "thema": "Regional",
+      "stimmung": "neutral",
+      "quelle": "SWR",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ0MyQ1ZacndfTVFCY3RhTGNaQ0ZqOUNJc2thTlJOM2RydFdtWUpOTEdYSUYzTkFCSVNYZG54aU5PekFzVXNqMFZmUnltZzVfaEU2OTZHZU85Yl92aWtxcC1wVDZOZWFXY1hLaGRlbGl2Z1FabGZrQThmV2Z1WnRJU0U3QlFLTkN5ZkNTbk9nQXNYVTJPVUdTMDdXNUx5S2I1THNoRFpSNVlNaVFhN3FmaHllaW9EczdmaGZ6bnFRY0pmSUxzV244LQ?oc=5"
+    },
+    {
+      "id": "reg-trier-nachhaltigkeit",
+      "titel": "Bistum Trier legt ersten Nachhaltigkeitsbericht vor",
+      "zusammenfassung": "Erstmals hat das Bistum Trier einen umfassenden Bericht zur ökologischen und sozialen Nachhaltigkeit veröffentlicht. Damit will die Diözese ihre Klimaziele transparent machen.",
+      "thema": "Regional",
+      "stimmung": "neutral",
+      "quelle": "Domradio.de",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbXZLY1prSm5mZHo0TXptUHBVdU1rV0NmWEoybV9kXzAtTG1OS0ZGX1otM3JNQ19MODVrLXBmamdGUWw1cF9sNGFNOUM4T1JHRkZsV0NDSzlkOHZxWU1MUUhCVm1xdXpGaGVTUUdfUm4wTWRDUThhMWNWRFU1MjR6V0ptYmxpcVk0N3djeDhfVGdmMkQ3U2dNTkhlSQ?oc=5"
+    },
+    {
+      "id": "reg-bad-kreuznach-cafe",
+      "titel": "Konditorei Andrae übernimmt Traditionscafé",
+      "zusammenfassung": "In Bad Kreuznach gibt es einen Betreiberwechsel für das bekannte Café Wahl. Die Konditorei Andrae führt den Betrieb ab sofort fort.",
+      "thema": "Regional",
+      "stimmung": "gut",
+      "quelle": "Wochenspiegel",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPa0Mzdy1WbVlFd3d1WXhxcDFnTTNieUU0eEM2d3oxTExDSVByUEJoREdqMUdGOWxCdVZ6LU9RSkZ0R0RDamRtcHlCa1hTSTNSb2RRMC1VRWU0alNDZXBRSXlGaWR0QkF1NzNpY3FNSXBkZDRJU195cmN6elZhOXZDVE9XRnVfUURadFRPanY3My1UMFFvbGJqaHM2Nz0?oc=5"
+    },
+    {
+      "id": "reg-bahn-sanierung",
+      "titel": "Bahnstrecke zwischen Boppard und Mainz gesperrt",
+      "zusammenfassung": "Trotz der Verschiebung einer größeren Generalsanierung kommt es auf der Bahnstrecke zwischen Mainz und Boppard zu baubedingten Streckensperrungen.",
+      "thema": "Regional",
+      "stimmung": "belastend",
+      "quelle": "SWR",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPazV1TEVFcjZraU5rY0pfMDJNVXFmOFZvTUppa2RHUDRSbjQwS0hlR1NlRldJTlZTMV93d2tnM1o3aVY4NDdmYXc5c0ExWXd4UURDVjU2c2lCb2h3Y3FKMTZjOFJDQ0R5dUdnT1dHMFdoTTFwSURMYTdTYUFXYzUzdnRNeGEwZWFEWXBkUGtTeEg3aEVfcXJKbDNfei1vRk1BTHdLOFJB?oc=5"
+    },
+    {
+      "id": "reg-eifel-boeller",
+      "titel": "Debatte über Böllertourismus in der Eifel",
+      "zusammenfassung": "Da in Teilen des benachbarten Auslands strengere Regeln gelten, zieht es manche Feuerwerkskäufer in Grenzgemeinden. Die Eifelregion verzeichnet dadurch vermehrt Tagestouristen.",
+      "thema": "Regional",
+      "stimmung": "neutral",
+      "quelle": "SWR",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZTEwR2ZmZlBMMVN2bEZacm1IdTMxS3VhOFVkZjZteDl0Wk1NT19vSE05bksyLW5yS0RZUm81dk1EVnVfYmN2Z2toTVNYbWpjMmFNbWptdkJlOElXS2IzWTAtLURLcGV6YUdORzJCV3RhWmRKUUxIVC1IWkpBcUh2c1pwRWVJWFZwTm5PYjdSRHk3RlN1V0stMDFoZWtPRF9IYWg0?oc=5"
+    },
+    {
+      "id": "reg-grenzkontrollen",
+      "titel": "OVG Koblenz stuft Grenzkontrollen als rechtmäßig ein",
+      "zusammenfassung": "Das Oberverwaltungsgericht Koblenz hat entschieden, dass die stationären Grenzkontrollen zu Luxemburg rechtens sind. Geklagt hatten Pendler gegen die Kontrollpraxis.",
+      "thema": "Regional",
+      "stimmung": "neutral",
+      "quelle": "SWR",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWU95WnQtaTFhVjJtU0hJZmhVQ0VnZ0htei1kTnZpejBzclBVcWRxZHVYT3FoYTkta3pMTE15VWgxLWpkY1ZrU0VXTFN6Ulg0RW00QnpPZUpuc1hVeGJhMDM3LVg2cXlUSUl3TzVyWHFfVEJfbkhHT0JFMW5rUXhNZ3hwRDc5TEVSWTJJajZlamJqMFhpUnNlRjBwUklwanBsQ3hCVGpudHZndmo3NkNTaXlvQUh2V2k4em9xUUJPOEZfUQ?oc=5"
+    },
+    {
+      "id": "pol-asylverfahren",
+      "titel": "Bundesverfassungsgericht stärkt Rechte von Asylbewerberinnen",
+      "zusammenfassung": "Das Bundesverfassungsgericht hat den Klagen von zwei Frauen stattgegeben, deren Asylanträge am Frankfurter Flughafen abgelehnt worden waren. Es sah das Recht auf effektiven Rechtsschutz verletzt.",
+      "thema": "Politik",
+      "stimmung": "neutral",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/bundesverfassungsgericht-asylverfahren-flughafen-100.html"
+    },
+    {
+      "id": "pol-sabotageverdacht",
+      "titel": "Bundesanwaltschaft ermittelt wegen geplanter Brandanschläge",
+      "zusammenfassung": "Die Ermittlungsbehörden gehen dem Verdacht nach, dass zwei aus Lettland stammende Personen einen Brandanschlag auf ein Ingenieurbüro in Baden-Württemberg im Auftrag Russlands vorbereitet haben.",
+      "thema": "Politik",
+      "stimmung": "belastend",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/letten-sabotageverdacht-bundesanwaltschaft-100.html"
+    },
+    {
+      "id": "pol-cdu-sachsen-anhalt",
+      "titel": "Herausforderungen für die CDU durch Minderheitsregierung",
+      "zusammenfassung": "Die Situation in Sachsen-Anhalt birgt politische Risiken für die Bundes-CDU. Beobachter analysieren mögliche Auswirkungen auf zukünftige Koalitionen und Wahlkämpfe.",
+      "thema": "Politik",
+      "stimmung": "neutral",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/cdu-dilemma-ausbilck-2027-100.html"
+    },
+    {
+      "id": "pol-kuba-angriff",
+      "titel": "Reaktionen auf US-Militärschlag gegen Ziele in Kuba",
+      "zusammenfassung": "Der US-Angriff auf Kuba stößt international auf Kritik. Während die Bundesregierung den Schritt kritisch bewertet und einen möglichen Völkerrechtsbruch sieht, streben die USA nach eigenen Angaben keinen Machtwechsel durch Vorherrschaft an.",
+      "thema": "Politik",
+      "stimmung": "belastend",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html"
+    },
+    {
+      "id": "pol-tuerkei-s400",
+      "titel": "Russisches Flugabwehrsystem aus der Türkei abgezogen",
+      "zusammenfassung": "Das jahrelang zwischen Ankara und Washington umstrittene S-400-Waffensystem wurde aus der Türkei entfernt. Der Schritt könnte den Weg für neue Rüstungsdeals ebnen.",
+      "thema": "Politik",
       "stimmung": "gut",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-104.html"
+      "url": "https://www.tagesschau.de/ausland/europa/tuerkei-russisches-luftabwehrsystem-100.html"
     },
     {
-      "id": "kuba-un-kritik-reaktionen",
-      "titel": "Kuba-Angriff: Scharfe Kritik an den USA im UN-Sicherheitsrat",
-      "zusammenfassung": "Bei einer Sondersitzung des UN-Sicherheitsrats haben China und Russland das Vorgehen der USA gegen Kuba scharf verurteilt. Die US-Regierung verteidigte den Militärschlag indes weiterhin.",
-      "thema": "Politik",
-      "stimmung": "belastend",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-104.html"
-    },
-    {
-      "id": "altersarmut-hoehepunkt",
-      "titel": "Altersarmut in Deutschland auf neuem Höchststand",
-      "zusammenfassung": "Mehr als 773.000 Seniorinnen und Senioren in Deutschland sind mittlerweile auf Sozialhilfe angewiesen. Das ist der höchste jemals gemessene Wert in diesem Bereich.",
+      "id": "wi-inflation-2027",
+      "titel": "Währungshüter erwarten neuen Inflationsschub",
+      "zusammenfassung": "Europäische Notenbanker prognostizieren für das kommende Jahr einen anziehenden Preisdruck. Für Verbraucher in Deutschland gilt ein erneuter Anstieg der Lebenshaltungskosten als sicher.",
       "thema": "Wirtschaft",
       "stimmung": "belastend",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/rente-altersarmut-deutschland-100.html"
+      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-inflationsrate-ezb-prognose-100.html"
     },
     {
-      "id": "spanien-regierungsbildung-feijoo",
-      "titel": "Spaniens König beauftragt Konservativen Feijóo mit Regierungsbildung",
-      "zusammenfassung": "In Spanien steht ein politischer Machtwechsel bevor, nachdem König Felipe VI. den Chef der Volkspartei mit der Regierungsbildung betraut hat. Offen ist noch die Rolle der rechten Vox-Partei.",
-      "thema": "Politik",
-      "stimmung": "neutral",
+      "id": "wi-dax-jahresende",
+      "titel": "DAX verzeichnet leichten Endspurt zum Jahresende",
+      "zusammenfassung": "Entgegen vorherigen Befürchtungen konnte der Deutsche Aktienindex zum Jahresausklang noch einmal moderat zulegen. Insgesamt blicken die Börsen auf ein turbulentes Jahr zurück.",
+      "thema": "Wirtschaft",
+      "stimmung": "gut",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/spanien-regierungsbildung-fejioo-100.html"
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html"
     },
     {
-      "id": "galeria-insolvenzverfahren-januar",
-      "titel": "Insolvenzverfahren für Warenhauskette Galeria startet im Januar",
-      "zusammenfassung": "Die Entscheidung über die Zukunft der verbliebenen Galeria-Standorte fällt im kommenden Januar. Der Insolvenzverwalter prüft derzeit erste Angebote potenzieller Investoren.",
+      "id": "wi-spritpreise",
+      "titel": "Tankstellenverband prognostiziert Preissprung bei Kraftstoffen",
+      "zusammenfassung": "Autofahrer müssen sich zum Jahreswechsel auf höhere Kosten für Benzin und Diesel einstellen. Der Tankstellenverband rechnet mit spürbaren Preiserhöhungen an den Zapfsäulen.",
+      "thema": "Wirtschaft",
+      "stimmung": "belastend",
+      "quelle": "Deutschlandfunk",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb1B0c2FMX2RQSHMzb2p2Q3NOWGFmTEIzWU9xSFFHTnhBX1hYb0s0djRpWUVJYWJnUUY5ZjVVV3RZTEFpcHRzenNrMktnZHVlTnF4QWpzeDZBakh0cmk4a2U0OVFRT3NEQnJPbkhQYVNWVDRMWnZyZWxBUFRlVU9Rbk8tM2NaVDdTM09lOW1MTzQ2Uy1yTGRmWU1TbEdSQTJOdGZnRFJiTWJHYVdyTFRtWjln?oc=5"
+    },
+    {
+      "id": "wi-steuern-truger",
+      "titel": "Wirtschaftsweiser hält Steuererhöhungen für kaum vermeidbar",
+      "zusammenfassung": "Angesichts anhaltender Haushaltslücken für kommende Jahre hält der Sachverständigenrat Steueranpassungen für realistisch. Die Koalition hatte zuvor bereits mühsam über den Etat verhandelt.",
       "thema": "Wirtschaft",
       "stimmung": "neutral",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/galeria-insolvenz-106.html"
+      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/truger-steuererhoehungen-100.html"
     },
     {
-      "id": "anthropic-claude-ueberwachung",
-      "titel": "Anthropic zieht umstrittene Überwachungsfunktion zurück",
-      "zusammenfassung": "Nach Vorwürfen bezüglich möglicher Spyware-Funktionen hat das KI-Unternehmen Anthropic eine geplante Funktion für seinen KI-Assistenten Claude vorerst gestoppt.",
+      "id": "tech-google-ki",
+      "titel": "Quellcode zweier Google-KI-Modelle entwendet",
+      "zusammenfassung": "Bei einem Sicherheitsvorfall ist der Quellcode von zwei künstlichen Intelligenzen bei Google abgeflossen. Das Unternehmen analysiert derzeit die Hintergründe des Angriffs.",
+      "thema": "Technik",
+      "stimmung": "belastend",
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/Angriff-auf-Google-Code-zweier-KI-Modelle-entwendet-11573337.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+    },
+    {
+      "id": "tech-anthropic-claude",
+      "titel": "Anthropic zieht Überwachungsfunktion nach Kritik zurück",
+      "zusammenfassung": "Nach vorherigen Vorwürfen bezüglich möglicher Spyware-Funktionen hat der KI-Entwickler Anthropic eine entsprechende Komponente für seinen Assistenten Claude wieder entfernt.",
       "thema": "Technik",
       "stimmung": "neutral",
       "quelle": "Heise Tech",
       "url": "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
     },
     {
-      "id": "gladiators-trier-bbl-sieg",
-      "titel": "Basketball-Bundesliga: Gladiators Trier besiegen Mitteldeutschen BC",
-      "zusammenfassung": "Mit einer starken Mannschaftsleistung und Rückkehrer Clay Guillozet haben die Gladiators Trier einen klaren Heimsieg in der BBL gefeiert und ihre Mini-Krise beendet.",
-      "thema": "Regional",
-      "stimmung": "gut",
-      "quelle": "Sportschau",
-      "url": "https://www.sportschau.de/regional/swr/swr-gladiators-trier-ueberrennen-den-mitteldeuetschen-bc-100.html"
+      "id": "tech-niederlande-meta",
+      "titel": "Niederlande verhängen Verkaufsverbot für Meta-Brillen",
+      "zusammenfassung": "Die niederländischen Behörden haben den Verkauf bestimmter Datenbrillen von Meta gestoppt. Grund sind Bedenken hinsichtlich der Verarbeitung von Bildmaterial und des Datenschutzes.",
+      "thema": "Technik",
+      "stimmung": "neutral",
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/Niederlande-Verkaufsverbot-fuer-Meta-Brillen-Verarbeitungsverbot-fuer-Bilddaten-11571571.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
     },
     {
-      "id": "biontech-idar-oberstein-abbau",
-      "titel": "Hunderte Jobverluste bei BioNTech in Idar-Oberstein",
-      "zusammenfassung": "Am Standort Idar-Oberstein verlieren rund 440 Mitarbeiterinnen und Mitarbeiter im Zuge von Umstrukturierungen ihre Arbeitsplätze. Gewerkschaften sprechen von einem schweren Schlag für die Region.",
-      "thema": "Regional",
+      "id": "tech-coinbase-hack",
+      "titel": "Kryptobörse Coinbase meldet Cyberangriff",
+      "zusammenfassung": "Die Handelsplattform Coinbase ist während der Weihnachtstage Opfer eines IT-Sicherheitsvorfalls geworden. Details zum genauen Schadensausmaß werden noch geprüft.",
+      "thema": "Technik",
       "stimmung": "belastend",
-      "quelle": "SWR Aktuell RLP",
-      "url": "https://www.swr.de/swraktuell/rheinland-pfalz/trier/biontech-arbeitsplaetze-abbau-idar-oberstein-100.html"
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/Waehrend-der-Weihnachtstage-Kryptoboerse-Coinbase-erleidet-Cyberangriff-11572151.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
     },
     {
-      "id": "bistum-trier-studie-missbrauch",
-      "titel": "Neue Studie zu sexuellem Missbrauch im Bistum Trier vorgestellt",
-      "zusammenfassung": "Eine wissenschaftliche Untersuchung arbeitet langjähriges Vertuschen und Schweigen bei Missbrauchsfällen im Bistum Trier auf. Betroffene fordern Konsequenzen und eine transparente Aufarbeitung.",
-      "thema": "Regional",
+      "id": "alltag-silvester-alternativen",
+      "titel": "Diskussion über Alternativen zum klassischen Feuerwerk",
+      "zusammenfassung": "Umwelt- und Sicherheitsaspekte sorgen zum Jahreswechsel erneut für Diskussionen über den privaten Gebrauch von Böllern. Alternativen wie Licht- und Lasershows gewinnen an Zuspruch.",
+      "thema": "Wissen & Alltag",
+      "stimmung": "neutral",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/silvester-feuerwerk-alternativen-100.html"
+    },
+    {
+      "id": "alltag-ccc-whatsapp",
+      "titel": "Chaos Computer Club empfiehlt Alternativen zu WhatsApp für Elterngruppen",
+      "zusammenfassung": "Der Chaos Computer Club rät dazu, bei der Organisation von Schulen und Kitas auf datenschutzfreundlichere Messengerdienste auszuweichen. Gängige Plattformen stünden oft in der Kritik.",
+      "thema": "Wissen & Alltag",
+      "stimmung": "neutral",
+      "quelle": "Deutschlandfunk",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTVAwRGdlTERCVnlkOGFFU0tGaG5TX3I4Tll3WHZNTHZXLXYtbkdLb2VPTWxOdzE3a1V5N21UdVlSWFRZRG1ZRk5zVEVaNjBjaEcyeWNQR202YXNPOFRFc0xQQ1phUV9Sa05oY3IwUE83VE4tbGh6Z1MwZnhrSW9HQTVtUGI3cTVIcmR2c1dPYXpfd2ZGMHRxLUMzX2J4Y1dPeWh2ZWRRUmpQNEloTmZ5cHVtaw?oc=5"
+    },
+    {
+      "id": "alltag-facharzt-debatte",
+      "titel": "Krankenkassen lehnen Strafgebühren für Facharzttermine ab",
+      "zusammenfassung": "Die Forderung nach einer verpflichtenden Hausarztüberweisung vor dem Gang zum Facharzt stößt bei Kassen und Patientenvertretern auf Ablehnung. Zusätzliche Gebühren seien der falsche Weg.",
+      "thema": "Wissen & Alltag",
+      "stimmung": "neutral",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/strafgebuehren-facharzttermine-krankenkassen-100.html"
+    },
+    {
+      "id": "alltag-hunde-krankheit",
+      "titel": "Aujeszkysche Krankheit bei Hunden in der Westpfalz nachgewiesen",
+      "zusammenfassung": "Nach mehreren Todesfällen bei Hunden in der Westpfalz wird vor dem Virus der Aujeszkyschen Krankheit gewarnt. Tierärzte raten Hundebesitzern zu erhöhter Vorsicht.",
+      "thema": "Wissen & Alltag",
       "stimmung": "belastend",
       "quelle": "SWR Aktuell RLP",
-      "url": "https://www.swr.de/swraktuell/rheinland-pfalz/trier/studie-sexueller-missbrauch-bistum-trier-aufarbeitung-100.html"
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOVEQzcU5fcmtpRElrN2pVYnA4OGc4VEtIX2NhQXNRaEN2YXdSd0FJQTVqdnFuNWpXd2YxVEp6NWxlSWc0c1Z3aXdYSmVXaEFxWFBlR0pBdGVETVBWdDRFdm9zdGVFV0lGWGRrd3c0cHV6Sy1aOEs5NWhOMzFmbldWX0p3dC1JM1Vtb0dnR2RXbldqVU5UMnY0TkliQ05fOEs5Y1U0UjRkMnNHcDF0dTB6UmtlV2Fwak5nT2lmZGNKSmRYU3ZQcjZHNG1weHp0dUluTmx5dWEyMzhQNHUxd0dxR0I2Qkt1QUZESzFtUDd6QzI3TWhLeDFnUjdRYUhTZV9BQVE1UzJqWk13Qm4z?oc=5"
     }
   ],
-  "generiert_am": "2026-12-29T21:57:49.519624+00:00"
+  "generiert_am": "2026-12-30T12:39:01.907468+00:00"
 }
