@@ -1,79 +1,223 @@
 {
-  "datum": "30.12.2026",
-  "ausgabe": "Abend-Ausgabe",
+  "datum": "31.12.2026",
+  "ausgabe": "Morgen-Ausgabe",
   "meldungen": [
     {
-      "id": "gladiators-trier-mbc",
-      "titel": "VET-CONCEPT Gladiators Trier besiegen Mitteldeutschen BC deutlich",
-      "zusammenfassung": "Die Gladiators Trier haben in der Basketball-Bundesliga einen klaren Heimsieg gegen den Mitteldeutschen BC eingefahren. Vor heimischem Publikum setzte sich das Team mit 106:84 durch.",
+      "id": "trier-silvesterlauf-2026",
+      "titel": "Traditioneller Silvesterlauf in Trier",
+      "zusammenfassung": "Der Jahresendspurt in Trier zieht zahlreiche Läuferinnen und Läufer an. Die traditionsreiche Sportveranstaltung bildet den sportlichen Abschluss des Jahres in der Moselstadt.",
       "thema": "Regional",
       "stimmung": "gut",
-      "quelle": "Sportschau",
-      "url": "https://www.sportschau.de"
+      "quelle": "SWR Aktuell",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbGFNd1UtVzhNTUNvU21fSHd0a2szT0ZMd2FXOEt2ZHAtSTl6SXFWYVYzU0wzWXBFSFpSenlHVGZua1FFejNPR3ZoY2pVZ1VyUGpEdmgyMm00dFBjNWl3aWloTjdSTDFxWWlhbHdTMDVwQmdRTnJBTjM1QXJob0RyenBnM2VzakVyOHZNeHpiUkdVS3phNnpNVXl4SWc1V0Vx?oc=5"
     },
     {
-      "id": "idar-oberstein-haushalt",
-      "titel": "Kritischer Haushalt 2027 stellt Idar-Oberstein vor finanzielle Herausforderungen",
-      "zusammenfassung": "Die Stadt Idar-Oberstein blickt auf einen schwierigen Haushalt für das kommende Jahr. Angesichts knapper Kassen stehen wichtige Entscheidungen und mögliche Einsparungen an.",
+      "id": "rhein-hunsrueck-freiherr-vom-stein",
+      "titel": "Hohe Auszeichnung für drei Rhein-Hunsrücker",
+      "zusammenfassung": "Drei Persönlichkeiten aus dem Rhein-Hunsrück-Kreis wurden mit der Freiherr-vom-Stein-Plakette geehrt. Gewürdigt wird damit ihr langjähriges kommunalpolitisches Engagement.",
       "thema": "Regional",
-      "stimmung": "belastend",
-      "quelle": "Rhein-Zeitung",
-      "url": "https://www.rhein-zeitung.de"
+      "stimmung": "gut",
+      "quelle": "Wochenspiegel",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb19ZNWNiVVVUQjBkeXVlbWFXRFV4bGktZHhsckpUYXpyd0JRNHM1eXFvamh6aVVQeWlqRzhFVVNEYUdwU0EzWk5IcG5zNnVwbVFHbEJHQy13OFVrR0FfSmwwSF84SHdLT2FhTmpjNW83bEJQZU40WTdrSGhQYllBWWpKQ2pLUmRySE51MUNOcEJZZWV0RXdLdEh5QnBXV0VWZDFacUlsUUliYzk3ZGI5aG9qRnRQSEZINXdTWE55dHBjVkpDNXg4V1dtbk80YWkyaVE?oc=5"
     },
     {
-      "id": "buendelchestag-hunsrueck",
-      "titel": "Traditioneller Bündelchestag lockt Menschen im Hunsrück nach draußen",
-      "zusammenfassung": "Zahlreiche Menschen nutzten den Feiertag im Hunsrück für traditionelle Wanderungen und Begegnungen. Der Bündelchestag bot bei trockenem Wetter Gelegenheit zum Austausch und zur Bewegung an der frischen Luft.",
+      "id": "koblenz-gaestebeitrag",
+      "titel": "Koblenz führt neuen Gästebeitrag ein",
+      "zusammenfassung": "Ab dem kommenden Jahr wird in Koblenz ein Gästebeitrag von 3,50 Euro pro Übernachtung erhoben. Die Einnahmen sollen in die touristische Infrastruktur fließen.",
       "thema": "Regional",
       "stimmung": "neutral",
       "quelle": "SWR Aktuell RLP",
-      "url": "https://www.swr.de"
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQVlwal9MX1hfUmFzb1pNS0ZlMjBCZmlXWlJLazI5b2dOZm9qWjBkTkMwbUJUTDJhR3ZWN3c4V2dsQmk5Rmg3TE9JSjdrMzlFOUJ2MTJlX3h2VVRHQkIyeFJjR2RlVmxaN1ZPU2JUZE5namRfWHMtRFBkYW1TZDM1cVJHNE1Wb0hWM254X2xkZ05kczQ5RFRBTjBkdHJxbWNYODlTSE5n?oc=5"
     },
     {
-      "id": "ukraine-waffenruhe-gefangenenaustausch",
-      "titel": "Neue Waffenruhe und Gefangenenaustausch in der Ukraine vereinbart",
-      "zusammenfassung": "Zum Jahreswechsel sollen die Waffen in der Ukraine für 48 Stunden ruhen. Parallel dazu läuft ein weiterer umfangreicher Austausch von Kriegsgefangenen zwischen beiden Konfliktparteien.",
+      "id": "gladiators-trier-sieg",
+      "titel": "Gladiators Trier gewinnen gegen Mitteldeutschen BC",
+      "zusammenfassung": "In der Basketball-Bundesliga konnten die Gladiators Trier einen deutlichen Heimsieg gegen den SYNTAINICS MBC einfahren. Vor heimischem Publikum endete die Partie mit 106:84.",
+      "thema": "Regional",
+      "stimmung": "gut",
+      "quelle": "Sportschau",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZV9DQVVBVDFlNktRRGtnOUthSWE4LU9fVF9pVWtEd2VmMFEyZFpIY0IwR3pVMVpnenFMaV80V1J5UVdnVFFnVmY0ZkVQX0gtVy1qY1FNbnhRdUpsUkFUZHUyZEFfNEhiWTRQb1h1RDMybmJLeVMwRmNhYktZRXNwNkk0N05aUk4tbDMyLVdiYWxpckFaVHhEeWc2ZHJmRTlTZi0yTFRn?oc=5"
+    },
+    {
+      "id": "bahnstrecke-boppard-mainz",
+      "titel": "Generalsanierung verschoben, aber Streckensperrung",
+      "zusammenfassung": "Obwohl die Generalsanierung zwischen Boppard und Mainz verschoben wurde, kommt es dennoch zu Sperrungen der Bahnstrecke. Reisende müssen sich auf Einschränkungen einstellen.",
+      "thema": "Regional",
+      "stimmung": "belastend",
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPazV1TEVFcjZraU5rY0pfMDJNVXFmOFZvTUppa2RHUDRSbjQwS0hlR1NlRldJTlZTMV93d2tnM1o3aVY4NDdmYXc5c0ExWXd4UURDVjU2c2lCb2h3Y3FKMTZjOFJDQ0R5dUdnT1dHMFdoTTFwSURMYTdTYUFXYzUzdnRNeGEwZWFEWXBkUGtTeEg3aEVfcXJKbDNfei1vRk1BTHdLOFJB?oc=5"
+    },
+    {
+      "id": "b42-kestert-osterspai",
+      "titel": "B42 für Radwegebau für ein halbes Jahr voll gesperrt",
+      "zusammenfassung": "Wegen des Baus eines neuen Radwegs für die Bundesgartenschau wird die Bundesstraße 42 zwischen Kestert und Osterspai für sechs Monate voll gesperrt.",
+      "thema": "Regional",
+      "stimmung": "belastend",
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLVQ2ZGJpZlpPSG1PbERUa2JDOS1CYVNXSjFlQ05sQTZBQS1fQkt1ZzdVcXYteDBVNkJyNG9HSlVyaXduTklheXJhU0VFcm9QMDV6NEFqWEdMUkZobldZQ0R6cVpFOTloamZkOG9NZ3FyUkVhc1FQTTdaNGNsQkdhaHEwOEtEeUJ4cE1kRVdhOHA5Z2dmWC1xOTZjZUliZ0RXd1R5NWNxNjlENnFQbFVPQWVzcw?oc=5"
+    },
+    {
+      "id": "polizei-idar-oberstein-silvester",
+      "titel": "Polizei Idar-Oberstein gibt Hinweise zum Jahreswechsel",
+      "zusammenfassung": "Die Polizeiinspektion Idar-Oberstein hat zum Jahreswechsel appelliert, die Feierlichkeiten friedlich zu gestalten. Gleichzeitig wird auf die Einhaltung der Sicherheitsvorgaben beim Umgang mit Pyrotechnik hingewiesen.",
+      "thema": "Regional",
+      "stimmung": "neutral",
+      "quelle": "Presseportal",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE05dUNPTE50ZlBBZktMTENvR3BoMnItQ3RkaG9sOTNWNzJ2OEZMTVFjY2s1RHlFaTZfYVo2ZzJ1cmRfWnA0NVdQQ3RFUkk4T0Q3Q1hORG5WMU9TU1U5QnlfdnFDSGxkQQ?oc=5"
+    },
+    {
+      "id": "ovg-koblenz-grenzkontrollen",
+      "titel": "OVG Koblenz stuft Grenzkontrollen zu Luxemburg als rechtmäßig ein",
+      "zusammenfassung": "Das Oberverwaltungsgericht Koblenz hat entschieden, dass die stationären Kontrollen an der Grenze zu Luxemburg rechtlich zulässig sind. Geklagt hatte ein Bürger gegen die Kontrollpraxis.",
+      "thema": "Regional",
+      "stimmung": "neutral",
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWU95WnQtaTFhVjJtU0hJZmhVQ0VnZ0htei1kTnZpejBzclBVcWRxZHVYT3FoYTkta3pMTE15VWgxLWpkY1ZrU0VXTFN6Ulg0RW00QnpPZUpuc1hVeGJhMDM3LVg2cXlUSUl3TzVyWHFfVEJfbkhHT0JFMW5rUXhNZ3hwRDc5TEVSWTJJajZlamJqMFhpUnNlRjBwUklwanBsQ3hCVGpudHZndmo3NkNTaXlvQUh2V2k4em9xUUJPOEZfUQ?oc=5"
+    },
+    {
+      "id": "neujahrsansprache-merz-2026",
+      "titel": "Neujahrsansprache von Kanzler Merz",
+      "zusammenfassung": "In seiner ersten Neujahrsansprache hat Bundeskanzler Friedrich Merz zu Zuversicht und gesellschaftlichem Zusammenhalt aufgerufen. Er kündigte an, den begonnenen Reformkurs bei Sozial- und Wirtschaftsthemen konsequent fortzusetzen.",
       "thema": "Politik",
       "stimmung": "neutral",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-156.html"
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ1RSWEdBLUFyR1Q3YmtLa0V2VFlwM2NEYXAtb0hBNmpQU1BnTzh5UkNxVWY1VHZFbkxCdEZnY19yaWZXTHNmbnBpNjJUdUtXRmdkUUFzWHRwdHN3SWlVcjJTQ0EyREVveUVRMUplTEhJcUNsbVN0OGcySnNiNl91dDd4SnJUNVFfa014SU1pemlHdmE3Y2ZsMmljRnubg1U3SUl2eUVlejZXOTZGSGJ0eGxnZjE?oc=5"
     },
     {
-      "id": "leverkusen-hauseinsturz-haftbefehl",
-      "titel": "Hauseinsturz in Leverkusen: Haftbefehl wegen Mordverdachts erlassen",
-      "zusammenfassung": "Nach dem tragischen Hauseinsturz in Leverkusen mit acht Toten hat die Staatsanwaltschaft Haftbefehl gegen einen 56-jährigen Bewohner erlassen. Die Rettungsarbeiten wurden nach Abschluss der Bergungseinsätze eingestellt.",
+      "id": "bundesverfassungsgericht-asyl",
+      "titel": "Bundesverfassungsgericht gibt Asylbeschwerden statt",
+      "zusammenfassung": "Das Bundesverfassungsgericht hat Eilbeschwerden asylsuchender Frauen gegen beschleunigte Grenzverfahren stattgegeben. Die Karlsruher Richter beanstandeten Mängel in der bisherigen praktischen Umsetzung.",
+      "thema": "Politik",
+      "stimmung": "neutral",
+      "quelle": "Deutschlandfunk",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd0xEX29CN0liQ3VFNVU3cmdhVGlCOEJnY3VEMFBiMHpaRTUzMmVKSzRsUklxcDgzZGs5RUc4clUyZEQ2UnE1UWJhbzQyRHZFSTRNejJMUzkyc0ozb2xmMWctSjEwbFp6bFdWdDF4OVo1MFc5UUJHZm9ZaWJhLUZmbmRQOU5ZMU5FOGdObVl6ZTJNbm1DajFTaHZ1Zm5JU3lUSVFUQ3U2NTlZMEJIaFlWc0FB?oc=5"
+    },
+    {
+      "id": "unifil-mandat-libanon",
+      "titel": "UNIFIL-Mission im Libanon läuft aus",
+      "zusammenfassung": "Nach fast 50 Jahren enden heute die Überwachungsaufgaben der UN-Blauhelme an der Grenze zwischen Israel und dem Libanon. Das Mandat läuft trotz anhaltender regionaler Spannungen aus.",
       "thema": "Politik",
       "stimmung": "belastend",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-hauseinsturz-in-leverkusen-rettungseinsatz-beendet-so-gehts-weiter-100.html"
+      "url": "https://www.tagesschau.de/ausland/asien/libanon-ende-unifil-100.html"
     },
     {
-      "id": "frankreich-cyberangriffe",
-      "titel": "Frankreich meldet massive Welle von Cyberangriffen",
-      "zusammenfassung": "Die französische Regierung hat vor Cyberangriffen von beispielloser Intensität gewarnt. Zuvor waren bereits mehrere staatliche Webseiten, darunter die der Nationalversammlung, von Hackern lahmgelegt worden.",
-      "thema": "Technik",
+      "id": "ukraine-russland-gefangenenaustausch",
+      "titel": "Umfangreicher Gefangenenaustausch abgeschlossen",
+      "zusammenfassung": "Ukraine und Russland haben den bislang größten Austausch von Soldaten gemeldet. Mehr als 3.400 Gefangene kamen im Rahmen der Einigung frei.",
+      "thema": "Politik",
+      "stimmung": "gut",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html"
+    },
+    {
+      "id": "tankrabatt-ende-preise",
+      "titel": "Auslaufender Tankrabatt führt zu langen Schlangen",
+      "zusammenfassung": "Mit dem Auslaufen des Tankrabatts steigen zum Jahreswechsel voraussichtlich die Kraftstoffpreise. Vielerorts nutzten Autofahrer die letzten Stunden für den Gang an die Zapfsäule.",
+      "thema": "Wirtschaft",
       "stimmung": "belastend",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/frankreich-cyberangriffe-100.html"
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreise-tankrabatt-spritpreisdeckel-100.html"
     },
     {
-      "id": "snap-jugendschutz-vergleich",
-      "titel": "Snapchat-Betreiber zahlt Millionenbetrag zur Beilegung von US-Klagen",
-      "zusammenfassung": "Um Vorwürfe bezüglich der Nutzersucht von Minderjährigen auszuräumen, hat sich Snap auf einen Vergleich in den USA geeinigt. Der Konzern zahlt bis zu eine halbe Milliarde Dollar und kündigt strengere Nutzungsregeln an.",
+      "id": "altersvorsorgedepot-start",
+      "zusammenfassung": "Das neue Altersvorsorgedepot soll ab 2027 mit staatlichen Zulagen von bis zu 540 Euro pro Jahr gefördert werden. Damit will die Politik private Investitionen in die Altersvorsorge attraktiver gestalten.",
+      "titel": "Details zum neuen Altersvorsorgedepot bekannt",
+      "thema": "Wirtschaft",
+      "stimmung": "neutral",
+      "quelle": "Deutschlandfunk",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORDJQZE5Tb20wZ1VoNkJaTF80bFZVQTNBUTF1LXd2NVYzb1BSZEk5SDc3VEpXMEZuUHRGblVHeWw5WmJLd1N2Wl9nV2llVkprdHItVURPVmpXRFRvNzBxZC1BVG9SSzE3ZkhtYXIycXZKMkhCb3FxTEkwRVFlUlNldzBOc0Q5SnFnbkVpRHJ0MGZSSUlV?oc=5"
+    },
+    {
+      "id": "usa-importverbot-china-autos",
+      "titel": "US-Importverbot für chinesische Autos in Kraft",
+      "zusammenfassung": "Ein von US-Präsident Trump unterzeichnetes Importverbot für Fahrzeuge aus China ist in Kraft getreten. Peking kritisiert die Maßnahme scharf als protektionistisch.",
+      "thema": "Wirtschaft",
+      "stimmung": "belastend",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html"
+    },
+    {
+      "id": "klimawandel-sekt-produktion",
+      "titel": "Klimawandel stellt Sektproduzenten vor Herausforderungen",
+      "zusammenfassung": "Höhere Durchschnittstemperaturen und heiße Sommer verändern den Weinbau in den Regionen. Winzer müssen ihre Anbau- und Keltermethoden anpassen, um die gewohnte Qualität von Sekt zu halten.",
       "thema": "Wirtschaft",
       "stimmung": "neutral",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/snap-vergleich-100.html"
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/klimawandel-folgen-sekt-100.html"
     },
     {
-      "id": "gudrun-ritter-verstorben",
-      "titel": "Schauspielerin Gudrun Ritter im Alter von 90 Jahren gestorben",
-      "zusammenfassung": "Die bekannte Theater- und Filmschauspielerin Gudrun Ritter ist im Alter von 90 Jahren verstorben. Sie prägte zahlreiche DEFA-Produktionen und setzte ihre künstlerische Laufbahn nach der Wiedervereinigung erfolgreich fort.",
+      "id": "google-ki-code-diebstahl",
+      "titel": "Unbefugter Zugriff auf KI-Quellcode bei Google",
+      "zusammenfassung": "Bei einem Sicherheitsvorfall wurde Quellcode von zwei KI-Modellen bei Google entwendet. Das Unternehmen hat Untersuchungen zur Aufklärung des Vorfalls eingeleitet.",
+      "thema": "Technik",
+      "stimmung": "belastend",
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/Angriff-on-Google-Code-zweier-KI-Modelle-entwendet-11573337.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+    },
+    {
+      "id": "anthropic-claude-ueberwachung",
+      "titel": "Anthropic zieht umstrittene Überwachungsfunktion zurück",
+      "zusammenfassung": "Nach Vorwürfen bezüglich möglicher Spyware-Funktionen hat das Unternehmen Anthropic eine umstrittene Überwachungsfunktion in seinem KI-Assistenten Claude vorerst entfernt.",
+      "thema": "Technik",
+      "stimmung": "neutral",
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+    },
+    {
+      "id": "niederlande-meta-brillen-verbot",
+      "titel": "Niederlande verhängen Verkaufsverbot für Meta-Brillen",
+      "zusammenfassung": "Die Datenschutzbehörden in den Niederlanden haben den Verkauf bestimmter Meta-Brillen untersagt. Grund für das Verbot sind Bedenken bei der automatisierten Verarbeitung von Bilddaten.",
+      "thema": "Technik",
+      "stimmung": "belastend",
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/Niederlande-Verkaufsverbot-fuer-Meta-Brillen-Verarbeitungsverbot-fuer-Bilddaten-11571571.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+    },
+    {
+      "id": "coinbase-cyberangriff",
+      "titel": "Kryptobörse Coinbase meldet Sicherheitsvorfall",
+      "zusammenfassung": "Die Kryptobörse Coinbase ist über die Weihnachtstage Ziel eines Cyberangriffs geworden. Nach Unternehmensangaben wurden Sicherheitsvorkehrungen getroffen, um Kundendaten zu schützen.",
+      "thema": "Technik",
+      "stimmung": "belastend",
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/Waehrend-der-Weihnachtstage-Kryptoboerse-Coinbase-erleidet-Cyberangriff-11572151.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+    },
+    {
+      "id": "alkohol-praevention-gesundheit",
+      "titel": "Gesundheitsministerium plant Maßnahmen zur Alkoholprävention",
+      "zusammenfassung": "Da ein signifikanter Teil der Erwachsenen in Deutschland gesundheitlich bedenklich viel Alkohol konsumiert, plant die Bundesregierung neue Präventionskampagnen. Ziel ist es, das Risikobewusstsein in der Bevölkerung zu schärfen.",
       "thema": "Wissen & Alltag",
       "stimmung": "neutral",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/kultur/gudrun-ritter-gestorben-100.html"
+      "url": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-alkohol-praevention-100.html"
+    },
+    {
+      "id": "silvester-sicherheit-einsatzkraefte",
+      "titel": "Polizei warnt vor Angriffen auf Einsatzkräfte an Silvester",
+      "zusammenfassung": "Vor der Silvesternacht blicken Polizei und Rettungsdienste auf eine potenziell herausfordernde Schicht. Die Behörden appellieren an den Respekt gegenüber Einsatzkräften und kündigen verstärkte Präsenz an.",
+      "thema": "Wissen & Alltag",
+      "stimmung": "belastend",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/silvester-vorbereitungen-100.html"
+    },
+    {
+      "id": "unhcr-flucht-meer-2026",
+      "titel": "UNHCR: Mehr als 4.400 Tote und Vermisste auf See im Jahr 2026",
+      "zusammenfassung": "Nach Angaben des UN-Flüchtlingskommissariats sind im abgelaufenen Jahr tausende Menschen bei dem Versuch gestorben, über das Meer zu flüchten. Besonders die Routen über das Mittelmeer bleiben hochgefährlich.",
+      "thema": "Wissen & Alltag",
+      "stimmung": "belastend",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/amerika/fluchtroute-meer-tote-unhcr-100.html"
+    },
+    {
+      "id": "liebesbetrueger-feiertage",
+      "titel": "Polizei warnt vor Zunahme von Betrugsmaschen an Feiertagen",
+      "zusammenfassung": "Immer wieder fallen Menschen über die Feiertage auf sogenannte Love Scammer herein. Kriminelle nutzen die einsamere Zeit des Jahres gezielt für finanzielle Manipulationen aus.",
+      "thema": "Wissen & Alltag",
+      "stimmung": "belastend",
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSkk1ckUyVERsLVVuNmU3VnJYc1Vld0hQcGE0d044LVVrZGluMFJTbHlyMkRIQ1JRV0pJQnR4YzIxVS1QeUQ5OEY0MEFVQllMRnJuLUZHV21MalRQSTEyQU5UcVpyWFlFUGUxLTZiSGV5WjlteDhIMWpnR01sdUlPVk1iTjhhVUlia2YzQWFLZE9TY1RDR0xnMzlVSEdlSGcxaHpFTXpoUTVnMGZ0UVNTZ1pCVV9hRGxuRGZtTnd3SW1VRFQ5Z1FfdTgxbU9McGNvWC0yeF8yanhPS1U?oc=5"
     }
   ],
-  "generiert_am": "2026-12-30T21:43:10.462840+00:00"
+  "generiert_am": "2026-12-31T12:55:35.674943+00:00"
 }
