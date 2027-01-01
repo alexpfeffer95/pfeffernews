@@ -3,77 +3,95 @@
   "ausgabe": "Abend-Ausgabe",
   "meldungen": [
     {
-      "id": "trierer-seniorenheim-brand",
-      "titel": "Brand in Trierer Seniorenheim erfordert Großeinsatz",
-      "zusammenfassung": "In einem Seniorenheim in Trier kam es zu einem Zimmerbrand. 14 Bewohner, Mitarbeiter und Rettungskräfte mussten zur Untersuchung in Kliniken gebracht werden.",
-      "thema": "Regional",
-      "stimmung": "belastend",
-      "quelle": "Volksfreund",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSkwwcFJFVjhma0g1VFpYTUd5N1p3WlhfREZSS3d1SUtRanpyQ2QxQ1E0TVV1X3FFajRqR2ZVdnp2OFlIdzl3V0p5ZUhVUWhKTGE3SWVITzlNMV9WYm1ZcTdiWWNYeTZTbFJDZWNTWGh2WURqdmQ0dy0wR3J2d0dBeDlySFlpWTdBcEFOZXhSS2hzeDNIN3RMRm5YTzZPcGZOVHN6X2tGNTFNZw?oc=5"
-    },
-    {
-      "id": "silvesterlauf-trier",
-      "titel": "Erfolgreicher Jahresabschluss beim Silvesterlauf in Trier",
-      "zusammenfassung": "Beim traditionellen Silvesterlauf in Trier gab es unter regnerischen Bedingungen starke sportliche Leistungen und einen deutschen Doppelsieg. Auch Spitzenläuferin Gesa Felicitas Krause landete auf den vorderen Rängen.",
-      "thema": "Regional",
-      "stimmung": "gut",
-      "quelle": "Runner's World",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3dkliT2NVeVFuaGV6MWFySFhrNXZ3YlpmSzZJbUx4azhiaTdPM0dOeGZxa0lTbXZLbUdZUnhhaGlsQmJqT3AtdjRybnpwVG5yMHkzOUs5dGRZeGx3aXYzd3ZaMWxYUzhiRnItME5ZX25kZw?oc=5"
-    },
-    {
-      "id": "rhein-hunsrueck-abfallgebuehren",
-      "titel": "Rhein-Hunsrück-Kreis erhöht Abfallgebühren zum neuen Jahr",
-      "zusammenfassung": "Im Rhein-Hunsrück-Kreis steigen die Gebühren für die Müllentsorgung ab Januar um rund 15 Prozent. Grund für die Anpassung sind gestiegene Kosten bei Logistik und Entsorgung.",
+      "id": "schnee-eifel-hunsrueck",
+      "titel": "Neujahrsschnee sorgt in Eifel und Hunsrück für Verkehrsbehinderungen",
+      "zusammenfassung": "Ein winterlicher Wetterumschwung hat an Neujahr in den höheren Lagen von Eifel und Hunsrück zu glatten Straßen und kleineren Verkehrsproblemen geführt. Die Räumdienste sind im Dauereinsatz.",
       "thema": "Regional",
       "stimmung": "neutral",
-      "quelle": "Wochenspiegel",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRTZ3YVZGTU96a1dvRVlSQkM4S3JuWldEMUtNY1A2Z3M4N3lpam56Y0FXNnV5SzVEdGZLd2xMMGU0Tm5UNTR2SUlxU3dTZTdrMS1YX3VmblpXaGxNd21EWnJkUjFLQ20yS2MwRkRaZmVuNEtOSG04MlRUWXhhR3ZjdGE0YTRsV25OcGE5X2FBNFBySlA0a1RLNlMwdmRHY1lYaEo1Rk9WTjBHTHdVQVBtTkdrdFVXRGs2WTF0VEtMd2E3VEtJbFh3dWFGS1Y?oc=5"
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://www.swr.de"
     },
     {
-      "id": "papst-neujahr-frieden",
-      "titel": "Papst Leo XIV. ruft zum Jahresbeginn zu Frieden auf",
-      "zusammenfassung": "Bei einer Messe im Petersdom hat Papst Leo XIV. dazu aufgerufen, gesellschaftliche Spaltungen zu überwinden. Zudem äußerte er erneut mahnende Worte mit Blick auf den rasanten technologischen Fortschritt.",
+      "id": "gladiators-trier-basketball",
+      "titel": "Basketball-Bundesliga: Gladiators Trier besiegen den Mitteldeutschen BC",
+      "zusammenfassung": "Die Gladiators Trier haben in der Basketball-Bundesliga einen deutlichen Erfolg gegen den Mitteldeutschen BC eingefahren. Die Mannschaft zeigte vor heimischem Publikum eine überzeugende Leistung.",
+      "thema": "Regional",
+      "stimmung": "gut",
+      "quelle": "Sportschau",
+      "url": "https://www.sportschau.de"
+    },
+    {
+      "id": "edelfisch-edelsteinboerse-idar-oberstein",
+      "titel": "Ehemalige Edelsteinbörse in Idar-Oberstein vollständig geräumt",
+      "zusammenfassung": "Das einstweilige Wahrzeichen der Edelsteinstadt wurde im Zuge von Umstrukturierungen komplett geräumt. Wie das Gebäude in Zukunft genutzt werden soll, wird derzeit noch geprüft.",
+      "thema": "Regional",
+      "stimmung": "neutral",
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://www.swr.de"
+    },
+    {
+      "id": "mindestlohn-erhoehung-2027",
+      "titel": "Gesetzlicher Mindestlohn zum Jahreswechsel auf 14,60 Euro gestiegen",
+      "zusammenfassung": "Seit dem heutigen Tag liegt der allgemeine gesetzliche Mindestlohn in Deutschland bei 14,60 Euro pro Stunde. Vor allem aus dem Einzelhandel kommt Kritik an der erneuten Anhebung.",
+      "thema": "Wirtschaft",
+      "stimmung": "neutral",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/mindestlohn-358.html"
+    },
+    {
+      "id": "grossbritannien-rauchverbot-jugend",
+      "titel": "Großbritannien führt Tabak-Kaufverbot für jüngere Jahrgänge ein",
+      "zusammenfassung": "Mit einem neuen Gesetz will Großbritannien langfristig eine rauchfreie Gesellschaft etablieren. Ab heute ist der Zigarettenverkauf an Personen verboten, die am oder nach dem 1. Januar 2009 geboren wurden.",
+      "thema": "Wissen & Alltag",
+      "stimmung": "neutral",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/europa/generationen-rauchverbot-grossbrannien-100.html"
+    },
+    {
+      "id": "sturmtief-frankreich-stromausfaelle",
+      "titel": "Schweres Sturmtief hinterlässt in Frankreich Hunderttausende Haushalte ohne Strom",
+      "zusammenfassung": "Ein kräftiges Sturmtief ist über Frankreich hinweggezogen und hat massive Schäden am Stromnetz verursacht. Die Unwetterfront bewegt sich weiter in Richtung Süddeutschland.",
+      "thema": "Wissen & Alltag",
+      "stimmung": "belastend",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html"
+    },
+    {
+      "id": "ukraine-krieg-feuerpause-stoerungen",
+      "titel": "Kiew meldet trotz vereinbarter Neujahrsruhe neue Angriffe",
+      "zusammenfassung": "Trotz einer angekündigten kurzen Feuerpause zum Jahreswechsel hat es nach Angaben der ukrainischen Regierung erneute Angriffe gegeben. Dabei seien mehrere Zivilisten getötet worden.",
+      "thema": "Politik",
+      "stimmung": "belastend",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html"
+    },
+    {
+      "id": "csu-klausur-foerderung- e-autos",
+      "titel": "CSU fordert vor Klausurtagung stärkere Ausrichtung der E-Auto-Förderung auf EU",
+      "zusammenfassung": "Zur kommenden Fraktionsklausur in Seeon bringt die CSU Vorschläge zur Stärkung der heimischen Automobilindustrie ein. Staatliche Kaufanreize sollen künftig gezielt an den Produktionsstandort gebunden werden.",
       "thema": "Politik",
       "stimmung": "neutral",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/katholische-kirche-papst-neujahr-100.html"
+      "url": "https://www.tagesschau.de/inland/innenpolitik/csu-e-autos-100.html"
     },
     {
-      "id": "eu-fluessiggas-verbot",
-      "titel": "EU untersagt Importe von russischem Flüssiggas",
-      "zusammenfassung": "Zum Jahreswechsel ist in der Europäischen Union ein Importverbot für russisches Flüssiggas in Kraft getreten. Damit soll die Energieabhängigkeit weiter verringert und Russlands Einnahmen für den Krieg gekürzt werden.",
-      "thema": "Wirtschaft",
-      "stimmung": "neutral",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/fluessiggas-eu-russland-100.html"
-    },
-    {
-      "id": "ende-tankrabatt-benzinpreise",
-      "titel": "Kraftstoffpreise nach Auslaufen des Tankrabatts gestiegen",
-      "zusammenfassung": "Das Auslaufen des Tankrabatts und der bisherigen Sonderregelungen zum Jahreswechsel hat an den Tankstellen zu sofortigen Preiserhöhungen für Benzin und Diesel geführt.",
-      "thema": "Wirtschaft",
+      "id": "niederlande-feuerwerksverbot-bilanz",
+      "titel": "Trotz striktem Verbot: Bilanz des Neujahrsfeuerwerks in den Niederlanden trübe",
+      "zusammenfassung": "Obwohl in den Niederlanden erstmals ein umfassendes Verbot für Feuerwerkskörper galt, zündeten viele Menschen dennoch Pyrotechnik. Ein Mann kam bei den Vorfällen ums Leben.",
+      "thema": "Wissen & Alltag",
       "stimmung": "belastend",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html"
+      "url": "https://www.tagesschau.de/ausland/europa/niederlande-silvester-boellerverbot-toter-100.html"
     },
     {
-      "id": "synthesizer-instrument-des-jahres",
-      "titel": "Synthesizer zum Instrument des Jahres 2027 gekürt",
-      "zusammenfassung": "Von elektronischer Musik bis hin zum Hip-Hop hat der Synthesizer die Musikwelt nachhaltig geprägt. Nun wurde er offiziell zum Instrument des Jahres ernannt.",
-      "thema": "Wissen & Alltag",
-      "stimmung": "gut",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/kultur/synthesizer-instrument-des-jahres-100.html"
-    },
-    {
-      "id": "frankreich-parlament-webseite-gekapert",
-      "titel": "Webseite der französischen Nationalversammlung kurzzeitig gekapert",
-      "zusammenfassung": "Unbekannte haben sich Zugriff auf die Internetpräsenz der französischen Nationalversammlung verschafft. Dabei wurden nach ersten Erkenntnissen auch Daten abgegriffen.",
+      "id": "google-ki-code-diebstahl",
+      "titel": "Sicherheitsvorfall bei Google: Quellcode zweier KI-Modelle entwendet",
+      "zusammenfassung": "Unbekannte haben sich unbefugt Zugriff auf interne Daten verschafft und den Code von zwei KI-Modellen erlangt. Das Unternehmen hat Ermittlungen und Sicherheitsprüfungen eingeleitet.",
       "thema": "Technik",
       "stimmung": "belastend",
       "quelle": "Heise Tech",
-      "url": "https://www.heise.de/news/Website-der-franzoesischen-Nationalversammlung-gekapert-11573453.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+      "url": "https://www.heise.de/news/Angriff-auf-Google-Code-zweier-KI-Modelle-entwendet-11573337.html"
     }
   ],
-  "generiert_am": "2027-01-01T13:28:31.010153+00:00"
+  "generiert_am": "2027-01-01T21:53:10.998095+00:00"
 }
