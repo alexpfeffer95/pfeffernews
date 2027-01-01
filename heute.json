@@ -1,97 +1,79 @@
 {
-  "datum": "31.12.2026",
+  "datum": "01.01.2027",
   "ausgabe": "Abend-Ausgabe",
   "meldungen": [
     {
-      "id": "a1-unfaelle-sperrung",
-      "titel": "Eisglatte Straße führt zu Unfällen und Sperrung auf der A1",
-      "zusammenfassung": "Aufgrund von Glatteis kam es auf der Autobahn 1 zu mehreren Verkehrsunfällen. Dabei wurden mehrere Personen schwer verletzt.",
+      "id": "trierer-seniorenheim-brand",
+      "titel": "Brand in Trierer Seniorenheim erfordert Großeinsatz",
+      "zusammenfassung": "In einem Seniorenheim in Trier kam es zu einem Zimmerbrand. 14 Bewohner, Mitarbeiter und Rettungskräfte mussten zur Untersuchung in Kliniken gebracht werden.",
       "thema": "Regional",
       "stimmung": "belastend",
       "quelle": "Volksfreund",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNczZoUGtrTWxwWmFzRm53ZzhZZTdRdGtRN2FBWlJiNEdJck9aZUtFbFdMeUM4YUxqNERqZ1hiUk96NnlibVJLSmwtczlVZnUxNi1WYkVTVXpkWEZrNlZFa0Y0VnUycUNwT3FsSUR4NXhRakROaFdDT2VBNDdOSGJwV0xnd0Q2ZGRpNHFXLWp5ZVB3cTVIUnYzYXYwdzZqT0NYMVd2TFAtTTdXZw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSkwwcFJFVjhma0g1VFpYTUd5N1p3WlhfREZSS3d1SUtRanpyQ2QxQ1E0TVV1X3FFajRqR2ZVdnp2OFlIdzl3V0p5ZUhVUWhKTGE3SWVITzlNMV9WYm1ZcTdiWWNYeTZTbFJDZWNTWGh2WURqdmQ0dy0wR3J2d0dBeDlySFlpWTdBcEFOZXhSS2hzeDNIN3RMRm5YTzZPcGZOVHN6X2tGNTFNZw?oc=5"
     },
     {
-      "id": "westerwald-verkehrsunfall",
-      "titel": "Tödlicher Verkehrsunfall im Westerwaldkreis",
-      "zusammenfassung": "Bei einem Unfall im Westerwaldkreis ist eine 37-jährige Autofahrerin ums Leben gekommen. Die im Wagen befindlichen Kinder überlebten den Vorfall.",
+      "id": "silvesterlauf-trier",
+      "titel": "Erfolgreicher Jahresabschluss beim Silvesterlauf in Trier",
+      "zusammenfassung": "Beim traditionellen Silvesterlauf in Trier gab es unter regnerischen Bedingungen starke sportliche Leistungen und einen deutschen Doppelsieg. Auch Spitzenläuferin Gesa Felicitas Krause landete auf den vorderen Rängen.",
       "thema": "Regional",
-      "stimmung": "belastend",
-      "quelle": "SWR Aktuell RLP",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPV2xoNVVkX3h5aVRsbVJGVVBqbWVWVDZ4c2FuWDRoSENUdnJHUmtPaUtid1BPWDRuN0tRMjk2bmJpNHdqa2pwZEFmc25xVGt6bXhjajg3THJxYko0cm5FRTAzbm5zNERKVkpGSGNDUlZNcTNMSExRUzMyLWZqUjNmNFowSVdhdjd2bDdVY0toNkVQLW5mQXpfWno2d29KSU5XR3ZnN3djWGh5T2hKOTd2cVhYZEFWWldLRjU5MlFPNUlRam1EZ1luOFVKYkl3cDU1?oc=5"
+      "stimmung": "gut",
+      "quelle": "Runner's World",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3dkliT2NVeVFuaGV6MWFySFhrNXZ3YlpmSzZJbUx4azhiaTdPM0dOeGZxa0lTbXZLbUdZUnhhaGlsQmJqT3AtdjRybnpwVG5yMHkzOUs5dGRZeGx3aXYzd3ZaMWxYUzhiRnItME5ZX25kZw?oc=5"
     },
     {
-      "id": "tankstelle-brand-verhindert",
-      "titel": "Brennendes Auto an Tankstelle durch Notknopf gesichert",
-      "zusammenfassung": "Ein brennendes Auto an einer Tankstelle hat schnelles Eingreifen erfordert. Ein installierter Notknopf verhinderte Schlimmeres.",
+      "id": "rhein-hunsrueck-abfallgebuehren",
+      "titel": "Rhein-Hunsrück-Kreis erhöht Abfallgebühren zum neuen Jahr",
+      "zusammenfassung": "Im Rhein-Hunsrück-Kreis steigen die Gebühren für die Müllentsorgung ab Januar um rund 15 Prozent. Grund für die Anpassung sind gestiegene Kosten bei Logistik und Entsorgung.",
       "thema": "Regional",
       "stimmung": "neutral",
-      "quelle": "SWR Aktuell RLP",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcFd1dzFiQUl1cnZKVXlNZUUySEdBM3FZNzR6VHdGZDhjUTNtOVZJX3B2QmpaUFpBTkR2dlQ5Y3pmNWRiNjF3ODRDRDROYW84MENyVV9jc0dnQjRsNTcxcGtQMUhHcVQwY0t6RmtIX1ZKTE9QcnNXNFdrRDBZYlpHdXROUm1HejBxMXRLS2xnd0dPSUhYZEJTMzN5b3RwV1pSUzM2Yi1URUZwQQ?oc=5"
+      "quelle": "Wochenspiegel",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRTZ3YVZGTU96a1dvRVlSQkM4S3JuWldEMUtNY1A2Z3M4N3lpam56Y0FXNnV5SzVEdGZLd2xMMGU0Tm5UNTR2SUlxU3dTZTdrMS1YX3VmblpXaGxNd21EWnJkUjFLQ20yS2MwRkRaZmVuNEtOSG04MlRUWXhhR3ZjdGE0YTRsV25OcGE5X2FBNFBySlA0a1RLNlMwdmRHY1lYaEo1Rk9WTjBHTHdVQVBtTkdrdFVXRGs2WTF0VEtMd2E3VEtJbFh3dWFGS1Y?oc=5"
     },
     {
-      "id": "wien-neujahrskonzert-boykott",
-      "titel": "Sender-Boykott gegen Wiener Neujahrskonzert aus Solidarität",
-      "zusammenfassung": "Wegen der Besetzung des Dirigentenpults durch einen russischen Musiker haben ukrainische und baltische Sender ihre Übertragung abgesagt. Das Orchester reagierte irritiert.",
+      "id": "papst-neujahr-frieden",
+      "titel": "Papst Leo XIV. ruft zum Jahresbeginn zu Frieden auf",
+      "zusammenfassung": "Bei einer Messe im Petersdom hat Papst Leo XIV. dazu aufgerufen, gesellschaftliche Spaltungen zu überwinden. Zudem äußerte er erneut mahnende Worte mit Blick auf den rasanten technologischen Fortschritt.",
       "thema": "Politik",
       "stimmung": "neutral",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/wien-neujahrskonzert-boykott-100.html"
+      "url": "https://www.tagesschau.de/ausland/europa/katholische-kirche-papst-neujahr-100.html"
     },
     {
-      "id": "kaschmir-lawinenunglueck",
-      "titel": "Mindestens 65 Tote nach Lawinenabgang in Kaschmir",
-      "zusammenfassung": "Schwere Schneefälle haben im indisch kontrollierten Kaschmir zu einem verheerenden Lawinenunglück geführt. Ein ganzes Dorf im Gurez-Tal wurde verschüttet.",
+      "id": "eu-fluessiggas-verbot",
+      "titel": "EU untersagt Importe von russischem Flüssiggas",
+      "zusammenfassung": "Zum Jahreswechsel ist in der Europäischen Union ein Importverbot für russisches Flüssiggas in Kraft getreten. Damit soll die Energieabhängigkeit weiter verringert und Russlands Einnahmen für den Krieg gekürzt werden.",
+      "thema": "Wirtschaft",
+      "stimmung": "neutral",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/fluessiggas-eu-russland-100.html"
+    },
+    {
+      "id": "ende-tankrabatt-benzinpreise",
+      "titel": "Kraftstoffpreise nach Auslaufen des Tankrabatts gestiegen",
+      "zusammenfassung": "Das Auslaufen des Tankrabatts und der bisherigen Sonderregelungen zum Jahreswechsel hat an den Tankstellen zu sofortigen Preiserhöhungen für Benzin und Diesel geführt.",
+      "thema": "Wirtschaft",
+      "stimmung": "belastend",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html"
+    },
+    {
+      "id": "synthesizer-instrument-des-jahres",
+      "titel": "Synthesizer zum Instrument des Jahres 2027 gekürt",
+      "zusammenfassung": "Von elektronischer Musik bis hin zum Hip-Hop hat der Synthesizer die Musikwelt nachhaltig geprägt. Nun wurde er offiziell zum Instrument des Jahres ernannt.",
       "thema": "Wissen & Alltag",
-      "stimmung": "belastend",
+      "stimmung": "gut",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html"
+      "url": "https://www.tagesschau.de/kultur/synthesizer-instrument-des-jahres-100.html"
     },
     {
-      "id": "erbschaftsteuer-reform-spd",
-      "titel": "SPD drängt erneut auf Reform der Erbschaftsteuer",
-      "zusammenfassung": "Innerhalb der Regierungskoalition fordert die SPD neue Schritte zur Reform der Erbschaftsteuer. Das Thema sorgt für anhaltende Diskussionen.",
-      "thema": "Politik",
-      "stimmung": "neutral",
-      "quelle": "Deutschlandfunk",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUjE4UTNFcUxGa2MtMlJhbDh5cnVNd2tXaGRfbm1UMGU5dU9CbmF6b050eHN3WTBDZGFOZlJGc3RUckpobEdZa1NFRi04X1p6ek9HbXFoVmoxVkp0eFF3Ynp0VXVKZWJWT1BwMk1EUmVlVnJCQnplZklpc1NGaU9uZ1NTN09tYXlnUncydHZFNDYxR1U?oc=5"
-    },
-    {
-      "id": "erbschaftsteuer-alternative-spd",
-      "titel": "Woidke macht Ost-Treffen von AfD-Kurs abhängig",
-      "zusammenfassung": "Brandenburgs Ministerpräsident Woidke knüpft künftige Treffen der ostdeutschen Regierungschefs an eine klare Abgrenzung zur AfD im Landtag von Sachsen-Anhalt.",
-      "thema": "Politik",
-      "stimmung": "neutral",
-      "quelle": "Deutschlandfunk",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVGN6SmFlMzRJemNxdU1WQkdIeGwwVGRvVXpyWmlOUy14VFZQcXF0TjVuMzVJN1F3eFhuT0Z5aFVkWXlySWtGcmxhTGtVUXd6RkNTSGw0ZlktSGRob2VkRE1PcGVVZDlfM1R3OC1jbEVEZmk4NFNXOVNhUDBES3d6SjBEOGtxaW9fa3lYdmJ6LThBUlNSMDVTNVlfRXhTWm0wcUZral9tUVNaWGZ0bFlHclhFYS1pdw?oc=5"
-    },
-    {
-      "id": "frankreich-parlament-website",
-      "titel": "Webseite der französischen Nationalversammlung gekapert",
-      "zusammenfassung": "Unbekannte haben sich unbefugt Zugriff auf die Internetpräsenz der französischen Nationalversammlung verschafft. Dabei wurden auch Daten abgegriffen.",
+      "id": "frankreich-parlament-webseite-gekapert",
+      "titel": "Webseite der französischen Nationalversammlung kurzzeitig gekapert",
+      "zusammenfassung": "Unbekannte haben sich Zugriff auf die Internetpräsenz der französischen Nationalversammlung verschafft. Dabei wurden nach ersten Erkenntnissen auch Daten abgegriffen.",
       "thema": "Technik",
       "stimmung": "belastend",
       "quelle": "Heise Tech",
       "url": "https://www.heise.de/news/Website-der-franzoesischen-Nationalversammlung-gekapert-11573453.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
-    },
-    {
-      "id": "yotpo-sicherheitsvorfall",
-      "titel": "Millionen Onlinekunden weltweit von Datenabfluss bei Dienstleister betroffen",
-      "zusammenfassung": "Ein Sicherheitsvorfall beim E-Commerce-Dienstleister Yotpo hat Datenlecks bei mehreren bekannten Online-Händlern verursacht. Betroffen sind Millionen Kundendatensätze.",
-      "thema": "Technik",
-      "stimmung": "belastend",
-      "quelle": "Heise Tech",
-      "url": "https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
-    },
-    {
-      "id": "gewandhaus-leipzig-techno",
-      "titel": "Gewandhaus Leipzig verbindet Orchestertradition mit Techno",
-      "zusammenfassung": "Mit einem ungewöhnlichen Experiment bringt das Gewandhaus zu Leipzig klassische Sinfonik mit elektronischer Musik zusammen. Damit soll vor allem jüngeres Publikum angesprochen werden.",
-      "thema": "Wissen & Alltag",
-      "stimmung": "gut",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/kultur/techno-und-klassik-im-konzert-100.html"
     }
   ],
-  "generiert_am": "2026-12-31T21:38:30.705008+00:00"
+  "generiert_am": "2027-01-01T13:28:31.010153+00:00"
 }
