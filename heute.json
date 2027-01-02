@@ -1,97 +1,233 @@
 {
-  "datum": "01.01.2027",
-  "ausgabe": "Abend-Ausgabe",
+  "datum": "02.01.2027",
+  "ausgabe": "Morgen-Ausgabe",
   "meldungen": [
     {
-      "id": "schnee-eifel-hunsrueck",
-      "titel": "Neujahrsschnee sorgt in Eifel und Hunsrück für Verkehrsbehinderungen",
-      "zusammenfassung": "Ein winterlicher Wetterumschwung hat an Neujahr in den höheren Lagen von Eifel und Hunsrück zu glatten Straßen und kleineren Verkehrsproblemen geführt. Die Räumdienste sind im Dauereinsatz.",
+      "id": "reg-schnee-hunsrueck",
+      "titel": "Wintereinbruch sorgt für Schnee in Eifel und Hunsrück",
+      "zusammenfassung": "Kräftige Schneefälle haben zu Beginn des Jahres in Teilen von Rheinland-Pfalz für winterliche Straßenverhältnisse gesorgt. Während Kinder sich über die weiße Landschaft freuen, kommt es im Straßenverkehr zu Behinderungen.",
       "thema": "Regional",
       "stimmung": "neutral",
       "quelle": "SWR Aktuell RLP",
-      "url": "https://www.swr.de"
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOEZ1aXVfNDFrS2picFdTZmtuR25sX1FoemtsTFdaWkYwdGtOZVU5N3BsQ0txTkxHTEN3V3otZVRSNUE1NXlHbmdITC11S1dZT3NoSGh6OEQ4OWhuQTFtV0Zudl9YektsaUZmOURwUjc2b3lJVnZJZm9vOGxfMDdob2hJOWVYNXUyRFVyeXVRTDNLdEYt?oc=5"
     },
     {
-      "id": "gladiators-trier-basketball",
-      "titel": "Basketball-Bundesliga: Gladiators Trier besiegen den Mitteldeutschen BC",
-      "zusammenfassung": "Die Gladiators Trier haben in der Basketball-Bundesliga einen deutlichen Erfolg gegen den Mitteldeutschen BC eingefahren. Die Mannschaft zeigte vor heimischem Publikum eine überzeugende Leistung.",
+      "id": "reg-trier-silvesterlauf",
+      "titel": "Erfolgreicher Silvesterlauf in Trier lockt zahlreiche Teilnehmer an",
+      "zusammenfassung": "Beim traditionsreichen Silvesterlauf in Trier haben internationale und nationale Läufer sportliche Akzente gesetzt. Trotz widriger Witterungsbedingungen sahen die Zuschauer spannende Wettkämpfe.",
       "thema": "Regional",
       "stimmung": "gut",
       "quelle": "Sportschau",
-      "url": "https://www.sportschau.de"
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbEVzZmVrLTRERXdBektoMEozeDFkX25mdFVyTXNScnB4NEpQMm9NbzZUY05Fd1F1aDFuNEpkWFByUmFEZGl2Qm5EY2ZFQlVjMU1idlMzaHNfZE1vY3BkOHNuRXZobzhod1JUTnFFbGhvQkdNWEcwNnpTTktYTFVjMTdicEkxbTlTMmlWN3F1NmtnaF90T003UUhTZmplLUIzb1N3ZG9TWDRqRkhSUGRpZG1USkdLWnlWejZ6TEtjeFlGeUpSYXc?oc=5"
     },
     {
-      "id": "edelfisch-edelsteinboerse-idar-oberstein",
-      "titel": "Ehemalige Edelsteinbörse in Idar-Oberstein vollständig geräumt",
-      "zusammenfassung": "Das einstweilige Wahrzeichen der Edelsteinstadt wurde im Zuge von Umstrukturierungen komplett geräumt. Wie das Gebäude in Zukunft genutzt werden soll, wird derzeit noch geprüft.",
+      "id": "reg-landgericht-trier",
+      "titel": "Erste Präsidentin an der Spitze des Trierer Landgerichts",
+      "zusammenfassung": "Das Landgericht Trier hat erstmals in seiner Geschichte eine weibliche Präsidentin an der Spitze. Die Ernennung wurde offiziell bekannt gegeben.",
+      "thema": "Regional",
+      "stimmung": "gut",
+      "quelle": "Volksfreund",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQR3VhTjBGQTRwRkg3emxKYWkyNE9YQ2dHR3lPeGNPdDVCZUdheXQwaEVicEtqdG1WamIyeVplbWlvU1FoYTNNaTl2TWVuekl2OU9NYlo1R2x5RHE4UlYzVE9WZzF3VWR5QXdtaGJHMGFQQkNXSVJtRkRtWS1UMFlYVm43aW1qU01Cb1Y1bS1VRHZibEZET1l3TXhOcUNlRi1JeGZCT3c5a2ZJOFdadkxJTVFuWFB3QzVRTzMxLUt1R0xwXzFMZlQtZ0g1NGEtVmU4S1c3SVF2NzQ5RlU?oc=5"
+    },
+    {
+      "id": "reg-franklin-wittlich",
+      "titel": "Arbeitsplätze bei Franklin Electric in Wittlich in Gefahr",
+      "zusammenfassung": "Der US-Konzern Franklin Electric plant an seinem Standort in Wittlich den Abbau weiterer Arbeitsstellen. Für die betroffenen Mitarbeiter und die Region ist dies ein herber Rückschlag.",
+      "thema": "Regional",
+      "stimmung": "belastend",
+      "quelle": "Volksfreund",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdjVGMEZ6SXQ0a3dDWEdpZ2RJY2xWRlJSOTlCcWFuX1JNNG1jLTNpdWdudm56WXBJdjFFRXI4aVlxVXhtZWNyaVRuNk1KQWlSS3FrMng1SG5EOFNFalh2QzVPU1AwX1ktTGhqY2sxQzZYdDNxeXJQdUJrX2FSUnZCN2xwT0wxZUdCb3VkVnpvRVhacXBtbGZaVzlrSktFLXNqejRTNHV6OFhYb3ZNNVhGbW9FMWtwQ2ZvZXFSWk1PbDA5S1pHQTdYQ1VUYWM?oc=5"
+    },
+    {
+      "id": "reg-simmern-roether",
+      "titel": "Simmern erhält Absage für geplante Ansiedlung von Modepark Röther",
+      "zusammenfassung": "Die Stadt Simmern muss endgültig ohne den geplannten Modepark Röther auskommen. Eine entsprechende Entscheidung wurde nun offiziell bestätigt.",
       "thema": "Regional",
       "stimmung": "neutral",
-      "quelle": "SWR Aktuell RLP",
-      "url": "https://www.swr.de"
+      "quelle": "Rhein-Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeUt5eXdxazdTV3dNaXZLS01NSWc0S0pIdHpvN3FzdjlGSzJScHdtM2t2RUhSNTdYdF84UElQR0xmM2tJMncyNG1Uc1VHd0xjVW1wUWpaTVlVcndNRXdTT1M3TEttdmNTSE9iV0gtdGMyWU1maFpEQldvTGlSRTFJYUN0enZyY0ZId1E1eDk3QnBteEhGX3VMUmJWZE?oc=5"
     },
     {
-      "id": "mindestlohn-erhoehung-2027",
-      "titel": "Gesetzlicher Mindestlohn zum Jahreswechsel auf 14,60 Euro gestiegen",
-      "zusammenfassung": "Seit dem heutigen Tag liegt der allgemeine gesetzliche Mindestlohn in Deutschland bei 14,60 Euro pro Stunde. Vor allem aus dem Einzelhandel kommt Kritik an der erneuten Anhebung.",
-      "thema": "Wirtschaft",
-      "stimmung": "neutral",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/wirtschaft/mindestlohn-358.html"
+      "id": "reg-gladiators-trier",
+      "titel": "Gladiators Trier feiern klaren Erfolg in der Basketball-Bundesliga",
+      "zusammenfassung": "Die Gladiators Trier haben in der Basketball-Bundesliga eine überzeugende Leistung gezeigt und einen deutlichen Sieg gegen den Mitteldeutschen BC eingefahren.",
+      "thema": "Regional",
+      "stimmung": "gut",
+      "quelle": "Sportschau",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZV9DQVVBVDFlNktRRGtnOUthSWE4LU9fVF9pVWtEd2VmMFEyZFpIY0IwR3pVMVpnenFMaV80V1J5UVdnVFFnVmY0ZkVQX0gtVy1qY1FNbnhRdUpsUkFUZHUyZEFfNEhiWTRQb1h1RDMybmJLeVMwRmNhYktZRXNwNkk0N05aUk4tbDMyLVdiYWxpckFaVHhEeWc2ZHJmRTlTZi0yTFRn?oc=5"
     },
     {
-      "id": "grossbritannien-rauchverbot-jugend",
-      "titel": "Großbritannien führt Tabak-Kaufverbot für jüngere Jahrgänge ein",
-      "zusammenfassung": "Mit einem neuen Gesetz will Großbritannien langfristig eine rauchfreie Gesellschaft etablieren. Ab heute ist der Zigarettenverkauf an Personen verboten, die am oder nach dem 1. Januar 2009 geboren wurden.",
-      "thema": "Wissen & Alltag",
-      "stimmung": "neutral",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/generationen-rauchverbot-grossbrannien-100.html"
+      "id": "reg-hunsrueck-buedelchestag",
+      "titel": "Traditionelle Wanderungen zum Bündelchestag im Hunsrück",
+      "zusammenfassung": "Zahlreiche Menschen haben den Feiertag im Hunsrück für traditionelle Winterwanderungen genutzt. Die Veranstaltungen boten Gemeinschaft und lokale Brauchtumspflege.",
+      "thema": "Regional",
+      "stimmung": "gut",
+      "quelle": "SWR Aktuell",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdTBpYVFlQ2x4dDVqNDNoWlowTDhyaHZ2M0prYVc2RlVUQk81LVNzdy1fNFhfNHFEbjZ4Q19CSjV4TmZkcm9DNjVLeVphalViUW5VVlJHQ3NuS2syVHBkMlJ1VDg2Qjhrem9pNldGVUd2N0pjaEgyYjZ4cm03ZUhLWGVNX2lTcTJQMHZqTlRCYm9SQVd2X2EybUVteFVJYXNUWUtPR3RRM1VKSjFqcmc?oc=5"
     },
     {
-      "id": "sturmtief-frankreich-stromausfaelle",
-      "titel": "Schweres Sturmtief hinterlässt in Frankreich Hunderttausende Haushalte ohne Strom",
-      "zusammenfassung": "Ein kräftiges Sturmtief ist über Frankreich hinweggezogen und hat massive Schäden am Stromnetz verursacht. Die Unwetterfront bewegt sich weiter in Richtung Süddeutschland.",
-      "thema": "Wissen & Alltag",
-      "stimmung": "belastend",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html"
-    },
-    {
-      "id": "ukraine-krieg-feuerpause-stoerungen",
-      "titel": "Kiew meldet trotz vereinbarter Neujahrsruhe neue Angriffe",
-      "zusammenfassung": "Trotz einer angekündigten kurzen Feuerpause zum Jahreswechsel hat es nach Angaben der ukrainischen Regierung erneute Angriffe gegeben. Dabei seien mehrere Zivilisten getötet worden.",
+      "id": "pol-iran-eskalation",
+      "titel": "Bundesregierung zeigt sich besorgt nach neuen Angriffen auf den Iran",
+      "zusammenfassung": "Nach Militärschlägen der USA und Israels gegen den Iran hat die Bundesregierung ihre große Sorge über eine Ausweitung des Konflikts geäußert. Auch erste Gegenschläge wurden gemeldet.",
       "thema": "Politik",
       "stimmung": "belastend",
       "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html"
+      "url": "https://www.tagesschau.de/inland/innenpolitik/iran-usa-israel-deutschland-reaktionen-100.html"
     },
     {
-      "id": "csu-klausur-foerderung- e-autos",
-      "titel": "CSU fordert vor Klausurtagung stärkere Ausrichtung der E-Auto-Förderung auf EU",
-      "zusammenfassung": "Zur kommenden Fraktionsklausur in Seeon bringt die CSU Vorschläge zur Stärkung der heimischen Automobilindustrie ein. Staatliche Kaufanreize sollen künftig gezielt an den Produktionsstandort gebunden werden.",
+      "id": "pol-ukraine-waffenruhe",
+      "titel": "Waffenruhe zwischen Russland und der Ukraine offiziell beendet",
+      "zusammenfassung": "Die ohnehin fragile Feuerpause im Ukraine-Krieg ist ausgelaufen. In mehreren Regionen wurden daraufhin umgehend Sicherheitsmaßnahmen und Raketenalarm ausgelöst.",
+      "thema": "Politik",
+      "stimmung": "belastend",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html"
+    },
+    {
+      "id": "pol-usa-kongress",
+      "titel": "Hakeem Jeffries soll als erster Schwarzer das Repräsentantenhaus leiten",
+      "zusammenfassung": "Der neu zusammentretende US-Kongress steht vor einer historischen Personalie. Hakeem Jeffries ist als Sprecher des Repräsentantenhauses nominiert und wird damit einer der mächtigsten Politiker des Landes.",
+      "thema": "Politik",
+      "neutral": "gut",
+      "stimmung": "gut",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-kongress-jeffries-100.html"
+    },
+    {
+      "id": "pol-csu-e-autos",
+      "titel": "CSU fordert in Seeon Fokus auf heimische E-Auto-Förderung",
+      "zusammenfassung": "Die CSU-Landesgruppe will sich bei ihrer kommenden Klausur für eine Anpassung der staatlichen Autoförderung starkmachen. Unterstützt werden sollen künftig gezielt in der EU produzierte Elektrofahrzeuge.",
       "thema": "Politik",
       "stimmung": "neutral",
       "quelle": "Tagesschau",
       "url": "https://www.tagesschau.de/inland/innenpolitik/csu-e-autos-100.html"
     },
     {
-      "id": "niederlande-feuerwerksverbot-bilanz",
-      "titel": "Trotz striktem Verbot: Bilanz des Neujahrsfeuerwerks in den Niederlanden trübe",
-      "zusammenfassung": "Obwohl in den Niederlanden erstmals ein umfassendes Verbot für Feuerwerkskörper galt, zündeten viele Menschen dennoch Pyrotechnik. Ein Mann kam bei den Vorfällen ums Leben.",
-      "thema": "Wissen & Alltag",
-      "stimmung": "belastend",
-      "quelle": "Tagesschau",
-      "url": "https://www.tagesschau.de/ausland/europa/niederlande-silvester-boellerverbot-toter-100.html"
+      "id": "pol-cdu-portal",
+      "titel": "CDU schaltet interne Kritikplattform vorerst ab",
+      "zusammenfassung": "Nach anhaltender, wiederkehrender Kritik am Parteivorsitzenden Friedrich Merz hat die CDU ein internes Meinungsportal vorübergehend deaktiviert.",
+      "thema": "Politik",
+      "stimmung": "neutral",
+      "quelle": "Deutschlandfunk",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYjNib0NvOW4wdmtCajdwd3J3dlZ5aXlzcGM0RWF1T3BibFNWXzhxSkEzdUdwSzV6c0t6WkEyTW1LajVVeG1zN0pqNmFwc3lSTkR4ZVphZGVjTGpKUFlxV01fTUVGeE5Nb3haZ1ItRVVCSWVuc2VqSURqTkx6ZUlyandSMzltV3d3TW9nZlRFUkh4NVl6M2wzUzZ5Zm1qNEFGWjFrVEpIcjltQjV0czc3aF83UjhINUN3LS13bUR6OUk0LXRoWUV3RTNn?oc=5"
     },
     {
-      "id": "google-ki-code-diebstahl",
-      "titel": "Sicherheitsvorfall bei Google: Quellcode zweier KI-Modelle entwendet",
-      "zusammenfassung": "Unbekannte haben sich unbefugt Zugriff auf interne Daten verschafft und den Code von zwei KI-Modellen erlangt. Das Unternehmen hat Ermittlungen und Sicherheitsprüfungen eingeleitet.",
+      "id": "wi-spritpreisdeckel",
+      "titel": "Koalition dämpft Erwartungen an kommenden Spritpreisdeckel",
+      "zusammenfassung": "Mit dem Auslaufen des bisherigen Tankrabatts soll am 6. Januar ein Spritpreisdeckel eingeführt werden. Vertreter der Koalition warnen Autofahrer jedoch vor zu großen Entlastungseffekten.",
+      "thema": "Wirtschaft",
+      "stimmung": "neutral",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreisdeckel-tanken-wirkung-100.html"
+    },
+    {
+      "id": "wi-robotersteuer",
+      "titel": "Debatte über mögliche Robotersteuer in Deutschland",
+      "zusammenfassung": "Angesichts politischer Pläne zur Stärkung des KI-Standorts diskutieren Experten über eine mögliche Besteuerung von Automatisierung und Robotern. Während Befürworter einen Ausgleich fordern, warnt die Wirtschaft vor Innovationsbremsen.",
+      "thema": "Wirtschaft",
+      "stimmung": "neutral",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/robotersteuer-fuer-wider-100.html"
+    },
+    {
+      "id": "wi-klimapolitik",
+      "titel": "Sinkende Stromsteuer und neue Regeln für Heizungen treten in Kraft",
+      "zusammenfassung": "Zum Jahresbeginn greifen wichtige Beschlüsse der Bundesregierung in der Klimapolitik. Unter anderem sinkt die Stromsteuer, während beim Heizungstausch neue Vorgaben zu beachten sind.",
+      "thema": "Wirtschaft",
+      "stimmung": "neutral",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/klimapolitik-ausblick-2027-100.html"
+    },
+    {
+      "id": "wi-autozurueckruf-china",
+      "titel": "BMW und Mercedes rufen Hunderttausende Fahrzeuge in China zurück",
+      "zusammenfassung": "Wegen möglicher technischer Mängel rufen die deutschen Autobauer BMW und Mercedes-Benz in China eine hohe Zahl an Fahrzeugen in die Werkstätten zurück.",
+      "thema": "Wirtschaft",
+      "stimmung": "belastend",
+      "quelle": "Deutschlandfunk",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOU1JCRW5uZTRZa29rWksxSmtYdVZuY2N1ZGphX1BrNmZUNElsRDRDUW9hY2E5ZUdJOWxNV09SLUFBcU9kd2ROT2VpSVAyb3AyYk82Y1Y1ZTloOWZhT0VzN0JEWnNZM3ZyV0ItdVV6enR3MUZ0LXo3Nk9QTURyRHg2STM3eVdJa1JpM3h3MGV3b2Fkd1dJVUVkRVRaNk4xeW8?oc=5"
+    },
+    {
+      "id": "tech-parlament-franzoesisch",
+      "titel": "Webseite der französischen Nationalversammlung nach Angriff gekapert",
+      "zusammenfassung": "Unbekannte haben sich unbefugt Zugriff auf die Internetpräsenz der französischen Nationalversammlung verschafft. Dabei wurden offenbar auch Daten abgegriffen.",
       "thema": "Technik",
       "stimmung": "belastend",
       "quelle": "Heise Tech",
-      "url": "https://www.heise.de/news/Angriff-auf-Google-Code-zweier-KI-Modelle-entwendet-11573337.html"
+      "url": "https://www.heise.de/news/Website-der-franzoesischen-Nationalversammlung-gekapert-11573453.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+    },
+    {
+      "id": "tech-google-ki",
+      "titel": "Quellcode von zwei Google-KI-Modellen bei Cyberangriff entwendet",
+      "zusammenfassung": "Bei einem Sicherheitsvorfall ist der Quellcode von zwei künstlichen Intelligenzen des Technologiekonzerns Google entwendet worden. Das Unternehmen analysiert derzeit den Schaden.",
+      "thema": "Technik",
+      "stimmung": "belastend",
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/Angriff-auf-Google-Code-zweier-KI-Modelle-entwendet-11573337.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+    },
+    {
+      "id": "tech-d-you-wallet",
+      "titel": "Digitale Brieftasche „d-you“ mit eingeschränktem Funktionsumfang gestartet",
+      "zusammenfassung": "Die neue staatliche Digital-Wallet „d-you“ ist an den Start gegangen. Zum Auftakt stehen jedoch zunächst nur Basis-Funktionen ohne Anbindung von Banken zur Verfügung.",
+      "thema": "Technik",
+      "stimmung": "neutral",
+      "quelle": "Deutschlandfunk",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbi1GYjlhTnhJYzhNOUNkMFpOYlFfR0NXNzF0VzJjbWJQQVJodF9iQjk0dDB6MVphc0NFMElnR0lXZ3VaMXZRYWRFS1ZmMVFVT0dnRGFzOG5XbU5qVVIxMjJtbFhPQzJoY05YSlRpNG1kUHhkNHVjQ2M1M21SSEx4TzlOc2NQMUdtdGJjeWxwUXhodmFZVS01SnJlWXlLRG5FWVlZZ1U2Ukc?oc=5"
+    },
+    {
+      "id": "tech-anthropic-claude",
+      "titel": "Anthropic nimmt umstrittene Überwachungsfunktion bei KI-Assistent zurück",
+      "zusammenfassung": "Nach Vorwürfen bezüglich möglicher Spyware-Mechanismen hat das Unternehmen Anthropic eine Überwachungsfunktion seines KI-Modells Claude vorerst gestoppt.",
+      "thema": "Technik",
+      "stimmung": "neutral",
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+    },
+    {
+      "id": "tech-yotpo-datenleck",
+      "titel": "Sicherheitsvorfall bei Dienstleister Yotpo betrifft zahlreiche Onlinekunden",
+      "zusammenfassung": "Ein Datenabfluss beim Dienstleister Yotpo hat weltweit Kunden verschiedener Online-Shops getroffen. Betroffene Unternehmen und Verbraucher wurden über den Vorfall informiert.",
+      "thema": "Technik",
+      "stimmung": "belastend",
+      "quelle": "Heise Tech",
+      "url": "https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+    },
+    {
+      "id": "alltag-unwetter-europa",
+      "titel": "Sturmtief sorgt für Stromausfälle und Verkehrsbehinderungen in Europa",
+      "zusammenfassung": "Ein kräftiges Sturmtief hat in Frankreich zu massiven Stromausfällen bei Hunderttausenden Haushalten geführt. Auch in Teilen Deutschlands und der Schweiz beeinträchtigte das Unwetter den Reise- und Bahnverkehr.",
+      "thema": "Wissen & Alltag",
+      "stimmung": "belastend",
+      "quelle": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html"
+    },
+    {
+      "id": "alltag-grossbritannien-rauchfrei",
+      "titel": "Großbritannien führt Gesetz für „rauchfreie Generation“ ein",
+      "zusammenfassung": "In Großbritannien ist ein neues Gesetz in Kraft getreten, das den Verkauf von Tabakwaren an künftige Generationen schrittweise unterbinden soll. Ziel ist es, das Rauchen langfristig einzudämmen.",
+      "thema": "Wissen & Alltag",
+      "stimmung": "neutral",
+      "quelle": "Deutschlandfunk",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd0VUT2xLandkZXZuSGNDMmswcEFrTjBaMlUxQ0ZhcVZUQUVHYU53ZWxSRmZNYUFSc2FxeGVzNEpLSVRURDJzNlNDTWVkMGZQd1d1Q1N4MWZha3FRc2p1dkV0S1RrQXhTZ2k0TmNEdFAwdHVpOUxrVzNqUkNvZGFWV2N3OTJwOGYzV3dSMGhoV08taEIwX1hRUzdjMUetaWp4RXdGdlU3Y1RvV0RjY2Q4?oc=5"
+    },
+    {
+      "id": "alltag-bverfg-asyl",
+      "titel": "Bundesverfassungsgericht gibt Beschwerde von somalischen Asylsuchenden statt",
+      "zusammenfassung": "Das Bundesverfassungsgericht hat den Weg für rechtliche Überprüfungen in den Asylverfahren somalischer Frauen freiwillig geebnet. Die Karlsruher Richter gaben entsprechenden Beschwerden statt.",
+      "thema": "Wissen & Alltag",
+      "stimmung": "neutral",
+      "quelle": "Deutschlandfunk",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTlRMOU9xVHVTSHBEQWZxQnBoUkI5eVp5Z25GbFNLaUpYTVBQZG1jTG16d084SW1nOWpJYXRqc2hYN3RsYk9ZTk9EV3JfYTYyZDhVSjFYNU5uWnY0MEU3SWhBaDJBSEwxbU10UnZQUG13MzVUU0xjZ1BJU3BZNFRWVDVVd1o4NE5HOWVpNUVJakVWWG8wMVlGeUVrNXNwUFppMjZCMXQ3SkJZWkhyZElLTUI5NW9ZTTFYRWJKRlZkNFVKUQ?oc=5"
+    },
+    {
+      "id": "alltag-ehrenamt-hospiz",
+      "titel": "Bedeutung des freiwilligen Engagements in Hospizen gewürdigt",
+      "zusammenfassung": "Ehrenamtliche Helfer leisten in Hospizen einen unverzichtbaren Beitrag zur Begleitung schwerkranker Menschen. Einblicke in diese Arbeit verdeutlichen den gesellschaftlichen Wert.",
+      "thema": "Wissen & Alltag",
+      "stimmung": "gut",
+      "quelle": "SWR Aktuell RLP",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbFF3N0JiWlRwc2l4Q2UtNkt2eU5oX3czeWgzZkhNbFNRTmIwaEVheXktRGstYXNqNFJpa05oM1hUdEJFcG5LQ2pqN0tpbHRjdnlNOURsNjI1OHlaSVpJQ1dNWTNuVE4zbmw2UXd0ekRnYVl4cjUydHM3Y0lBVWIzRTFlbV9MOUItMWtoN2ZkVUFUcDU1VzIyOXZvSS-pNEFfbXoyUVRXN3ZIX0U?oc=5"
     }
   ],
-  "generiert_am": "2027-01-01T21:53:10.998095+00:00"
+  "generiert_am": "2027-01-02T12:00:03.745338+00:00"
 }
